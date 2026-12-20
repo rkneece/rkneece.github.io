@@ -65,6 +65,7 @@
     const a=document.createElement('a');a.id=id;a.className='document-link';a.target='_blank';a.rel='noopener';a.hidden=true;before(a);return a;
   }
   const heroDocument=documentLink('documentHero',a=>$('openHero').after(a));
+  const catalogDocument=documentLink('documentCatalog',a=>$('gallery').before(a));
   const photoDocument=documentLink('documentPhoto',a=>$('photoDetailsButton').before(a));
   function updateDocumentLink(a,p) {
     a.hidden=!p.documentUrl;
@@ -219,6 +220,7 @@
     $('status').textContent = p.type === 'photoreal' ? 'AI photoreal' : p.type === 'blender' ? 'Blender render' : p.type === 'resource' ? 'Reference' : p.stage;
     setImage($('hero'), p);
     updateDocumentLink(heroDocument,p);
+    updateDocumentLink(catalogDocument,p);
     detailsFor(p, $('desktopDetails'), id => openPhoto(id, [id]));
     const list = photosFor(), index = list.findIndex(p => p.id === id);
     $('counter').textContent = (index + 1) + ' / ' + list.length;

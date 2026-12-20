@@ -23,7 +23,7 @@ async function main(){
     const old=data.photos.filter(p=>p.floor==='ADU'&&p.stage==='Proposed - Tests');assert.equal(old.length,155);assert(old.every(p=>p.approval==='HISTORICAL TEST / NOT CURRENT'));assert(old.some(p=>p.designVersion.startsWith('Layout A')));assert(old.some(p=>p.designVersion.startsWith('Layout I')));assert(old.some(p=>p.designVersion.includes('J R01')));assert(old.some(p=>p.designVersion.includes('J R02')));assert(old.some(p=>p.designVersion.includes('R06')));
    }
    if(stage==='resources'){
-    const link=page.locator('#documentHero');assert(await link.isVisible());const href=await link.getAttribute('href');assert(href.includes('43_Cedar_ADU_Contractor_Instructions_R07.pdf'));
+    const link=page.locator('#documentCatalog');assert(await link.isVisible());const href=await link.getAttribute('href');assert(href.includes('43_Cedar_ADU_Contractor_Instructions_R07.pdf'));
     const response=await page.request.get(new URL(href,url).href.split('#')[0]);assert.equal(response.status(),200);assert(response.headers()['content-type'].includes('application/pdf'));const bytes=await response.body();assert(bytes.subarray(0,5).toString()==='%PDF-');
     await page.locator('[data-photo-id="ADU07-RES01"]').click();assert(await page.locator('#documentPhoto').isVisible());await page.screenshot({path:path.join(output,'resources-'+width+'.png'),fullPage:false});
    }
