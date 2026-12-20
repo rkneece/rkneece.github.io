@@ -12,7 +12,7 @@ async function main(){
  try{for(const width of[1440,390]){const page=await browser.newPage({viewport:{width,height:900}});const errors=[];page.on('pageerror',e=>errors.push(e.message));let data;
   for(const[stage,count]of[['render',14],['photoreal',10],['tests',155],['resources',5]]){
    await page.goto(url+'?floor=ADU&stage='+stage);await page.locator('#gallery .tile').first().waitFor({state:'visible'});assert.equal(await page.locator('#gallery .tile').count(),count,stage+' count');
-   data=JSON.parse(await page.locator('#appdata').textContent());assert.equal(data.photos.length,729);
+   data=JSON.parse(await page.locator('#appdata').textContent());assert(data.photos.length>=729); // Other floors may add records without changing ADU counts.
    const decode=await page.locator('#gallery .tile img').evaluateAll(async images=>{for(const im of images){im.loading='eager';await im.decode();if(!im.naturalWidth)throw Error('Undecoded image '+im.src);}return images.length;});assert.equal(decode,count);
    if(stage==='photoreal'){
     const selected=data.photos.filter(p=>p.floor==='ADU'&&p.stage==='Proposed · Photoreal');assert.equal(selected.length,10);const retained=selected.find(p=>p.id==='ADU07-P10');assert.equal(retained.retainedFromRevision,'R02');assert.equal(retained.sourceRenderId,undefined);assert(selected.filter(p=>p.id!=='ADU07-P10').every(p=>p.sourceRenderIds?.length));for(const p of selected)for(const id of p.sourceRenderIds||[])assert(data.photos.some(q=>q.id===id&&q.type==='blender'&&q.stage==='Proposed · Render'));
@@ -31,6 +31,6 @@ async function main(){
   }
   await page.goto(url+'?floor=ADU&stage=existing');const existing=data.photos.filter(p=>p.floor==='ADU'&&p.stage==='Existing');assert.equal(await page.locator('#gallery .tile').count(),existing.length);assert(existing.length>0);assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();server.close();}
- const result={passed:true,assets_verified:manifest.assets.length,records:729,historical_tests:155,current_native:14,current_photoreal:10,current_resources:5,checks:report};fs.writeFileSync(path.join(output,'BROWSER_QA.json'),JSON.stringify(result,null,2));console.log('ADU_BROWSER_QA '+JSON.stringify(result));
+ const result={passed:true,assets_verified:manifest.assets.length,records:JSON.parse(fs.readFileSync(path.join(root,'sites/43cedar/interactive_map/index.html'),'utf8').match(/<script[^>]*id="appdata"[^>]*>([\s\S]*?)<\/script>/)[1]).photos.length,historical_tests:155,current_native:14,current_photoreal:10,current_resources:5,checks:report};fs.writeFileSync(path.join(output,'BROWSER_QA.json'),JSON.stringify(result,null,2));console.log('ADU_BROWSER_QA '+JSON.stringify(result));
 }
 main().catch(e=>{console.error(e);process.exit(1);});

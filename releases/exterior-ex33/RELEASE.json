@@ -1,0 +1,119 @@
+{
+  "revision": "EX33",
+  "date": "2026-12-20",
+  "issue": 41,
+  "baseline": "55828bf40f13a555c0c290d135075588e0ed2a56",
+  "native_ids": [
+    "EX33-B01",
+    "EX33-B02",
+    "EX33-B03",
+    "EX33-B04",
+    "EX33-B05",
+    "EX33-B06",
+    "EX33-B07",
+    "EX33-B08",
+    "EX33-B09",
+    "EX33-B10",
+    "EX33-B11",
+    "EX33-B12",
+    "EX33-B13",
+    "EX33-B14",
+    "EX33-B15",
+    "EX33-B16"
+  ],
+  "photoreal_ids": [
+    "EX33-P01",
+    "EX33-P02",
+    "EX33-P03",
+    "EX33-P04",
+    "EX33-P05",
+    "EX33-P06",
+    "EX33-P07",
+    "EX33-P08",
+    "EX33-P09"
+  ],
+  "resource_ids": [
+    "EX33-RES01",
+    "EX33-RES02",
+    "EX33-RES03",
+    "EX33-RES04",
+    "EX33-RES05",
+    "EX33-RES06",
+    "EX33-RES07",
+    "EX33-RES08",
+    "EX33-RES09",
+    "EX33-RES10",
+    "EX33-RES11",
+    "EX33-RES12",
+    "EX33-RES13",
+    "EX33-RES14",
+    "EX33-RES15"
+  ],
+  "native_count": 16,
+  "photoreal_count": 9,
+  "resource_count": 15,
+  "historical_ids": [
+    "RES34"
+  ],
+  "source_geometry_qa": {
+    "revision": "EX33",
+    "source_site": "R32 Grouped Hetz",
+    "source_site_sha256": "7ba585d56b6d8fb53977a32b72eacd7240465961e095f742107339aa02724bff",
+    "removed_visibility": [
+      "ADU south entry door",
+      "A23 ADU side-door low timber tread",
+      "A23 ADU side-door small timber landing",
+      "A23 ADU landing to pool terrace path - 3ft6in"
+    ],
+    "retained_east_entry_walk": true,
+    "facade32_comparison": {
+      "compared": 567,
+      "matches": 557,
+      "mismatches": [
+        "Pool shell W",
+        "Pool shell S",
+        "Pool shell N",
+        "Pool shell E",
+        "Pool basin floor",
+        "Exterior step 2 stone riser",
+        "Exterior step 2 slim cap",
+        "Exterior step 1 stone riser",
+        "Exterior step 1 slim cap",
+        "CONTINUOUS POOL COPING RING"
+      ]
+    },
+    "plant_schedule": "R32 unchanged;26 editable root plants",
+    "neighbor": "Latest R23 assumed two-gable charcoal33,4ft west projection/east-facing garage/pond, not confirmed elevations",
+    "scene_unit": "feet,East X,North Y",
+    "door_removal_patch_preserved_existing_geometry": true,
+    "door_removal_patch_preserved_materials": true,
+    "owner_context_correction": {
+      "owner_context": {
+        "west": "Woods,mostly eastern pine",
+        "north": "Woods",
+        "east": "Cedar Lane,small dirt road",
+        "south": "33 Cedar"
+      },
+      "concept_tree_counts": {
+        "west": 32,
+        "north": 64
+      },
+      "tree_species_and_positions": "Visual woodland proxies,not a tree survey. In-parcel R32 landscape unchanged.",
+      "road": "Property-side alignment retained;assumed width set to60percent of the previous visual assumption and material changed to dirt. No measured road width asserted.",
+      "unchanged": "House,ADU,removed south door/landing/path,R32 plants,pool,hardscape,fence,33andpond.",
+      "native_visibility": "Off-parcel foreground woodland hidden for outside-lot facade cameras only,for architectural legibility;positions never moved."
+    }
+  },
+  "removed": [
+    "ADU south door",
+    "south-door landing/tread",
+    "door-only hardscape branch"
+  ],
+  "ownerConfirmedSurroundings": {
+    "west": "Woods,mostly eastern pine",
+    "north": "Woods",
+    "east": "Cedar Lane,small dirt road",
+    "south": "33 Cedar"
+  },
+  "assumptions": "33 Cedar geometry/roof/finish is assumed;R32 planting conceptual established size;U19 schematic routes."
+}
