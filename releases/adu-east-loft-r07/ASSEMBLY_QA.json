@@ -1,0 +1,14 @@
+{
+  "baseline_records": 545,
+  "new_records": 184,
+  "final_records": 729,
+  "historical_tests": 155,
+  "current_native": 14,
+  "current_photoreal": 10,
+  "resources": 5,
+  "existing_records_unchanged": true,
+  "existing_image_maps_preserved": true,
+  "existing_floor_plans_preserved": true,
+  "new_asset_paths": 180,
+  "viewer_sha256": "59ade920731fc0c83d3e1443a7409d1b3a8d049228ca4c0aeb8f6b11ab28bdff"
+}
