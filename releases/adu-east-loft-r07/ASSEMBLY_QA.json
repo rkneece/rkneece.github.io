@@ -10,5 +10,6 @@
   "existing_image_maps_preserved": true,
   "existing_floor_plans_preserved": true,
   "new_asset_paths": 180,
-  "viewer_sha256": "70c71fc8a87de44fd6c0dc0422ff475cf21d656fb3fa6e1c15b6f0c8b678d8de"
+  "viewer_sha256": "64e0bd669da6e8f6adba57756e5cf7b8e096b26b32c376c8488fac40ca3212c5",
+  "retained_bath_photo_provenance": "R02 accepted unchanged photo retained; no invented R07 generation-source identity"
 }

@@ -4527,17 +4527,13 @@
         "designVersion": "R07 \u00b7 accepted east loft",
         "approval": "CURRENT WORKING ASSUMPTION",
         "referenceStatus": "Current east-loft study; field verification and code confirmation pending.",
-        "notes": "Murphy cabinet fixed on WEST wall. UP: table and both stools southwest. DOWN: same table / both stools moved east BEFORE lowering bed. Field verify room dimensions, roof profile, openings and actual furniture. Photo finishes are illustrative; native model/vector drawings govern geometry. Final egress and proposed south/west door closures require Ogunquit confirmation. Both south windows remain; optional west south-window removal for TV is undecided.",
+        "notes": "Retained accepted bathroom cutaway from R02; bathroom layout is unchanged. Use the current native aerial and bathroom blueprint for dimensional reference. Murphy cabinet fixed on WEST wall. UP: table and both stools southwest. DOWN: same table / both stools moved east BEFORE lowering bed. Field verify room dimensions, roof profile, openings and actual furniture. Photo finishes are illustrative; native model/vector drawings govern geometry. Final egress and proposed south/west door closures require Ogunquit confirmation. Both south windows remain; optional west south-window removal for TV is undecided.",
         "imageSHA256": "831f638ac60898a50f8f52d4857aa4f1361955dd1b16ba1c24a251bdb6f0786a",
         "publishedAt": "2026-12-20T22:00:00Z",
         "updatedAt": "2026-12-20T22:00:00Z",
-        "sourceRenderId": "ADU07-B01",
-        "sourceRenderIds": [
-          "ADU07-B01"
-        ],
         "qaStatus": "POSITION / STATE / CONNECTION REVIEWED",
-        "sourceSceneSHA256": "24863c2ac3d33fb20343694a18316a8dbab8a5f7284b3ec4535371a858b77f61",
-        "state": "UP"
+        "state": "UP",
+        "retainedFromRevision": "R02"
       },
       "asset": "assets/adu-east-loft-r07/627f52108b3c68832b4158fbd116b0b2ccb2f46676dfe0bb8d2c7c063c04373a.webp"
     },

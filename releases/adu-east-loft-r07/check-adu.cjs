@@ -15,7 +15,7 @@ async function main(){
    data=JSON.parse(await page.locator('#appdata').textContent());assert.equal(data.photos.length,729);
    const decode=await page.locator('#gallery .tile img').evaluateAll(async images=>{for(const im of images){im.loading='eager';await im.decode();if(!im.naturalWidth)throw Error('Undecoded image '+im.src);}return images.length;});assert.equal(decode,count);
    if(stage==='photoreal'){
-    const selected=data.photos.filter(p=>p.floor==='ADU'&&p.stage==='Proposed · Photoreal');assert.equal(selected.length,10);for(const p of selected)for(const id of p.sourceRenderIds||[])assert(data.photos.some(q=>q.id===id&&q.type==='blender'&&q.stage==='Proposed · Render'));
+    const selected=data.photos.filter(p=>p.floor==='ADU'&&p.stage==='Proposed · Photoreal');assert.equal(selected.length,10);const retained=selected.find(p=>p.id==='ADU07-P10');assert.equal(retained.retainedFromRevision,'R02');assert.equal(retained.sourceRenderId,undefined);assert(selected.filter(p=>p.id!=='ADU07-P10').every(p=>p.sourceRenderIds?.length));for(const p of selected)for(const id of p.sourceRenderIds||[])assert(data.photos.some(q=>q.id===id&&q.type==='blender'&&q.stage==='Proposed · Render'));
     await page.locator('[data-photo-id="ADU07-P04"]').click();await page.locator('#photoDialog').waitFor({state:'visible'});await page.locator('#photoImage').evaluate(im=>im.decode());await page.locator('#sourcePhoto').click();assert((await page.locator('#photoKicker').textContent()).includes('ADU07-B'));assert(await page.locator('#returnPhoto').isVisible());
     await page.screenshot({path:path.join(output,'murphy-source-'+width+'.png'),fullPage:false});
    }
