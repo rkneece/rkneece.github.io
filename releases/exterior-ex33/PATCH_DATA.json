@@ -13,11 +13,11 @@
         "filename": "north_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "dd8f4972807e022ad74bff93992c4b4bb12c4762c8d3d1a46dd78843decca583",
+        "imageSHA256": "564bb263e148a0b30d45ff72fd2966fc4e452670de53a610627799f5123e4f24",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -47,15 +47,16 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 22.5,
+          "seconds": 21.92,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Foreground off-parcel context hidden for outside-lot facade views only"
         },
         "mapDirectionDegrees": 202.91,
         "facing": "S",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details."
       },
-      "asset": "assets/exterior-ex33/dd8f4972807e022ad74b.webp"
+      "asset": "assets/exterior-ex33/564bb263e148a0b30d45.webp"
     },
     {
       "record": {
@@ -70,11 +71,11 @@
         "filename": "east_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "ae0e9a41be1e09693e466ad4ce29bcf867452dfdf2c5ab93c50d83f2981583d4",
+        "imageSHA256": "a451af8196f7460640f886c22cb15a4217bdeae82de81700b67601e633e54060",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -104,9 +105,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 20.94,
+          "seconds": 26.46,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 292.22,
         "facing": "W",
@@ -114,7 +116,7 @@
         "proposedMapY": 60.081,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/ae0e9a41be1e09693e46.webp"
+      "asset": "assets/exterior-ex33/a451af8196f7460640f8.webp"
     },
     {
       "record": {
@@ -129,11 +131,11 @@
         "filename": "south_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "8046b1b945ff6d110a51446fb5b5939d860654b590b267a4d8730eaefb3680cc",
+        "imageSHA256": "96ef937f805c3877e493296e012801be34020a350cbb313bf2485896f1457520",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -163,9 +165,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 19.48,
+          "seconds": 27.13,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 342.12,
         "facing": "N",
@@ -173,7 +176,7 @@
         "proposedMapY": 90.826,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/8046b1b945ff6d110a51.webp"
+      "asset": "assets/exterior-ex33/96ef937f805c3877e493.webp"
     },
     {
       "record": {
@@ -188,11 +191,11 @@
         "filename": "west_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "064d964e66ffe591d355ed1469eecf8e7634e0c7a216f20e62810870a1923187",
+        "imageSHA256": "809507374d264620a0edbb1849b9c48032d30acab99147773fa53d1de3f095fe",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -222,15 +225,16 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 18.75,
+          "seconds": 25.69,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Foreground off-parcel context hidden for outside-lot facade views only"
         },
         "mapDirectionDegrees": 71.0,
         "facing": "E",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details."
       },
-      "asset": "assets/exterior-ex33/064d964e66ffe591d355.webp"
+      "asset": "assets/exterior-ex33/809507374d264620a0ed.webp"
     },
     {
       "record": {
@@ -245,11 +249,11 @@
         "filename": "bath_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "4bfb1486794b92bffd35ae43bd25ff01d6e5ae2d7e0246443c796c4f22e199b2",
+        "imageSHA256": "2e6b1717af8865138b8346148509647833699e1dc2daa4ddbf930f1bc75457bf",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -279,9 +283,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 28.87,
+          "seconds": 26.27,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 45.82,
         "facing": "NE",
@@ -289,7 +294,7 @@
         "proposedMapY": 85.282,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/4bfb1486794b92bffd35.webp"
+      "asset": "assets/exterior-ex33/2e6b1717af8865138b83.webp"
     },
     {
       "record": {
@@ -304,11 +309,11 @@
         "filename": "north-proof_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "bad02fda3a0de00c43f066ccb1ea34748ebd256c6027afe9fa9f16953d094a78",
+        "imageSHA256": "7b99ea8832581d5d9d3636310598c291be3ede1668665ff2f44c3ce3f0f27c65",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -338,15 +343,16 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 17.34,
+          "seconds": 10.84,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Foreground off-parcel context hidden for outside-lot facade views only"
         },
         "mapDirectionDegrees": 180.0,
         "facing": "S",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details."
       },
-      "asset": "assets/exterior-ex33/bad02fda3a0de00c43f0.webp"
+      "asset": "assets/exterior-ex33/7b99ea8832581d5d9d36.webp"
     },
     {
       "record": {
@@ -361,11 +367,11 @@
         "filename": "east-proof_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "6f901233cabdadc73895684365f9263707259efbfe67036134d035c9e0c26097",
+        "imageSHA256": "77a86da42d1f96447439e2ed770c5748b227ffb0343ab42db36160bf4964d007",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -395,15 +401,16 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 14.73,
+          "seconds": 18.57,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 270.0,
         "facing": "W",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details."
       },
-      "asset": "assets/exterior-ex33/6f901233cabdadc73895.webp"
+      "asset": "assets/exterior-ex33/77a86da42d1f96447439.webp"
     },
     {
       "record": {
@@ -418,11 +425,11 @@
         "filename": "west-elevated_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "0300cb724ad041cc2b6e99f488bd8970e96d4fbe8c7d823cc941ffa9e89bc6e9",
+        "imageSHA256": "e6006363ef8243b4fc8ea3555ff58b4e19e7f12d109d5e6d9be630282f86373c",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -452,16 +459,17 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 20.06,
+          "seconds": 21.59,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 95.76,
         "facing": "E",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details.",
         "mapLocationType": "Native camera coordinates; overhead views are illustrative,not surveyed drone positions."
       },
-      "asset": "assets/exterior-ex33/0300cb724ad041cc2b6e.webp"
+      "asset": "assets/exterior-ex33/e6006363ef8243b4fc8e.webp"
     },
     {
       "record": {
@@ -476,11 +484,11 @@
         "filename": "east-elevated_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "4cc272e6875b701d493a5152de4065559033306f4d21d102ee3c1f8a2e93375f",
+        "imageSHA256": "02a59c6d3e12cf09a9476118e094db7b8689249eeea3ed0853637d68f218e3af",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -510,9 +518,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 26.36,
+          "seconds": 20.63,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 270.0,
         "facing": "W",
@@ -521,7 +530,7 @@
         "proposedMapLocationType": "Native camera projected on current overhead context plan",
         "mapLocationType": "Native camera coordinates; overhead views are illustrative,not surveyed drone positions."
       },
-      "asset": "assets/exterior-ex33/4cc272e6875b701d493a.webp"
+      "asset": "assets/exterior-ex33/02a59c6d3e12cf09a947.webp"
     },
     {
       "record": {
@@ -536,11 +545,11 @@
         "filename": "north-alley_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "6d0d7761fbe0ff04a61d27f4050328f265cb1ac2f5180e7407b970b6e1647439",
+        "imageSHA256": "d3646207ef00b6d3bce0a3ab0e1ce3a6ef6b284cab657ece0935594dea379f34",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -570,9 +579,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 19.43,
+          "seconds": 24.14,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 179.1,
         "facing": "S",
@@ -580,7 +590,7 @@
         "proposedMapY": 18.75,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/6d0d7761fbe0ff04a61d.webp"
+      "asset": "assets/exterior-ex33/d3646207ef00b6d3bce0.webp"
     },
     {
       "record": {
@@ -595,11 +605,11 @@
         "filename": "landscape-bedroom_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "7cb65ce507dad7f0aed4b8681fc968dd0e0779bd26c4994eb7c0e3efb94af254",
+        "imageSHA256": "4aa0e3959cf34833f386b278549566d91a336f74a94e761987dd16e7afafc06e",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -629,9 +639,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 23.4,
+          "seconds": 26.97,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 190.0,
         "facing": "S",
@@ -639,7 +650,7 @@
         "proposedMapY": 41.936,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/7cb65ce507dad7f0aed4.webp"
+      "asset": "assets/exterior-ex33/4aa0e3959cf34833f386.webp"
     },
     {
       "record": {
@@ -654,11 +665,11 @@
         "filename": "landscape-kitchen_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "358fa41ed25141b1a37b43355abbc222bd1212a623b3b3fdb4ae32c83e7cc999",
+        "imageSHA256": "ba18ede75187b9000a353aca4c72c7cfdd75b3cc65be70514e3290601023259f",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -688,9 +699,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 15.48,
+          "seconds": 25.16,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 265.0,
         "facing": "W",
@@ -698,7 +710,7 @@
         "proposedMapY": 45.212,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/358fa41ed25141b1a37b.webp"
+      "asset": "assets/exterior-ex33/ba18ede75187b9000a35.webp"
     },
     {
       "record": {
@@ -713,11 +725,11 @@
         "filename": "backyard_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "ea125f63f9b84fdf21c3b38d529df6b29314a154050756d7716ab412b5c67dfb",
+        "imageSHA256": "affbcae3a2eec4f98e0ef5d3b2806a313d51ee52b654cc100fd6af0a2845afaf",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -747,15 +759,16 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 18.49,
+          "seconds": 20.04,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Foreground off-parcel context hidden for outside-lot facade views only"
         },
         "mapDirectionDegrees": 47.62,
         "facing": "NE",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details."
       },
-      "asset": "assets/exterior-ex33/ea125f63f9b84fdf21c3.webp"
+      "asset": "assets/exterior-ex33/affbcae3a2eec4f98e0e.webp"
     },
     {
       "record": {
@@ -770,11 +783,11 @@
         "filename": "pool-entry_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "6cba637e9da971841ba591695ddb720b5f4175d5f8ad435986ab6616216e6b3b",
+        "imageSHA256": "17fde259c27e1c7e48893c7310885c9d4f04875b1cd59e1aa9af0afab957b133",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -804,9 +817,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 18.66,
+          "seconds": 26.45,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 223.26,
         "facing": "SW",
@@ -814,7 +828,7 @@
         "proposedMapY": 41.936,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/6cba637e9da971841ba5.webp"
+      "asset": "assets/exterior-ex33/17fde259c27e1c7e4889.webp"
     },
     {
       "record": {
@@ -829,11 +843,11 @@
         "filename": "pool-overhead_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "85d8d0cbac18bd6b1fceb02cd6b925f2d9d1ebb1da394dc2f131c49b3494f9d2",
+        "imageSHA256": "59fdb0aea14dac09672ab00ae9ac43bac55fd2ed27f49e6823c789686b8c7a25",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -863,9 +877,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 20.28,
+          "seconds": 22.58,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": null,
         "facing": "",
@@ -874,7 +889,7 @@
         "proposedMapLocationType": "Native camera projected on current overhead context plan",
         "mapLocationType": "Native camera coordinates; overhead views are illustrative,not surveyed drone positions."
       },
-      "asset": "assets/exterior-ex33/85d8d0cbac18bd6b1fce.webp"
+      "asset": "assets/exterior-ex33/59fdb0aea14dac09672a.webp"
     },
     {
       "record": {
@@ -889,11 +904,11 @@
         "filename": "site-overhead_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "e19d8ac1aab2c872aabe7865572dd115eb98fddf0de940f5006798c2ecef4339",
+        "imageSHA256": "25ed2e2741748fed0a9720207b5b80d7cd936077eb6bbeb5433b4fb4c67f52e5",
         "quality": {
           "width": 900,
           "samples": 12,
@@ -923,9 +938,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 18.93,
+          "seconds": 28.71,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": null,
         "facing": "",
@@ -934,7 +950,7 @@
         "proposedMapLocationType": "Native camera projected on current overhead context plan",
         "mapLocationType": "Native camera coordinates; overhead views are illustrative,not surveyed drone positions."
       },
-      "asset": "assets/exterior-ex33/e19d8ac1aab2c872aabe.webp"
+      "asset": "assets/exterior-ex33/25ed2e2741748fed0a97.webp"
     },
     {
       "record": {
@@ -949,7 +965,7 @@
         "filename": "Bronze Windows, White Trim, Timber Garage.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending. Original accepted facade32 photoreal reused at original resolution; unchanged visible facade geometry verified against current scene. Current source link provides refreshed context.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending. Original accepted facade32 photoreal reused at original resolution; unchanged visible facade geometry verified against current scene. Current source link provides refreshed context.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -983,9 +999,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 22.5,
+          "seconds": 21.92,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Foreground off-parcel context hidden for outside-lot facade views only"
         },
         "mapDirectionDegrees": 202.91,
         "facing": "S",
@@ -1006,7 +1023,7 @@
         "filename": "Craftsman home with bronze windows.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending. Original accepted facade32 photoreal reused at original resolution; unchanged visible facade geometry verified against current scene. Current source link provides refreshed context.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending. Original accepted facade32 photoreal reused at original resolution; unchanged visible facade geometry verified against current scene. Current source link provides refreshed context.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1040,9 +1057,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 20.94,
+          "seconds": 26.46,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 292.22,
         "facing": "W",
@@ -1065,7 +1083,7 @@
         "filename": "south-fix_photoreal.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1099,9 +1117,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 19.48,
+          "seconds": 27.13,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 342.12,
         "facing": "N",
@@ -1121,14 +1140,14 @@
         "zone": "Exterior design",
         "kind": "Photoreal illustration",
         "looking": "West / rear facade",
-        "filename": "west-fix_photoreal.png",
+        "filename": "west-context_photoreal.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "fbb2611031242fc720f8478969db57a84320e93b25fe9918bbbbca4461ab1cc8",
+        "imageSHA256": "bfd2a4bc0826eed17b886e52a075c0f1c9946a86dbcc29a58bcecf82563d7247",
         "sourceRenderId": "EX33-B04",
         "sourceRenderIds": [
           "EX33-B04"
@@ -1158,15 +1177,16 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 18.75,
+          "seconds": 25.69,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Foreground off-parcel context hidden for outside-lot facade views only"
         },
         "mapDirectionDegrees": 71.0,
         "facing": "E",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details."
       },
-      "asset": "assets/exterior-ex33/fbb2611031242fc720f8.webp"
+      "asset": "assets/exterior-ex33/bfd2a4bc0826eed17b88.webp"
     },
     {
       "record": {
@@ -1178,14 +1198,14 @@
         "zone": "Exterior design",
         "kind": "Photoreal illustration",
         "looking": "Elevated west looking east / latest assumed33Cedar",
-        "filename": "west-elevated-fix_photoreal.png",
+        "filename": "west-elevated-context_photoreal.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "19ad77e2d5195054c53001f330b44a274c93b07c23fdcadd718f74207bd070c5",
+        "imageSHA256": "ff68499711b336b3bc86627d6ccf7ad74a4e4d02b63737b7824fc76e39014236",
         "sourceRenderId": "EX33-B08",
         "sourceRenderIds": [
           "EX33-B08"
@@ -1215,16 +1235,17 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 20.06,
+          "seconds": 21.59,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 95.76,
         "facing": "E",
         "proposedMapLocationType": "Camera outside current overhead map extent; see camera coordinates in details.",
         "mapLocationType": "Native camera coordinates; overhead views are illustrative,not surveyed drone positions."
       },
-      "asset": "assets/exterior-ex33/19ad77e2d5195054c530.webp"
+      "asset": "assets/exterior-ex33/ff68499711b336b3bc86.webp"
     },
     {
       "record": {
@@ -1236,14 +1257,14 @@
         "zone": "Exterior design",
         "kind": "Photoreal illustration",
         "looking": "Elevated east looking west / latest assumed33Cedar",
-        "filename": "east-elevated_photoreal.png",
+        "filename": "east-elevated-context_photoreal.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "f7fdfe73184da10068e5a64f0fa774b7c62f5f80eeb3e9119990233a0603e5c1",
+        "imageSHA256": "2d4212e338372137583257b2a5ed55f6736f1e28870c9f834f4b761a795b0466",
         "sourceRenderId": "EX33-B09",
         "sourceRenderIds": [
           "EX33-B09"
@@ -1273,9 +1294,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 26.36,
+          "seconds": 20.63,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 270.0,
         "facing": "W",
@@ -1284,7 +1306,7 @@
         "proposedMapLocationType": "Native camera projected on current overhead context plan",
         "mapLocationType": "Native camera coordinates; overhead views are illustrative,not surveyed drone positions."
       },
-      "asset": "assets/exterior-ex33/f7fdfe73184da10068e5.webp"
+      "asset": "assets/exterior-ex33/2d4212e3383721375832.webp"
     },
     {
       "record": {
@@ -1299,7 +1321,7 @@
         "filename": "north-alley_photoreal.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1333,9 +1355,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 19.43,
+          "seconds": 24.14,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 179.1,
         "facing": "S",
@@ -1358,7 +1381,7 @@
         "filename": "landscape-bedroom_photoreal.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1392,9 +1415,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 23.4,
+          "seconds": 26.97,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 190.0,
         "facing": "S",
@@ -1414,14 +1438,14 @@
         "zone": "Landscape / site",
         "kind": "Photoreal illustration",
         "looking": "Kitchen door looking west / saved planting sightline",
-        "filename": "landscape-kitchen_photoreal.png",
+        "filename": "landscape-kitchen-context_photoreal.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "c3bdba473845e1dd5eaceaece127db86ec9135514171dc525f4fe7a4b8e12067",
+        "imageSHA256": "69450eb51ae98fbbc649c9d27320b924c0bc3754ac6257183a4c3cc195445397",
         "sourceRenderId": "EX33-B12",
         "sourceRenderIds": [
           "EX33-B12"
@@ -1451,9 +1475,10 @@
           ],
           "samples": 12,
           "denoising": false,
-          "seconds": 15.48,
+          "seconds": 25.16,
           "source": "43_Cedar_Exterior_EX33.blend",
-          "quality_note": "Installed Blender lacks OpenImageDenoise; unfiltered12sample native geometry reference."
+          "contextRevision": "R02 - owner confirmed west/north woods;east dirt CedarLane;south33",
+          "offParcelVegetationVisibility": "Current woodland context visible"
         },
         "mapDirectionDegrees": 265.0,
         "facing": "W",
@@ -1461,7 +1486,7 @@
         "proposedMapY": 45.212,
         "proposedMapLocationType": "Native camera projected on current overhead context plan"
       },
-      "asset": "assets/exterior-ex33/c3bdba473845e1dd5eac.webp"
+      "asset": "assets/exterior-ex33/69450eb51ae98fbbc649.webp"
     },
     {
       "record": {
@@ -1476,7 +1501,7 @@
         "filename": "guide-page-1.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1501,17 +1526,17 @@
         "filename": "guide-page-2.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "3c39eba4ad272df1cc0b40b1dad46b057d168a39f5ce1de89b2562637c909b18",
+        "imageSHA256": "e8c428d67b1610d15e886f0c128c7c3ffa75aaa7409eaa8d8969834373743ee7",
         "documentUrl": "assets/exterior-ex33/43_Cedar_Accepted_Exterior_EX33_Guide.pdf",
         "documentPage": 2,
         "documentLabel": "Open accepted exterior guide (3 pages)",
         "referenceStatus": "Owner accepted intent;native geometry controls"
       },
-      "asset": "assets/exterior-ex33/3c39eba4ad272df1cc0b.webp"
+      "asset": "assets/exterior-ex33/e8c428d67b1610d15e88.webp"
     },
     {
       "record": {
@@ -1526,7 +1551,7 @@
         "filename": "guide-page-3.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1551,7 +1576,7 @@
         "filename": "U19-page-01.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1576,7 +1601,7 @@
         "filename": "U19-page-02.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1601,7 +1626,7 @@
         "filename": "U19-page-03.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1626,7 +1651,7 @@
         "filename": "U19-page-04.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1651,7 +1676,7 @@
         "filename": "U19-page-05.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1676,7 +1701,7 @@
         "filename": "U19-page-06.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1701,7 +1726,7 @@
         "filename": "U19-page-07.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1726,7 +1751,7 @@
         "filename": "U19-page-08.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1751,7 +1776,7 @@
         "filename": "U19-page-09.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1776,7 +1801,7 @@
         "filename": "U19-page-10.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
@@ -1801,17 +1826,17 @@
         "filename": "site-overhead_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "e19d8ac1aab2c872aabe7865572dd115eb98fddf0de940f5006798c2ecef4339",
+        "imageSHA256": "25ed2e2741748fed0a9720207b5b80d7cd936077eb6bbeb5433b4fb4c67f52e5",
         "documentUrl": "assets/exterior-ex33/43_Cedar_Accepted_Exterior_EX33_Guide.pdf",
         "documentPage": 2,
         "documentLabel": "Open accepted exterior guide (3 pages)",
         "referenceStatus": "Owner accepted intent;native geometry controls"
       },
-      "asset": "assets/exterior-ex33/e19d8ac1aab2c872aabe.webp"
+      "asset": "assets/exterior-ex33/25ed2e2741748fed0a97.webp"
     },
     {
       "record": {
@@ -1826,17 +1851,17 @@
         "filename": "west-elevated_native.png",
         "designVersion": "EX33 - accepted exterior / R32 landscape / U19 utilities",
         "approval": "ACCEPTED DESIGN INTENT / FIELD VERIFY",
-        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
+        "notes": "Accepted exterior direction,20Dec2026. North30in / south bath24in actual overhangs, deeper rake/soffit, apex pendants and four side Craftsman brackets; front gable lighter treatment/clear white frames. Bronze regular2x2 grids with white casings; timber NORTH garage door. Horizontal main-wall clapboard; designated vertical gable/dormer panels. ADU SOUTH door/landing/tread/door-only path removed; retain south windows and EAST entry/walk. R32 grouped-Hetz planting retained. WEST woods(mostly eastern pine); NORTH woods; EAST small dirt Cedar Lane; SOUTH33Cedar. 33 Cedar is assumed context, not verified finished architecture. Native model controls geometry; field verification remains pending.",
         "sourceRevision": "EX33",
         "sourceSceneBasis": "Accepted facade32 with latest siteR32 and south-ADU-door removal",
         "publishedAt": "2026-12-20",
-        "imageSHA256": "0300cb724ad041cc2b6e99f488bd8970e96d4fbe8c7d823cc941ffa9e89bc6e9",
+        "imageSHA256": "e6006363ef8243b4fc8ea3555ff58b4e19e7f12d109d5e6d9be630282f86373c",
         "documentUrl": "assets/exterior-ex33/43_Cedar_Accepted_Exterior_EX33_Guide.pdf",
         "documentPage": 2,
         "documentLabel": "Open accepted exterior guide (3 pages)",
         "referenceStatus": "Owner accepted intent;native geometry controls"
       },
-      "asset": "assets/exterior-ex33/0300cb724ad041cc2b6e.webp"
+      "asset": "assets/exterior-ex33/e6006363ef8243b4fc8e.webp"
     }
   ],
   "metadata": {
@@ -1906,8 +1931,6 @@
         "A23 ADU side-door small timber landing",
         "A23 ADU landing to pool terrace path - 3ft6in"
       ],
-      "all_mesh_geometry_transforms_unchanged": true,
-      "materials_unmodified_by_patch": true,
       "retained_east_entry_walk": true,
       "facade32_comparison": {
         "compared": 567,
@@ -1927,18 +1950,42 @@
       },
       "plant_schedule": "R32 unchanged;26 editable root plants",
       "neighbor": "Latest R23 assumed two-gable charcoal33,4ft west projection/east-facing garage/pond, not confirmed elevations",
-      "scene_unit": "feet,East X,North Y"
+      "scene_unit": "feet,East X,North Y",
+      "door_removal_patch_preserved_existing_geometry": true,
+      "door_removal_patch_preserved_materials": true,
+      "owner_context_correction": {
+        "owner_context": {
+          "west": "Woods,mostly eastern pine",
+          "north": "Woods",
+          "east": "Cedar Lane,small dirt road",
+          "south": "33 Cedar"
+        },
+        "concept_tree_counts": {
+          "west": 32,
+          "north": 64
+        },
+        "tree_species_and_positions": "Visual woodland proxies,not a tree survey. In-parcel R32 landscape unchanged.",
+        "road": "Property-side alignment retained;assumed width set to60percent of the previous visual assumption and material changed to dirt. No measured road width asserted.",
+        "unchanged": "House,ADU,removed south door/landing/path,R32 plants,pool,hardscape,fence,33andpond.",
+        "native_visibility": "Off-parcel foreground woodland hidden for outside-lot facade cameras only,for architectural legibility;positions never moved."
+      }
     },
     "removed": [
       "ADU south door",
       "south-door landing/tread",
       "door-only hardscape branch"
     ],
+    "ownerConfirmedSurroundings": {
+      "west": "Woods,mostly eastern pine",
+      "north": "Woods",
+      "east": "Cedar Lane,small dirt road",
+      "south": "33 Cedar"
+    },
     "assumptions": "33 Cedar geometry/roof/finish is assumed;R32 planting conceptual established size;U19 schematic routes."
   },
-  "plan": "assets/exterior-ex33/e19d8ac1aab2c872aabe.webp",
+  "plan": "assets/exterior-ex33/25ed2e2741748fed0a97.webp",
   "plan_info": {
-    "notes": "EX33 north-up native context plan; East is right. Cameras projected from saved Blender positions; those outside map extent have no false pins. Existing/site-photo map remains unchanged. Boundaries,neighbor33,grades and utilities are planning assumptions,not a field survey."
+    "notes": "EX33 north-up native context plan; East is right. WEST/NORTH woods, EAST small dirt Cedar Lane, SOUTH33Cedar. Cameras projected from saved Blender positions; those outside map extent have no false pins. Existing/site-photo map remains unchanged. Boundaries,neighbor33,grades and utilities are planning assumptions,not a field survey."
   },
   "notes": [
     {

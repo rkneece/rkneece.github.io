@@ -7,3 +7,5 @@ Accepted design includes north30in/bath24in actual overhangs,deeper rake and sof
 Production baseline:55828bf40f13a555c0c290d135075588e0ed2a56. Apply `python releases/exterior-ex33/rebuild_viewer.py BASELINE.html OUTPUT.html` to that baseline. PATCH_DATA.json and versioned public display assets fully reproduce the viewer patch. Private originals,source scene,both rejected and selected photographic candidates,prompts and source provenance are tracked in model repository branch finish/exterior-planner-ex33 and the permanent archive receipts in central issue41.
 
 Candidate must be committed before desktop/mobile browser QA. `node releases/exterior-ex33/check-exterior.cjs` verifies all public hashes,prior-record/image preservation,40new records,source navigation,PDF pages and map orientation. Existing ADU tests keep their fixed floor-local counts while allowing other-floor additions.
+
+Owner-confirmed setting correction R02:west woods(mostly eastern pine),north woods,east small dirt CedarLane,south33Cedar.All16native references refreshed;4affected photoreal surroundings corrected.

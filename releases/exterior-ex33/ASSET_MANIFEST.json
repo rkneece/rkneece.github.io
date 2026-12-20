@@ -2,8 +2,8 @@
   "assets": [
     {
       "path": "sites/43cedar/interactive_map/assets/exterior-ex33/43_Cedar_Accepted_Exterior_EX33_Guide.pdf",
-      "bytes": 6047903,
-      "sha256": "18644d5bbe8338bc7f3b94f219f3f4252c950828ecc1814846bae12e6d4815b0"
+      "bytes": 6199145,
+      "sha256": "936a923a2e3efb4928f41eb35e52476491e46be6aea43fd84d84c6d53d057630"
     },
     {
       "path": "sites/43cedar/interactive_map/assets/exterior-ex33/43_Cedar_All_Trench_Routes_U19_Print.pdf",
@@ -11,84 +11,84 @@
       "sha256": "33478f26c94ab1d6d1413f90129f27d2ca1effbaf5afab48b6298207cb6e4949"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/dd8f4972807e022ad74b.webp",
-      "bytes": 102524,
-      "sha256": "b6d616a88fa30edc78f6691d44190229ae6b0162bffbad6967938e3b818025c6"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/564bb263e148a0b30d45.webp",
+      "bytes": 102704,
+      "sha256": "87da4d69acb2c7cd0eeda1d56feb1c7cba98f38c390704c3f23fa9a5f196c7a8"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/ae0e9a41be1e09693e46.webp",
-      "bytes": 97816,
-      "sha256": "a6d699417c8017d87e13ca9e582cd6216261de22c6337265e649be884de2138a"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/a451af8196f7460640f8.webp",
+      "bytes": 121060,
+      "sha256": "6558e26f7e82397de2a4327a6e5f334c19d0b64dab80500a13fd8a7bfec55e35"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/8046b1b945ff6d110a51.webp",
-      "bytes": 114940,
-      "sha256": "e2a7f1e296911558c8d751f24dd640f78e674e8b4c40a095d4a9d2d54e418dc2"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/96ef937f805c3877e493.webp",
+      "bytes": 140682,
+      "sha256": "95c08b139e5d0efc3da2fea00b807f23d70e8a32c5be3b33f5a8b17aa1aba047"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/064d964e66ffe591d355.webp",
-      "bytes": 84272,
-      "sha256": "aadbee0036adea0f93946488d27d12ad5448c116d99caa01c178a4b2552737fb"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/809507374d264620a0ed.webp",
+      "bytes": 101342,
+      "sha256": "d7520ae15c56fd9df35bbd41a816bb4438e67aed1ce57f836dd4cbf4ed2e0f28"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/4bfb1486794b92bffd35.webp",
-      "bytes": 106766,
-      "sha256": "fadd8b970c8d17a50979981a88eaba42c80e9c5d9df9e0bb395791b4123ca36a"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/2e6b1717af8865138b83.webp",
+      "bytes": 122694,
+      "sha256": "a4213538d2fcaa8c5dcfa924ad433cf7e38b8dd8d60cf2eb5cc2d54d6391e47c"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/bad02fda3a0de00c43f0.webp",
-      "bytes": 71122,
-      "sha256": "dd245b7e862aba3b6eeee69d9082a486be2be38ef90d1635b803fac8e03e1824"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/7b99ea8832581d5d9d36.webp",
+      "bytes": 70178,
+      "sha256": "9f5a4d486a40f3dbb3bfc87e2506527d0432cc05e5ae5ef680e4dea66fd128e4"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/6f901233cabdadc73895.webp",
-      "bytes": 73666,
-      "sha256": "f3b2ebc8ed47e384be020293fc36ca1a392a00502be867d36f4966942cbb8a3b"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/77a86da42d1f96447439.webp",
+      "bytes": 91520,
+      "sha256": "172c4138e227132ea8ea34b0ca491bc8b379c38a07c8c38bd16fad6fac5a9219"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/0300cb724ad041cc2b6e.webp",
-      "bytes": 51520,
-      "sha256": "71b8df1bdd03fdda564100be094d57fb1f4b875fc5e57107d4013255af728548"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/e6006363ef8243b4fc8e.webp",
+      "bytes": 64762,
+      "sha256": "516382d19bb150cdbcdaa3144051bdf44ae313a8e8f436185dbaebac0feca4ba"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/4cc272e6875b701d493a.webp",
-      "bytes": 47456,
-      "sha256": "e43600b4b72dd02b272fc4c41ec1ea34bb6c0c582468ccec5b700538f09b84ae"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/02a59c6d3e12cf09a947.webp",
+      "bytes": 68774,
+      "sha256": "5b3f17962d56da39116fff29be28cb842ac9815239c42997d66163ba6fb077aa"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/6d0d7761fbe0ff04a61d.webp",
-      "bytes": 94496,
-      "sha256": "4f1d732e1853ea8e3cad67be8ca6b772e2d925a6595596edf820fcb9081a08c1"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/d3646207ef00b6d3bce0.webp",
+      "bytes": 95892,
+      "sha256": "9ed75732269d1f7c3494eac35c00a412eb87dee4ea0b119d8feea48b4ab2cc22"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/7cb65ce507dad7f0aed4.webp",
-      "bytes": 111654,
-      "sha256": "21a28743972d9ab51c05fe2710e043776356d3048275898eda0822f89fa20d4e"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/4aa0e3959cf34833f386.webp",
+      "bytes": 110820,
+      "sha256": "2062ee510309480f74e8872ead37f5a3304c0eab07d30296420816de2f97a77b"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/358fa41ed25141b1a37b.webp",
-      "bytes": 97844,
-      "sha256": "6dd6c96a77b1d2beb21e921f6568fa2e8cc4898a444e653697c51700331e7729"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/ba18ede75187b9000a35.webp",
+      "bytes": 121064,
+      "sha256": "01545504d4da2116d4ed941ed660c6b0504cf6e997f2be72c807f35c5aad749b"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/ea125f63f9b84fdf21c3.webp",
-      "bytes": 97376,
-      "sha256": "146e92e4ed518717642ab804bc3318f8fb02d4b266a32c0f31bf80be6f6f98ad"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/affbcae3a2eec4f98e0e.webp",
+      "bytes": 104590,
+      "sha256": "4db74365097fa4d0e1335a058f996bcb4d0e337030f2a4e18af57f329e39d2ae"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/6cba637e9da971841ba5.webp",
-      "bytes": 114476,
-      "sha256": "171172838040dead2437c1666e88ffa7fa8678a9e74e5b4173eed55d83154f96"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/17fde259c27e1c7e4889.webp",
+      "bytes": 119790,
+      "sha256": "aa5e422721418fc900a280f4150a4d326714e2fe5f4a7627850b5a7cbd170bc3"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/85d8d0cbac18bd6b1fce.webp",
-      "bytes": 64440,
-      "sha256": "8d321ac0ee0a780a8bf0ef6ad6397a7c729cd0657d160cf1916baf1567ef3478"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/59fdb0aea14dac09672a.webp",
+      "bytes": 69332,
+      "sha256": "267aeb57caf7e1c5d593cd2ceb20590694e24cbc273bab58967d6e6d9f0346b2"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/e19d8ac1aab2c872aabe.webp",
-      "bytes": 54300,
-      "sha256": "aaccf15002693816d53deec9cf3da5dcb7e62b8e314e541c38d7a2c349a34add"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/25ed2e2741748fed0a97.webp",
+      "bytes": 82966,
+      "sha256": "0e0ea3d608c853d13833ef4cb1fb3cbec1fc044dad00cbe8aa4085a57f6bb123"
     },
     {
       "path": "sites/43cedar/interactive_map/assets/exterior-ex33/ddc3b3f8dcc1f62b3945.webp",
@@ -106,19 +106,19 @@
       "sha256": "c758aaf371b2e02c60127409e179f185c141b052372064303d4c965d758c9f70"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/fbb2611031242fc720f8.webp",
-      "bytes": 454452,
-      "sha256": "2eab4dcc4c722bab4665c35a527171997dfbf1fb7060bdf4d579e58b1ac44bf8"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/bfd2a4bc0826eed17b88.webp",
+      "bytes": 507236,
+      "sha256": "8ebe1835534c498b3ddf026642358aa84c3c9c3667e66c6f4d994c2903eea771"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/19ad77e2d5195054c530.webp",
-      "bytes": 520850,
-      "sha256": "b1ec9b41470803813665b4a8fc6c86be8a088f1c1becbb134834ba783c5adca7"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/ff68499711b336b3bc86.webp",
+      "bytes": 568810,
+      "sha256": "65a57ffb754b11eeef39fb8a9a162eafcbb14c0398056905a855b62575f840b7"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/f7fdfe73184da10068e5.webp",
-      "bytes": 501206,
-      "sha256": "a130cf604fb7f1a9656568f47a3c81a3f32119ec2c7722b07d3794bd995ea55f"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/2d4212e3383721375832.webp",
+      "bytes": 512586,
+      "sha256": "e2a0ba82ab5b2331d869bbcd545b93e356b209d9949606156c5bfc1ceaaffc38"
     },
     {
       "path": "sites/43cedar/interactive_map/assets/exterior-ex33/df4ed3715a3e52ac6a3a.webp",
@@ -131,9 +131,9 @@
       "sha256": "efca4058ecad0683bf835ca0c98cf2b8147280008afc2466e0caa72d3122043b"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/c3bdba473845e1dd5eac.webp",
-      "bytes": 274174,
-      "sha256": "78db072d1c854c485bfdd5cdaba61165ee6ec4c003178e84f49f9b31a4313ab9"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/69450eb51ae98fbbc649.webp",
+      "bytes": 530798,
+      "sha256": "e1520709ca6c398622080e80d99c0ab4b2a9c14be8000177e9ac15c2750cdfee"
     },
     {
       "path": "sites/43cedar/interactive_map/assets/exterior-ex33/ddffc3a8da45ad7d2cc0.webp",
@@ -141,9 +141,9 @@
       "sha256": "b7c03941a42dc249d4cd5d3ad0579332f836a2a9089fecb8fbd1c0ebc0003079"
     },
     {
-      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/3c39eba4ad272df1cc0b.webp",
-      "bytes": 97794,
-      "sha256": "886267cc000bb2603c604ddbdd6f7aa744e70895ef335d81d8dc0aa11d5ae055"
+      "path": "sites/43cedar/interactive_map/assets/exterior-ex33/e8c428d67b1610d15e88.webp",
+      "bytes": 109024,
+      "sha256": "e1a6f6bcce10a09fdb343712191bf145c20f073fcbefec66bf3da93fffaf0bc0"
     },
     {
       "path": "sites/43cedar/interactive_map/assets/exterior-ex33/60495975d7d604e5a0e7.webp",

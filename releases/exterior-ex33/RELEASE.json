@@ -65,8 +65,6 @@
       "A23 ADU side-door small timber landing",
       "A23 ADU landing to pool terrace path - 3ft6in"
     ],
-    "all_mesh_geometry_transforms_unchanged": true,
-    "materials_unmodified_by_patch": true,
     "retained_east_entry_walk": true,
     "facade32_comparison": {
       "compared": 567,
@@ -86,12 +84,36 @@
     },
     "plant_schedule": "R32 unchanged;26 editable root plants",
     "neighbor": "Latest R23 assumed two-gable charcoal33,4ft west projection/east-facing garage/pond, not confirmed elevations",
-    "scene_unit": "feet,East X,North Y"
+    "scene_unit": "feet,East X,North Y",
+    "door_removal_patch_preserved_existing_geometry": true,
+    "door_removal_patch_preserved_materials": true,
+    "owner_context_correction": {
+      "owner_context": {
+        "west": "Woods,mostly eastern pine",
+        "north": "Woods",
+        "east": "Cedar Lane,small dirt road",
+        "south": "33 Cedar"
+      },
+      "concept_tree_counts": {
+        "west": 32,
+        "north": 64
+      },
+      "tree_species_and_positions": "Visual woodland proxies,not a tree survey. In-parcel R32 landscape unchanged.",
+      "road": "Property-side alignment retained;assumed width set to60percent of the previous visual assumption and material changed to dirt. No measured road width asserted.",
+      "unchanged": "House,ADU,removed south door/landing/path,R32 plants,pool,hardscape,fence,33andpond.",
+      "native_visibility": "Off-parcel foreground woodland hidden for outside-lot facade cameras only,for architectural legibility;positions never moved."
+    }
   },
   "removed": [
     "ADU south door",
     "south-door landing/tread",
     "door-only hardscape branch"
   ],
+  "ownerConfirmedSurroundings": {
+    "west": "Woods,mostly eastern pine",
+    "north": "Woods",
+    "east": "Cedar Lane,small dirt road",
+    "south": "33 Cedar"
+  },
   "assumptions": "33 Cedar geometry/roof/finish is assumed;R32 planting conceptual established size;U19 schematic routes."
 }
