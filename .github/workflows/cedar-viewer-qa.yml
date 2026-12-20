@@ -15,6 +15,8 @@ on:
       - '.github/workflows/cedar-viewer-qa.yml'
       - 'ops/cedar-release/check-viewer.cjs'
       - 'sites/43cedar/interactive_map/**'
+      - 'releases/adu-east-loft-r07/**'
+      - 'releases/proposed-resources-20261120/check-resources.cjs'
 
 permissions:
   contents: read
@@ -52,3 +54,18 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
           export CEDAR_BROWSER=/usr/bin/google-chrome
           node releases/proposed-resources-20261120/check-resources.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Check ADU current views, history, source links and PDF actions
+        if: hashFiles('releases/adu-east-loft-r07/check-adu.cjs') != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          node releases/adu-east-loft-r07/check-adu.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/adu-east-loft-r07/qa-output/BROWSER_QA.json') != ''
+        with:
+          name: adu-r07-viewer-qa
+          path: releases/adu-east-loft-r07/qa-output/*
+
