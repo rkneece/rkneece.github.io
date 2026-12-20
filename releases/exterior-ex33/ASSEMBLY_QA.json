@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "baseline_records": 729,
+  "retained_records": 729,
+  "unmodified_records": 728,
+  "deliberate_history_move": "RES34 -> Proposed - Tests",
+  "new_records": 40,
+  "total_records": 769,
+  "original_assets_unchanged": true,
+  "ADU_records_and_plans_unchanged": true,
+  "existing_plans_unchanged": true,
+  "new_counts": {
+    "Proposed \u00b7 Render": 16,
+    "Proposed \u00b7 Photoreal": 9,
+    "Proposed \u00b7 Resources": 15
+  }
+}

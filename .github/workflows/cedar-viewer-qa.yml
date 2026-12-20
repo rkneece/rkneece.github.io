@@ -16,6 +16,7 @@ on:
       - 'ops/cedar-release/check-viewer.cjs'
       - 'sites/43cedar/interactive_map/**'
       - 'releases/adu-east-loft-r07/**'
+      - 'releases/exterior-ex33/**'
       - 'releases/proposed-resources-20261120/check-resources.cjs'
 
 permissions:
@@ -69,3 +70,17 @@ jobs:
           name: adu-r07-viewer-qa
           path: releases/adu-east-loft-r07/qa-output/*
 
+
+      - name: Check accepted exterior galleries, preservation, source links and utility PDFs
+        if: hashFiles('releases/exterior-ex33/check-exterior.cjs') != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          node releases/exterior-ex33/check-exterior.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/exterior-ex33/qa-output/BROWSER_QA.json') != ''
+        with:
+          name: exterior-ex33-viewer-qa
+          path: releases/exterior-ex33/qa-output/*
