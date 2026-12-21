@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/0475dd6dc2e061b4f3aa.webp",
+      "bytes": 103622,
+      "sha256": "89ca76ce0a9608f5b7a54e3aac7cf00526a29258fd5888d8ae5b9a587285d8b8"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/122c20e002c08c810c0d.webp",
+      "bytes": 129102,
+      "sha256": "cc1324cda63cbe0017025a2fafa1bdc8a777cf0587f944f4a9b4638497f68642"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/22786bacf19fb79eb056.webp",
+      "bytes": 104248,
+      "sha256": "be8a7e4f288e7053b663e88b5b39174f95d312270da9207d1e16847a85f8a81d"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/3d65d71f87ed8ace843a.webp",
+      "bytes": 162236,
+      "sha256": "24307f73f4f2610595ef1259961bdab4c5668d27421d1d7286cfb52dcc7b76f2"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/43_Cedar_Accepted_Exterior_EX33_U20_Guide.pdf",
+      "bytes": 6083631,
+      "sha256": "8eed8134fd275dae2c34746cfa5f7e721cd8aa04ea1c754a21cf86de3ae9f9ff"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/43_Cedar_All_Trench_Routes_U20_Print.pdf",
+      "bytes": 5994434,
+      "sha256": "96b8716db0021795633d6307ca49c6965ac990dbe61daedc6b7865e47f7d7da5"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/43_Cedar_East_West_Trench_U20.pdf",
+      "bytes": 55030,
+      "sha256": "144ac61677274791728a91139faa57fbb651c713602ebf055aaf81db56ce744e"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/806e1eedc889ce56ab6a.webp",
+      "bytes": 121518,
+      "sha256": "60d20bb1822c598e12724716dc4f606a3de4267d80b7bf0eaec84847ca3c3aec"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/928375d188c3da6a315b.webp",
+      "bytes": 125536,
+      "sha256": "eab05169b0e5bc95dcb83054e63edffd206e16e9f31ae034cc19841ddd5cff92"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/929e365a79cd54f48c9e.webp",
+      "bytes": 118684,
+      "sha256": "ae570b24a3ba7f39b639c8e8398cd05b9c2b430ab08c650ee93f62c2db8903a0"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/958b298872bbe86a1e56.webp",
+      "bytes": 119510,
+      "sha256": "c280a1968139ff99b36e4b16f52b40445763132c540f6a186a209b96812881d2"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/a65c11a4f074885addba.webp",
+      "bytes": 429794,
+      "sha256": "ec9f6fe6e1739632499062e2bd6e77960f61dd9f7052b0e374abb8878f8f1c67"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/adf8028e8b95dd504e7d.webp",
+      "bytes": 197158,
+      "sha256": "13829a2da679b305f2fe2bf75a6d5ea1e9f092c63dc7c3f13a1c8e6d5cda4c64"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/aea613e8cd9ea9c133ee.webp",
+      "bytes": 127658,
+      "sha256": "b927c499192a54b6ce32a00edea1f8a2d5c0f0d4d980a30b60db9c87ac7cc689"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/ec321482f9a85249cd94.webp",
+      "bytes": 99550,
+      "sha256": "3cd98d09b644575eb9aad5a7dacd70164b17a164fca2170e72620f5b7308a6ef"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/trench-u20/ef5a3fa78560c58e85bd.webp",
+      "bytes": 186442,
+      "sha256": "229250dbaabc26ef92cb9021c07a9ae4a12af786d3799fb2b178aee9f4796a17"
+    }
+  ]
+}

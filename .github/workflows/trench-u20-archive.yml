@@ -1,0 +1,46 @@
+name: U20 coordinated trench release archive
+on:
+  push:
+    branches: [release/trench-u20-20261220]
+    paths:
+      - 'sites/43cedar/interactive_map/assets/exterior-ex33/**'
+      - 'releases/exterior-ex33/**'
+      - 'releases/trench-u20/**'
+      - 'sites/43cedar/interactive_map/assets/trench-u20/**'
+      - '.github/workflows/trench-u20-archive.yml'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          project_id: cedar-assets
+          workload_identity_provider: projects/293109622606/locations/global/workloadIdentityPools/cedar-github/providers/github
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db
+      - name: Verify every public file and package the exact candidate
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile
+          p=Path('releases/exterior-ex33');m=json.loads((p/'ASSET_MANIFEST.json').read_text());files=[]
+          for a in m['assets']:
+              f=Path(a['path']);assert f.stat().st_size==a['bytes'];assert hashlib.sha256(f.read_bytes()).hexdigest()==a['sha256'];files.append(f)
+          files += [f for f in p.iterdir() if f.is_file() and f.suffix in {'.json','.py','.cjs','.md'}]
+          files += [f for f in Path('releases/trench-u20').iterdir() if f.is_file()]
+          files.append(Path('sites/43cedar/interactive_map/index.html'))
+          with zipfile.ZipFile(p/'43_Cedar_U20_Public_Release_Archive.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for f in sorted(set(files)):z.write(f,f.as_posix())
+          print('Verified44current public assets and packaged exact viewer with reproducible release source')
+          PY
+      - name: Archive and independently read back the complete public release
+        run: python ops/cedar-archive/archive.py --issue 42 --receipt archive-receipts/trench-u20-public.json releases/exterior-ex33/43_Cedar_U20_Public_Release_Archive.zip releases/exterior-ex33/ASSET_MANIFEST.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trench-u20-complete-public-archive-receipt
+          path: archive-receipts/*.json
