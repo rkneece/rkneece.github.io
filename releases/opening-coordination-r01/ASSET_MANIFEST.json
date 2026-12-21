@@ -1,0 +1,15 @@
+{
+  "issue": 44,
+  "assets": [
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r01/43_Cedar_Opening_Coordination_OC01.html",
+      "bytes": 18146,
+      "sha256": "7090b5fa1e88279c7d18e4668affc758f1124e7d7b0b8bce19f64e129d1314ea"
+    },
+    {
+      "path": "releases/opening-coordination-r01/SCHEDULE.json",
+      "bytes": 16782,
+      "sha256": "c665c4a70a4d9b48898719b76c9320a4a7f0ee58663277a448881283250f9242"
+    }
+  ]
+}
