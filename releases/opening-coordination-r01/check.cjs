@@ -41,6 +41,6 @@ async function main(){
   await page.goto(url+'?floor=F1&stage=render&photo=B05');await page.locator('#photoDialog').waitFor({state:'visible'});assert((await page.locator('#photoTitle').textContent()).includes('Dining'));
   assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();server.close();}
- const result={passed:true,recordsPreserved:data.photos.length,scheduleRows:release.rows.length,checks,newNative:0,newPhotoreal:0};fs.writeFileSync(path.join(out,'BROWSER_QA.json'),JSON.stringify(result,null,2));console.log('COORDINATION_QA '+JSON.stringify(result));
+ const result={passed:true,recordsPreserved:data.photos.length,scheduleRows:release.rows.length,checks,newNative:release.newNativeRenders,newPhotoreal:release.newPhotoreals};fs.writeFileSync(path.join(out,'BROWSER_QA.json'),JSON.stringify(result,null,2));console.log('COORDINATION_QA '+JSON.stringify(result));
 }
 main().catch(e=>{console.error(e);process.exit(1)});

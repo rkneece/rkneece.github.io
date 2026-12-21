@@ -18,6 +18,7 @@ on:
       - 'releases/adu-east-loft-r07/**'
       - 'releases/exterior-ex33/**'
       - 'releases/proposed-resources-20261120/check-resources.cjs'
+      - 'releases/**/check*'
 
 permissions:
   contents: read
