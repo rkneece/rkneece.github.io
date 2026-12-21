@@ -99,3 +99,17 @@ jobs:
         with:
           name: architectural-drawings-viewer-qa
           path: releases/bruce-drawings-20261209/qa-output/*
+
+      - name: Verify interior and exterior coordination schedule and preserved imagery
+        if: hashFiles('releases/opening-coordination-r01/check.cjs') != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          node releases/opening-coordination-r01/check.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/opening-coordination-r01/qa-output/BROWSER_QA.json') != ''
+        with:
+          name: opening-coordination-viewer-qa
+          path: releases/opening-coordination-r01/qa-output/*
