@@ -1,0 +1,46 @@
+{
+  "id": "F2-B2-A",
+  "path": "F2-B2-A.png",
+  "source_scene_sha256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+  "camera": {
+    "name": "OC02 F2 bedroom two",
+    "matrix": [
+      [
+        0.6671196818351746,
+        -0.19950711727142334,
+        0.7177382707595825,
+        20.0
+      ],
+      [
+        0.744950532913208,
+        0.17866303026676178,
+        -0.6427505016326904,
+        -9.699999809265137
+      ],
+      [
+        -1.8507737564732452e-09,
+        0.9634710550308228,
+        0.2678125500679016,
+        14.699999809265137
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 24.0,
+    "type": "PERSP",
+    "ortho_scale": 6.0
+  },
+  "engine": "CYCLES",
+  "samples": 48,
+  "lighting_overrides": [],
+  "denoising": false,
+  "cutaway": false,
+  "hidden_geometry_note": "No room-view geometry hidden",
+  "seconds": 207.24,
+  "sha256": "35490101a1ef6254e7390f2944e88053e22167d7fe07473ded16bcde11d09e97",
+  "status": "UNREVIEWED WORKING STUDY"
+}

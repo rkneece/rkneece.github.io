@@ -1,0 +1,145 @@
+{
+  "issue": 44,
+  "revision": "OC02",
+  "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+  "modelCommit": "db6312172618e6cdb1b2586bf5254f41305834b5",
+  "nativeCount": 10,
+  "photorealCount": 2,
+  "assets": [
+    {
+      "path": "releases/opening-coordination-r02/REVIEWED_VIEWS.json",
+      "bytes": 6085,
+      "sha256": "58072e1a0b48d81baae11d53a5c3ffc9a2caee0c48859653f652239a61fea45b"
+    },
+    {
+      "path": "releases/opening-coordination-r02/SCHEDULE.json",
+      "bytes": 18163,
+      "sha256": "b0370d449698ef1ff6230a25dbb4f7c8823ec9c182f6b8eddfa9b4c26e076843"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/43_Cedar_Opening_Coordination_OC02.html",
+      "bytes": 11161,
+      "sha256": "b4694201b7b834b8c9bae029283bd8acddb7c984adc650f8a4a79aa03c6656e3"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B05.json",
+      "bytes": 1020,
+      "sha256": "46446c7943c2b3149b8b44484633f81b67677ffc8b58937bbcc7d5c425956e94"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B05.png",
+      "bytes": 1208324,
+      "sha256": "3add50d724fd3c26a712456d87809bbe348817aff6c15a9de43d81030f44b0aa"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B39.json",
+      "bytes": 1230,
+      "sha256": "db2f2fb0a2a0622ef5e17fcedcd1d67d396a2a1467c56ea86346ade2fdc2fc16"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B39.png",
+      "bytes": 1074848,
+      "sha256": "173f98cf2c9efb2e48522f89a628ffcb571179ad814dd0678906f07a7a4fa085"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B39_photoreal.json",
+      "bytes": 882,
+      "sha256": "6ca76ccccf80136cb8794f784eb7f14fb4181ba98a1dacf408c3fa484bf458c6"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B39_photoreal.png",
+      "bytes": 1880170,
+      "sha256": "bf56278c2dec34bf9b66db21f87bb45fb259effe91ec858c77140341289ae46a"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B51.json",
+      "bytes": 1919,
+      "sha256": "a7d546496d695d75ddb27d58bbc78d9d9dc982c72b601138a6935f30f0eda9d0"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B51.png",
+      "bytes": 1313035,
+      "sha256": "3ba5971bf2df061c8d8ba700605c855142273da77c7c49083f64c18696750ddc"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B69.json",
+      "bytes": 1938,
+      "sha256": "3f17ea12a01b6222e51a04eebba1dfdc27f0e713c566bcb57dbc94406513d093"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B69.png",
+      "bytes": 1292643,
+      "sha256": "5c8827b27ef5b2f907e64ea9794204ddadc1cd3a7949ef9358da6bd78cafadbb"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B70.json",
+      "bytes": 1935,
+      "sha256": "87f288e56dcd7229464b9ffe41c7adc1635ebce7367e99a22c4868080640a6d4"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F1-B70.png",
+      "bytes": 1235252,
+      "sha256": "49bfc5ea4634054862bc8b0e04d0812e7ce9de593e6a53cabb1beb2b3f0dd039"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-B1-A.json",
+      "bytes": 1030,
+      "sha256": "68d213ea90ec02b1fb5051521d5a8b0614416dfb9c0ea5f9754187063aa7e084"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-B1-A.png",
+      "bytes": 1082303,
+      "sha256": "4d59368e0904d6fcac62f3daf1ed5956c2bc871f6a9e6ab59d0451270eff0d6f"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-B1-A_photoreal.json",
+      "bytes": 1013,
+      "sha256": "64a6ad1c357baa08f7436b9deffc719e138b08435746b1e49b50d83fa69d253e"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-B1-A_photoreal.png",
+      "bytes": 2166267,
+      "sha256": "ea558348e4e2da67683f482a1e778039a065d48cc5676d61b8cf361ed72d0696"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-B2-A.json",
+      "bytes": 1031,
+      "sha256": "11257b2c8481ff0d758c77394d4ad227f357aa78e4d05c7193bd37e11312083d"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-B2-A.png",
+      "bytes": 1025472,
+      "sha256": "35490101a1ef6254e7390f2944e88053e22167d7fe07473ded16bcde11d09e97"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-HB-A.json",
+      "bytes": 1127,
+      "sha256": "dcf7a3754a216d41bc2b3d548e08efacd2515ed725348db74ec9168f23e6cce3"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-HB-A.png",
+      "bytes": 1173841,
+      "sha256": "e9324d7f57190b3ad056bda15597c819745582690f7493afb3c573bcfc404da5"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-PB-A.json",
+      "bytes": 1200,
+      "sha256": "d91707aa81b197bfe531a03c543d9de55299ce942e0a9dcd9034e260be2c60f1"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-PB-A.png",
+      "bytes": 1086293,
+      "sha256": "f8615735957af631022b0710ee9a0658c6608dd2c429f62b4324aa93d8cf206a"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-PLAN.json",
+      "bytes": 901,
+      "sha256": "873901a35ada1a38826261ce9e175bf3e1dfd0c43fda147738fe813711899d16"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/opening-coordination-r02/F2-PLAN.png",
+      "bytes": 830028,
+      "sha256": "b4d332a1c6a759a6f1461f2b661c8245ba38630fcfd0ce367892ddf49ee223ed"
+    }
+  ]
+}
