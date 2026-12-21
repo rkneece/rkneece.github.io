@@ -1,0 +1,44 @@
+name: OC01 opening coordination archive
+on:
+  push:
+    branches: [release/interior-exterior-reconciliation-20261220]
+    paths:
+      - 'sites/43cedar/interactive_map/**'
+      - 'releases/opening-coordination-r01/**'
+      - '.github/workflows/opening-coordination-archive.yml'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          project_id: cedar-assets
+          workload_identity_provider: projects/293109622606/locations/global/workloadIdentityPools/cedar-github/providers/github
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db
+      - name: Package exact viewer, schedule and provenance
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile
+          root=Path('releases/opening-coordination-r01')
+          manifest=json.loads((root/'ASSET_MANIFEST.json').read_text())
+          files=[Path(a['path']) for a in manifest['assets']]
+          for a in manifest['assets']:
+              assert hashlib.sha256(Path(a['path']).read_bytes()).hexdigest()==a['sha256']
+          files += [p for p in root.iterdir() if p.is_file()]
+          files.append(Path('sites/43cedar/interactive_map/index.html'))
+          with zipfile.ZipFile(root/'43_Cedar_OC01_Release.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(set(files)):z.write(p,p.as_posix())
+          PY
+      - name: Archive exact release with independent readback
+        run: python ops/cedar-archive/archive.py --issue 44 --receipt archive-receipts/oc01.json releases/opening-coordination-r01/43_Cedar_OC01_Release.zip releases/opening-coordination-r01/ASSET_MANIFEST.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: opening-coordination-archive-receipt
+          path: archive-receipts/*.json
