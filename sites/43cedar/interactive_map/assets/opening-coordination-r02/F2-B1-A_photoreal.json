@@ -1,0 +1,16 @@
+{
+  "id": "OC02-F2-B1-A-P",
+  "type": "AI finish study",
+  "native_reference_id": "OC02-F2-B1-A",
+  "native_reference_sha256": "4d59368e0904d6fcac62f3daf1ed5956c2bc871f6a9e6ab59d0451270eff0d6f",
+  "source_scene_sha256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+  "sha256": "ea558348e4e2da67683f482a1e778039a065d48cc5676d61b8cf361ed72d0696",
+  "status": "REVIEWED_WORKING_STUDY; owner approval pending",
+  "review": "Camera crop, bed arrangement and visible window arrangement compared visually to native. Photoreal materials/outdoor detail remain illustrative; native model controls geometry. Left part of wider3-section west group is outside/occluded in this camera; preserve visible crop.",
+  "geometry_limits": [
+    "No dimensional proof from AI imagery",
+    "Upstairs ceiling height provisional",
+    "Stair/hall and other-room conflicts not resolved by this finish study"
+  ],
+  "native_geometry_scene_sha256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b"
+}

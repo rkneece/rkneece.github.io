@@ -1,0 +1,37 @@
+name: OC02 interior working-study archive
+on:
+  push:
+    branches: [release/oc02-interiors-20261220]
+    paths: ['sites/43cedar/interactive_map/**','releases/opening-coordination-r02/**','.github/workflows/oc02-interior-archive.yml']
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          project_id: cedar-assets
+          workload_identity_provider: projects/293109622606/locations/global/workloadIdentityPools/cedar-github/providers/github
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db
+      - name: Archive exact native views and release provenance
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile,subprocess
+          rel=Path('releases/opening-coordination-r02');m=json.loads((rel/'ASSET_MANIFEST.json').read_text());assets=[]
+          for a in m['assets']:
+              p=Path(a['path']);assert hashlib.sha256(p.read_bytes()).hexdigest()==a['sha256'];assets.append(p)
+          with zipfile.ZipFile(rel/'43_Cedar_OC02_Viewer_Release.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(set(assets+[p for p in rel.iterdir()if p.is_file()and p.suffix!='.zip']+[Path('sites/43cedar/interactive_map/index.html')])):z.write(p,p.as_posix())
+          natives=[str(p)for p in assets if p.suffix=='.png']
+          subprocess.run(['python','ops/cedar-archive/archive.py','--issue','44','--receipt','archive-receipts/oc02-viewer.json',*natives,str(rel/'43_Cedar_OC02_Viewer_Release.zip'),str(rel/'ASSET_MANIFEST.json')],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oc02-viewer-archive
+          path: archive-receipts/*.json

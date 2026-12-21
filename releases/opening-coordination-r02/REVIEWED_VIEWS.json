@@ -1,0 +1,112 @@
+[
+  {
+    "nativeId": "F2-PLAN",
+    "id": "OC02-F2-PLAN",
+    "floor": "F2",
+    "zone": "Whole Floor",
+    "title": "Upstairs cutaway \u00b7 two bedrooms and two baths",
+    "notes": "North-up cutaway of the Bruce December9 plan in the exterior shell. Ceilings and other-floor geometry removed only for overhead. Stair opening retained; rise/headroom unresolved.",
+    "sha256": "b4d332a1c6a759a6f1461f2b661c8245ba38630fcfd0ce367892ddf49ee223ed",
+    "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F2-B1-A",
+    "id": "OC02-F2-B1-A",
+    "floor": "F2",
+    "zone": "Primary Bedroom",
+    "title": "Upstairs primary bedroom \u00b7 west window study",
+    "notes": "King bed and current exterior west group. Flat8ft room height is provisional; window size/location follows exterior study.",
+    "sha256": "4d59368e0904d6fcac62f3daf1ed5956c2bc871f6a9e6ab59d0451270eff0d6f",
+    "sourceSceneSHA256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F2-B2-A",
+    "id": "OC02-F2-B2-A",
+    "floor": "F2",
+    "zone": "Bedroom 2",
+    "title": "Upstairs Bedroom2 \u00b7 west and north windows",
+    "notes": "Queen bed shifted18in east to clear north glazing. West and north opening positions retained from exterior working reference.",
+    "sha256": "35490101a1ef6254e7390f2944e88053e22167d7fe07473ded16bcde11d09e97",
+    "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F2-PB-A",
+    "id": "OC02-F2-PB-A",
+    "floor": "F2",
+    "zone": "Primary Bath",
+    "title": "Upstairs primary bath \u00b7 tub and both windows",
+    "notes": "Freestanding tub, connected double vanity, separate shower/toilet, one west tub window and separate south opening. Fixtures and clearances are illustrative.",
+    "sha256": "f8615735957af631022b0710ee9a0658c6608dd2c429f62b4324aa93d8cf206a",
+    "sourceSceneSHA256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F2-HB-A",
+    "id": "OC02-F2-HB-A",
+    "floor": "F2",
+    "zone": "Hall Bath",
+    "title": "Upstairs hall bath \u00b7 north-window study",
+    "notes": "Smaller hall-accessed bath with retained north window and illustrative vanity, shower and toilet. Camera reframed from southeast aisle.",
+    "sha256": "e9324d7f57190b3ad056bda15597c819745582690f7493afb3c573bcfc404da5",
+    "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F1-B05",
+    "id": "OC02-F1-B05",
+    "floor": "F1",
+    "zone": "Dining Area",
+    "title": "Dining west window \u00b7 9ft x6ft study",
+    "notes": "Owner-selected108x72in group;12in sill/84in head above modeled floor. Exterior yard/deck/pool sightline retained; no screened porch.",
+    "sha256": "3add50d724fd3c26a712456d87809bbe348817aff6c15a9de43d81030f44b0aa",
+    "sourceSceneSHA256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F1-B39",
+    "id": "OC02-F1-B39",
+    "floor": "F1",
+    "zone": "Kitchen",
+    "title": "Kitchen and dining \u00b7 current exterior openings",
+    "notes": "Approved interior furnishings retained. Current single glazed kitchen door leads to enlarged open deck; older porch enclosure removed.",
+    "sha256": "173f98cf2c9efb2e48522f89a628ffcb571179ad814dd0678906f07a7a4fa085",
+    "sourceSceneSHA256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F1-B69",
+    "id": "OC02-F1-B69",
+    "floor": "F1",
+    "zone": "Primary Bedroom",
+    "title": "Downstairs Bedroom1 \u00b7 open-deck slider view",
+    "notes": "Clear slider retained; no extra west bed-wall window. Enlarged open deck replaces three-season porch. Older slider plane differs~33in; study uses exterior wall line and provisional floor return.",
+    "sha256": "5c8827b27ef5b2f907e64ea9794204ddadc1cd3a7949ef9358da6bd78cafadbb",
+    "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F1-B70",
+    "id": "OC02-F1-B70",
+    "floor": "F1",
+    "zone": "Primary Bedroom",
+    "title": "Downstairs Bedroom1 \u00b7 taller north windows",
+    "notes": "Exterior48in+30in windows retain structural gap; owner-selected54in glazing height,30in sill/84in head. All remain provisional.",
+    "sha256": "49bfc5ea4634054862bc8b0e04d0812e7ce9de593e6a53cabb1beb2b3f0dd039",
+    "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  },
+  {
+    "nativeId": "F1-B51",
+    "id": "OC02-F1-B51",
+    "floor": "F1",
+    "zone": "Bedroom 2",
+    "title": "Downstairs Bedroom2 \u00b7 taller north-window group",
+    "notes": "Exterior72in group with54in glazing height and30in sill/84in head working test, matching Bedroom1 height family. Lower sill is partly behind existing twin-bed heads/lamp; check furniture relationship before freezing this window/room design.",
+    "sha256": "3ba5971bf2df061c8d8ba700605c855142273da77c7c49083f64c18696750ddc",
+    "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+    "review": "Native working study visually reviewed; final owner design review pending"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "F1-B05",
+  "path": "F1-B05.png",
+  "source_scene_sha256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+  "camera": {
+    "name": "INT | HF01 QA | FF6 B05",
+    "matrix": [
+      [
+        -0.032241340726614,
+        -0.04292590916156769,
+        0.9985579252243042,
+        17.700000762939453
+      ],
+      [
+        0.9994801878929138,
+        -0.0013847369700670242,
+        0.0322115384042263,
+        -33.76000213623047
+      ],
+      [
+        -2.680347677141981e-08,
+        0.999077320098877,
+        0.04294818267226219,
+        6.300000190734863
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 40.0,
+    "type": "PERSP",
+    "ortho_scale": 6.0
+  },
+  "engine": "CYCLES",
+  "samples": 48,
+  "denoising": false,
+  "cutaway": false,
+  "hidden_geometry_note": "No room-view geometry hidden",
+  "seconds": 217.86,
+  "sha256": "3add50d724fd3c26a712456d87809bbe348817aff6c15a9de43d81030f44b0aa",
+  "status": "UNREVIEWED WORKING STUDY"
+}

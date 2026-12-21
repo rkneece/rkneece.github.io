@@ -1,0 +1,46 @@
+{
+  "id": "F2-PLAN",
+  "path": "F2-PLAN.png",
+  "source_scene_sha256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+  "camera": {
+    "name": "OC02 F2 furnished overhead",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        22.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -20.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 28.0,
+    "type": "ORTHO",
+    "ortho_scale": 47.0
+  },
+  "engine": "CYCLES",
+  "samples": 48,
+  "lighting_overrides": [],
+  "denoising": false,
+  "cutaway": true,
+  "hidden_geometry_note": "Roof and ceilings removed for explicitly labeled overhead only",
+  "seconds": 56.34,
+  "sha256": "b4d332a1c6a759a6f1461f2b661c8245ba38630fcfd0ce367892ddf49ee223ed",
+  "status": "UNREVIEWED WORKING STUDY"
+}
