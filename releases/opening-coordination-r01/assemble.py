@@ -69,7 +69,7 @@ def main():
     marker='  // A single overlay history entry'
     js='''  function renderCoordination() {
     let box = document.getElementById('openingCoordination');
-    if (!box) { box = document.createElement('section'); box.id = 'openingCoordination'; $('layoutNotes').after(box); }
+    if (!box) { box = document.createElement('section'); box.id = 'openingCoordination'; document.querySelector('.main').before(box); }
     const release = data.openingCoordinationRelease;
     const supported = ['F1','F2','EXT'].includes(state.floor);
     const relevant = state.stage === 'Proposed · Layout' || state.stage === 'Proposed · Render' || state.stage === 'Proposed · Photoreal';
