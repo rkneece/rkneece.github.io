@@ -1,0 +1,1189 @@
+{
+  "units": "feet",
+  "house_footprint": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      46.0,
+      0.0
+    ],
+    [
+      46.0,
+      -4.0
+    ],
+    [
+      48.0,
+      -4.0
+    ],
+    [
+      48.0,
+      -17.0
+    ],
+    [
+      46.0,
+      -17.0
+    ],
+    [
+      46.0,
+      -22.0
+    ],
+    [
+      40.0,
+      -22.0
+    ],
+    [
+      40.0,
+      -41.0
+    ],
+    [
+      36.400001525878906,
+      -41.0
+    ],
+    [
+      36.400001525878906,
+      -42.66666793823242
+    ],
+    [
+      22.399999618530273,
+      -42.66666793823242
+    ],
+    [
+      22.399999618530273,
+      -41.0
+    ],
+    [
+      8.399999618530273,
+      -41.0
+    ],
+    [
+      8.399999618530273,
+      -17.200000762939453
+    ],
+    [
+      0.0,
+      -17.200000762939453
+    ],
+    [
+      7.699999809265137,
+      0.0
+    ],
+    [
+      12.100000381469727,
+      0.0
+    ],
+    [
+      13.550000190734863,
+      0.0
+    ],
+    [
+      15.649999618530273,
+      0.0
+    ],
+    [
+      22.200000762939453,
+      0.0
+    ],
+    [
+      28.200000762939453,
+      0.0
+    ],
+    [
+      33.5,
+      0.0
+    ],
+    [
+      42.5,
+      0.0
+    ],
+    [
+      2.5,
+      0.0
+    ],
+    [
+      6.5,
+      0.0
+    ],
+    [
+      9.850000381469727,
+      0.0
+    ],
+    [
+      12.350000381469727,
+      0.0
+    ],
+    [
+      36.25,
+      0.0
+    ],
+    [
+      44.25,
+      0.0
+    ]
+  ],
+  "driveway_footprint": [
+    [
+      17.0,
+      5.0
+    ],
+    [
+      33.0,
+      5.0
+    ],
+    [
+      33.0,
+      0.0
+    ],
+    [
+      46.28367233276367,
+      0.0
+    ],
+    [
+      46.28367233276367,
+      -2.0
+    ],
+    [
+      58.0,
+      -2.0
+    ],
+    [
+      123.92388916015625,
+      10.791202545166016
+    ],
+    [
+      124.29998779296875,
+      31.81110954284668
+    ],
+    [
+      54.0,
+      24.0
+    ],
+    [
+      30.0,
+      23.0
+    ],
+    [
+      17.0,
+      23.0
+    ]
+  ],
+  "working_pool": {
+    "outside_concrete_ft": [
+      8,
+      14
+    ],
+    "water_inside_ft": [
+      7,
+      13
+    ],
+    "concrete_wall_in": 6,
+    "orientation": "14ft east-west, 8ft north-south; center retained",
+    "shell_rect": [
+      [
+        -29.5,
+        -41.5
+      ],
+      [
+        -15.5,
+        -41.5
+      ],
+      [
+        -15.5,
+        -33.5
+      ],
+      [
+        -29.5,
+        -33.5
+      ]
+    ],
+    "water_rect": [
+      [
+        -29.0,
+        -41.0
+      ],
+      [
+        -16.0,
+        -41.0
+      ],
+      [
+        -16.0,
+        -34.0
+      ],
+      [
+        -29.0,
+        -34.0
+      ]
+    ],
+    "coping_rect": [
+      [
+        -29.641666666666666,
+        -41.641666666666666
+      ],
+      [
+        -15.358333333333334,
+        -41.641666666666666
+      ],
+      [
+        -15.358333333333334,
+        -33.358333333333334
+      ],
+      [
+        -29.641666666666666,
+        -33.358333333333334
+      ]
+    ],
+    "coping_basis": "Retains previous 0.5in veneer per face and 1.2in coping projection per face for the plan outline; actual product still subject to installer confirmation.",
+    "minimum_overdig_each_side_ft": 2,
+    "minimum_excavation_ft": [
+      12,
+      18
+    ],
+    "excavation_rect": [
+      [
+        -31.5,
+        -43.5
+      ],
+      [
+        -13.5,
+        -43.5
+      ],
+      [
+        -13.5,
+        -31.5
+      ],
+      [
+        -31.5,
+        -31.5
+      ]
+    ],
+    "owner_confirmation": "Owner explicitly confirmed 8x14 outside shell and12x18 minimum hole with2ft overdig each side."
+  },
+  "grinder_location_comparison": {
+    "working_assumed_center_ft": [
+      0,
+      12.18
+    ],
+    "permit_transferred_center_ft": [
+      7.486,
+      12.18
+    ],
+    "source": "Ogunquit Kneece 43 Cedar Lane CONCRETE FINAL HHE 10-6-26.pdf, sheet 3 of 3",
+    "source_library_id": "libfile_08c002f98ef88191bddbf03a671e7fe0",
+    "registration": {
+      "method": "Approximate graphical transfer using north foundation wall corners of existing dwelling; 46ft model wall used for scale/orientation. No surveyed grinder coordinate or setback dimension provided.",
+      "source_nw_corner_pdf_pt": [
+        356.6667,
+        167.6667
+      ],
+      "source_ne_corner_pdf_pt": [
+        363.0,
+        278.3333
+      ],
+      "source_grinder_symbol_pdf_pt": [
+        387.0,
+        184.0
+      ],
+      "calculated_model_coordinate_ft": [
+        7.486191966494811,
+        12.180002823061326
+      ]
+    },
+    "status": "U15 corrects the erroneous U14 northward offset. Working marker E0 is near the house west-wall line; both markers use exactly N12.18. Photo-based corner-to-lid guess is 10\u201315ft, ~12ft working value; it does not establish a surveyed coordinate.",
+    "potential_conflict": "Working grinder center now lies inside former propane A excavation. B remains a drawing trial; actual tank body, pipe route and boundaries require field checks."
+  },
+  "grinder_tank_assumption": {
+    "outside_footprint_ft": [
+      3,
+      3
+    ],
+    "working_rect": [
+      [
+        -1.5,
+        10.68
+      ],
+      [
+        1.5,
+        10.68
+      ],
+      [
+        1.5,
+        13.68
+      ],
+      [
+        -1.5,
+        13.68
+      ]
+    ],
+    "permit_reference_rect": [
+      [
+        5.986,
+        10.68
+      ],
+      [
+        8.986,
+        10.68
+      ],
+      [
+        8.986,
+        13.68
+      ],
+      [
+        5.986,
+        13.68
+      ]
+    ],
+    "center_basis": "Assume the lid marker is at tank center; actual lid offset unknown.",
+    "orientation": "Square aligned with the model axes; actual orientation unverified.",
+    "source": "Owner-directed rough outside-tank footprint, not a selected product or verified as-built dimension.",
+    "excavation_note": "3x3 is the assumed tank body only. No grinder excavation size, bedding or required work/service area assigned.",
+    "well_edge_distance_ft": 48.62004730561253,
+    "well_check": "Drawing shows ~48.6ft from assumed tank edge to modeled well, compared with HHE note of 50ft minimum. Confirm actual tank footprint, well position and designer measurement basis; this does not establish an actual field violation."
+  },
+  "grinder_photo_reference": {
+    "source_workspace_path": "/workspace/scratch/cfbb26fa5c6b/upload/image(20261218-023243).webp",
+    "source_library_file_id": "libfile_fde3_f-ba0f972dc8708191afca74bc1f0c1a51_bfd6eafc253c81918b5f4bbb1d3c479a",
+    "photo_description": "Owner identifies green ground lid in open area near northwest house corner / ADU as assumed grinder access. Tank identity and footprint unverified.",
+    "rough_corner_to_lid_range_ft": [
+      10,
+      15
+    ],
+    "rough_corner_to_lid_working_ft": 12,
+    "model_corner_to_working_center_ft": 12.18,
+    "model_well_to_working_center_ft": 50.73607198039675,
+    "estimate_status": "Visual guesstimate; cover diameter / camera calibration / grade are unknown. Photo does not support a precise new coordinate. Retain E0 near west wall and identical permit northing rather than add an unsupported offset.",
+    "model_well_to_working_body_ft": 48.62004730561253
+  },
+  "revision": "U20 / 20 DEC 2026",
+  "basis": "Owner update: as-built wastewater description; aboveground ADU tank bank; revised distribution, combi boiler and pool route. Plan geometry remains approximate; no survey or construction design represented.",
+  "prior_revision_library_id": "libfile_fde3_f-9e0b0c86e1cc81918f9b0e136736dbf9_bfd6eafc253c81918b5f4bbb1d3c479a",
+  "prior_overlay": {
+    "north_setback": {
+      "boundary_endpoints_model_ft": [
+        [
+          -75.71988677978516,
+          26.169816970825195
+        ],
+        [
+          124.51972198486328,
+          44.09138488769531
+        ]
+      ],
+      "inward_unit_normal": [
+        0.08914428716842351,
+        -0.9960187227483396
+      ],
+      "perpendicular_offset_ft": 15,
+      "setback_rear_intersection_model_ft": [
+        -75.92460124132108,
+        11.091537033168548
+      ],
+      "setback_line_clipped_east_ft": [
+        63,
+        23.525374133783124
+      ],
+      "dimension_endpoints_model_ft": [
+        [
+          -15,
+          31.604284115173215
+        ],
+        [
+          -13.662835692473648,
+          16.66400327394812
+        ]
+      ],
+      "basis": "R district side/rear setback; boundary copied from existing model survey trace. Model estimates, not staked boundary."
+    },
+    "north_10ft_tank_reference": {
+      "offset_ft": 10,
+      "inward_unit_normal": [
+        0.08914428716842351,
+        -0.9960187227483396
+      ],
+      "rear_intersection": [
+        -75.85636308747577,
+        16.117630345720762
+      ],
+      "purpose": "Owner-requested planning reference; does not establish requirements for propane/septic/other tanks."
+    },
+    "driveway_turnaround": {
+      "polygon_model_ft": [
+        [
+          33,
+          33.7
+        ],
+        [
+          51.42634016574711,
+          35.34923864136594
+        ],
+        [
+          52.49611658176826,
+          23.397017993313764
+        ],
+        [
+          34.06977641602115,
+          21.74777935194782
+        ]
+      ],
+      "nominal_ft": [
+        18.5,
+        12
+      ],
+      "corner_radius_ft": 0.85,
+      "status": "Existing turnaround confirmed by owner; integrated into existing driveway. Footprint approximated from owner markup; not field surveyed."
+    }
+  },
+  "clearances": {},
+  "drawing_assumptions": {
+    "ADU_north_left": "WEST end, confirmed by owner reply and red north-wall markup.",
+    "pool_entry_west_offset_ft": 3,
+    "offset_status": "Owner-selected estimate: approximately3ft west of existing water-tee alignment; final position field-marked.",
+    "garage_west_wall": "Rinnai symbol at E25,N-6 in approximate garage area; actual garage west partition is not surveyed/modeled. West-wall mounting instruction governs symbol."
+  },
+  "propane_bank": {
+    "tank_count": 4,
+    "nominal_each_gal": 120,
+    "water_capacity_to_confirm": true,
+    "aggregate_if_120_WC_gal": 480,
+    "type": "Aboveground vertical tank bank, manifolded; selected model and manifold by propane supplier.",
+    "wall": "ADU north",
+    "end": "WEST (owner confirmed and marked)",
+    "illustrative_centers_ft": [
+      [
+        -57.6,
+        12.2
+      ],
+      [
+        -54.4,
+        12.2
+      ],
+      [
+        -51.2,
+        12.2
+      ],
+      [
+        -48,
+        12.2
+      ]
+    ],
+    "illustrative_diameter_ft": 2.5,
+    "note": "Tank symbols only, not approved pad/tank spacing or product dimensions. No 10ft building buffer assigned. Openings, fill/relief fittings, intakes, ignition sources, local setbacks and service access still require supplier/AHJ confirmation.",
+    "capacity_note": "The small-container separation category is conditional on each nameplate showing 120gal WATER capacity, not 120gal usable fuel.",
+    "code_basis": "NFPA58 2020 6.4.3 and 6.4.4 / Table6.4.4.3; Maine adoption listing. Four120gal WC containers aggregate480gal. Not a final siting approval.",
+    "owner_markup_reference": {
+      "workspace_path": "/workspace/scratch/cfbb26fa5c6b/upload/image(20261219-011725).webp",
+      "library_file_id": "libfile_fde3_f-2159f933b7e4819185574b8a0e131b91_bfd6eafc253c81918b5f4bbb1d3c479a",
+      "note": "Only red north-wall bank rectangle is current instruction. Other gas/tank routes on source screenshot are superseded."
+    }
+  },
+  "routes": {
+    "G3_generator_underhouse": [
+      [
+        8,
+        -7
+      ],
+      [
+        18,
+        -8
+      ],
+      [
+        18,
+        -40
+      ],
+      [
+        18,
+        -45
+      ]
+    ],
+    "G3_generator_buried": [
+      [
+        18,
+        -45
+      ],
+      [
+        18,
+        -49.3
+      ],
+      [
+        7.5,
+        -49.3
+      ],
+      [
+        7.5,
+        -55
+      ]
+    ],
+    "G4_grill_underhouse_deck": [
+      [
+        15,
+        -8
+      ],
+      [
+        10,
+        -8
+      ],
+      [
+        10,
+        -22.5
+      ],
+      [
+        8.4,
+        -22.5
+      ],
+      [
+        -2.5,
+        -22.5
+      ]
+    ],
+    "G5_firepit_buried": [
+      [
+        -28,
+        -6
+      ],
+      [
+        -26.5,
+        -4.720588235294118
+      ],
+      [
+        -18,
+        -5.970588235294118
+      ],
+      [
+        -15,
+        -10
+      ]
+    ],
+    "house_manifold": [
+      [
+        0,
+        -7
+      ],
+      [
+        8,
+        -7
+      ],
+      [
+        15,
+        -8
+      ],
+      [
+        33,
+        -8
+      ]
+    ],
+    "range_schematic": [
+      [
+        25,
+        -8
+      ],
+      [
+        25,
+        -15
+      ]
+    ],
+    "fireplace": [
+      [
+        29.4,
+        -8
+      ],
+      [
+        29.4,
+        -42.6667
+      ]
+    ],
+    "E1_generator_ATS": [
+      [
+        7.5,
+        -55
+      ],
+      [
+        7.5,
+        -49.3
+      ],
+      [
+        37,
+        -49.3
+      ],
+      [
+        38.5,
+        -45.5
+      ],
+      [
+        38.5,
+        -41.35
+      ],
+      [
+        37,
+        -41.35
+      ]
+    ],
+    "E2_firepit_buried": [
+      [
+        -28,
+        -3
+      ],
+      [
+        -26.5,
+        -4.720588235294118
+      ],
+      [
+        -18,
+        -5.970588235294118
+      ],
+      [
+        -15,
+        -10
+      ]
+    ],
+    "E2_firepit_ADU_inside": [
+      [
+        -36,
+        -1
+      ],
+      [
+        -32,
+        -1
+      ],
+      [
+        -32,
+        -3
+      ],
+      [
+        -28,
+        -3
+      ]
+    ],
+    "ADU_feeder_trace_only": [
+      [
+        43,
+        -2
+      ],
+      [
+        10,
+        -2
+      ],
+      [
+        -10,
+        -2
+      ],
+      [
+        -28,
+        -2
+      ]
+    ],
+    "D1_pool_west_north": [
+      [
+        -35,
+        -48
+      ],
+      [
+        -35,
+        -26
+      ],
+      [
+        -6,
+        -26
+      ]
+    ],
+    "D2_firepit_west_north": [
+      [
+        -25,
+        -19
+      ],
+      [
+        -25,
+        -1
+      ],
+      [
+        -7,
+        -1
+      ]
+    ],
+    "D3_collection_link": [
+      [
+        -25,
+        -19
+      ],
+      [
+        -35,
+        -26
+      ],
+      [
+        -35,
+        -49
+      ]
+    ],
+    "G5_firepit_ADU_inside": [
+      [
+        -30,
+        -6.5
+      ],
+      [
+        -30,
+        -6
+      ],
+      [
+        -28,
+        -6
+      ]
+    ],
+    "G0_bank_exterior": [
+      [
+        -57.6,
+        12.2
+      ],
+      [
+        -48,
+        12.2
+      ],
+      [
+        -48,
+        10
+      ]
+    ],
+    "G0_ADU_supply_inside": [
+      [
+        -48,
+        10
+      ],
+      [
+        -48,
+        -6.5
+      ],
+      [
+        -30,
+        -6.5
+      ]
+    ],
+    "G_ADU_range_future": [
+      [
+        -30,
+        -6.5
+      ],
+      [
+        -37,
+        -6.5
+      ]
+    ],
+    "G_ADU_DHW_future": [
+      [
+        -30,
+        -6.5
+      ],
+      [
+        -45,
+        -6.5
+      ]
+    ],
+    "G_ADU_pool_heater": [
+      [
+        -30,
+        -6.5
+      ],
+      [
+        -58,
+        -6.5
+      ],
+      [
+        -58,
+        -5
+      ],
+      [
+        -60,
+        -5
+      ]
+    ],
+    "G_HP_ADU_inside": [
+      [
+        -48,
+        10
+      ],
+      [
+        -48,
+        4
+      ],
+      [
+        -30,
+        4
+      ],
+      [
+        -30,
+        -4.5
+      ],
+      [
+        -28,
+        -4.5
+      ]
+    ],
+    "G_HP_house_buried": [
+      [
+        -28,
+        -4.5
+      ],
+      [
+        -11,
+        -7
+      ],
+      [
+        0,
+        -7
+      ]
+    ],
+    "RC_combi_schematic": [
+      [
+        25,
+        -8
+      ],
+      [
+        25,
+        -6
+      ]
+    ],
+    "pool_pipe_corridor": [
+      [
+        -29.5,
+        -33.5
+      ],
+      [
+        -41.27,
+        -12
+      ]
+    ],
+    "pool_inside_ADU": [
+      [
+        -41.27,
+        -12
+      ],
+      [
+        -41.27,
+        -5
+      ],
+      [
+        -60,
+        -5
+      ]
+    ]
+  },
+  "route_plan_lengths_ft": {
+    "G3_generator_underhouse": 47.04987562112089,
+    "G3_generator_buried": 20.5,
+    "G4_grill_underhouse_deck": 32.0,
+    "G5_firepit_buried": 15.586501396820683,
+    "house_manifold": 33.071067811865476,
+    "range_schematic": 7.0,
+    "fireplace": 34.6667,
+    "E1_generator_ATS": 44.9353396431631,
+    "E2_firepit_buried": 15.897615838207336,
+    "E2_firepit_ADU_inside": 10.0,
+    "ADU_feeder_trace_only": 71.0,
+    "D1_pool_west_north": 51.0,
+    "D2_firepit_west_north": 36.0,
+    "D3_collection_link": 35.206555615733706,
+    "G5_firepit_ADU_inside": 2.5,
+    "G0_bank_exterior": 11.8,
+    "G0_ADU_supply_inside": 34.5,
+    "G_ADU_range_future": 7.0,
+    "G_ADU_DHW_future": 15.0,
+    "G_ADU_pool_heater": 31.5,
+    "G_HP_ADU_inside": 34.5,
+    "G_HP_house_buried": 28.18284027743958,
+    "RC_combi_schematic": 2.0,
+    "pool_pipe_corridor": 24.51087309746432,
+    "pool_inside_ADU": 25.729999999999997
+  },
+  "house_mechanical": {
+    "retire": "Existing gas hydronic boiler; old separate boiler/DHW symbols removed.",
+    "new": "Rinnai i-series combi boiler supplying hydronic heat and domestic hot water; exact model/load sizing TBD.",
+    "location": "Mounted INSIDE the west wall of garage; RC symbol is an approximate destination, not a measured mounting point.",
+    "symbol_ft": [
+      25,
+      -6
+    ],
+    "branches": [
+      "range",
+      "fireplace",
+      "deck grill",
+      "generator",
+      "Rinnai combi"
+    ],
+    "venting": "Coordinate selected model intake/exhaust, condensate, service clearances and hydronic/DHW reconnection at garage; vent terminations not placed by this plan."
+  },
+  "gas_distribution": {
+    "source": "Four120gal aboveground tanks at ADU north wall.",
+    "ADU_loads": [
+      "future range",
+      "future on-demand tankless water heater",
+      "pool heater",
+      "firepit (split inside ADU retained)"
+    ],
+    "HP_house": "Separate higher-pressure distribution path from tank-side regulation through ADU routing to east-side exit and buried crossing to house west entry; line pressure and regulator stages/locations by supplier. No high pressure directly to appliances.",
+    "materials": "Owner specification: iron pipe inside main house; buried runs listed gas-rated polyethylene (owner flexi poly). Approved exterior transitions/risers; ordinary underground PE is not carried indoors. ADU interior material/fittings to supplier design.",
+    "design_note": "Schematic pipe connectivity only. Supplier sizes tanks/manifold, vaporization, regulators and all pipes for simultaneous loads and winter conditions."
+  },
+  "wastewater_revision": {
+    "status": "Owner-reported as-built general route, transferred schematically. Exact bend points, depth and wall-offset basis not surveyed.",
+    "grinder_center_ft": [
+      0,
+      12.18
+    ],
+    "gravity_owner_approx_ft": [
+      [
+        -28,
+        -8
+      ],
+      [
+        -21.96,
+        5.344
+      ],
+      [
+        -5,
+        9.281327990219385
+      ],
+      [
+        0,
+        12.18
+      ]
+    ],
+    "force_main_owner_approx_ft": [
+      [
+        0,
+        12.18
+      ],
+      [
+        5.18,
+        7
+      ],
+      [
+        46,
+        7
+      ],
+      [
+        53,
+        0
+      ],
+      [
+        53,
+        -33
+      ],
+      [
+        51.629,
+        -37.94
+      ]
+    ],
+    "force_main_note": "After working grinder, sketch45degree southeast leg, then approximately7ft outside north wall, turning around northeast perimeter to approximately7ft east of main east wall. Corner transition is inferred, not owner-measured.",
+    "permit_visible_inlet": [
+      [
+        -21.96,
+        5.344
+      ],
+      [
+        7.486,
+        12.18
+      ]
+    ],
+    "permit_pressure": [
+      [
+        7.486,
+        12.18
+      ],
+      [
+        41.048,
+        12.483
+      ],
+      [
+        53.83,
+        0.508
+      ],
+      [
+        53.866,
+        -32.997
+      ],
+      [
+        51.629,
+        -37.94
+      ]
+    ],
+    "permit_note": "Light dashed permit reference only; does not supersede owner-reported as-built description. Retain permitted grinder2P directly east at same northing."
+  },
+  "pool_route_revision": {
+    "status": "Preferred route replaces prior tentative Plan B.",
+    "entry_ft": [
+      -41.27,
+      -12
+    ],
+    "well_reference_ft": [
+      -38.27,
+      -21.13
+    ],
+    "water_tee_easting_ft": -38.27,
+    "west_offset_ft": 3,
+    "offset_status": "Owner-selected approximate3ft offset; field setout remains to confirm.",
+    "existing_water_reference_segment_ft": [
+      [
+        -38.27,
+        -21.13
+      ],
+      [
+        -38.27,
+        -12
+      ]
+    ],
+    "equipment_ft": [
+      -60,
+      -5
+    ],
+    "equipment_note": "Rear/west ADU utility area retained; routing inside accessible ADU space schematic.",
+    "outside_length_ft": 24.51087309746432,
+    "inside_length_ft": 25.729999999999997,
+    "alternate_long_exterior_ft": [
+      [
+        -28,
+        -33.5
+      ],
+      [
+        -31,
+        -31
+      ],
+      [
+        -37,
+        -31
+      ],
+      [
+        -48,
+        -27
+      ],
+      [
+        -63,
+        -27
+      ],
+      [
+        -63,
+        -5
+      ],
+      [
+        -60,
+        -5
+      ]
+    ],
+    "water_note": "Pool supply/return remain independent from potable well-water tee; entry is west of reference corridor, not connected to it."
+  },
+  "excavation_instructions": {
+    "pool_mass_exact": "Budget roughly four feet deep; actual excavation target is 40\u00bd inches below final patio grade, pending pool installer confirmation",
+    "pool_mass_budget_ft": 4,
+    "pool_mass_target_in": 40.5,
+    "pool_mass_datum": "final patio grade",
+    "pool_overdig": "Minimum2ft beyond every side of8x14 outside shell; minimum12x18 excavation.",
+    "pool_plumbing_depth_ft": 3,
+    "pool_plumbing_datum": "established grade",
+    "pool_plumbing_status": "Approximate excavation budget, not prescribed cover above the pipe.",
+    "propane_revision": "Aboveground tank bank: cancel former9x9x4ft buried-tank excavation. Only supplier-designed supports/pad and gas-line trenches remain; gas trench depth/cover not set by the removed tank-hole depth."
+  },
+  "firepit_revision": {
+    "gas_split": "Inside ADU at M1; outgoing pipe returns along shared west trench, then peels to unchanged firepit. No outdoor firepit gas tee.",
+    "shared_excavation": "Incoming ADU supply and outgoing firepit branch are separate pipes sharing part of the ADU approach trench. Separate electrical conduit follows firepit route.",
+    "shared_segment_ft": 8.59142013871979,
+    "outside_gas_length_ft": 15.586501396820683,
+    "electrical_source": "ADU circuit; source/panel and wall penetration schematic, verify capacity and selected ignition requirements.",
+    "spacing": "Graphic offsets only. Final trench section, materials, cover, clearance to wastewater and pressure regulation by responsible trades.",
+    "note": "Gas still splits INSIDE ADU and returns toward firepit. Separate gas and electrical pipes may use coordinated corridor; old B1 north-south trunk is retired."
+  },
+  "neighbor_reference": {
+    "address": "33 Cedar",
+    "front_faces": "south",
+    "43_Cedar_front_faces": "east",
+    "photo_view": "Taken from south side, looking generally north; 33Cedar construction left,43Cedar to right.",
+    "photo_workspace_path": "/workspace/scratch/cfbb26fa5c6b/upload/image(20261219-010348).webp",
+    "photo_library_id": "libfile_fde3_f-89c7c91df9148191a7e24160cb0bb81d_bfd6eafc253c81918b5f4bbb1d3c479a",
+    "rendering_intent": "Retain charcoal/dark gray illustrative finish for33; two gabled masses visible in construction photo. No verified finished elevations, footprint coordinates, heights or setbacks inferred.",
+    "landscape_intent": "Three-rail cedar fence with mesh approximately4ft high on shared line, scattered privacy trees, hydrangeas and grasses; incomplete screening."
+  },
+  "retired_scope": [
+    "500gal underground tank sitesA/B1/C/D and9x9x4hole",
+    "Tank-to-firepit north-south T trunk",
+    "Old permit trace as primary assumed effluent alignment",
+    "Separate former main-house boiler and DHW destinations",
+    "Well-easting Plan B as backup only; new west-shifted route is preferred"
+  ],
+  "coordination_crossings": {
+    "XW": [
+      -26.51463950931605,
+      -4.718435366277051
+    ],
+    "XD": [
+      -25.0,
+      -4.9411764705882355
+    ],
+    "P1": [
+      -33.60581395348837,
+      -26.0
+    ],
+    "P2": [
+      -33.99206429267965,
+      -25.294445004875755
+    ]
+  },
+  "preservation_checks": {
+    "G3_generator_underhouse": true,
+    "G3_generator_buried": true,
+    "E1_generator_ATS": true
+  },
+  "east_west_trench": {
+    "services": [
+      {
+        "id": 1,
+        "service": "higher-pressure propane ADU to house",
+        "pressure_diameter": "supplier to size",
+        "route_key": "G_HP_house_buried"
+      },
+      {
+        "id": 2,
+        "service": "low-pressure propane ADU to firepit",
+        "route_key": "G5_firepit_buried",
+        "sleeve": "dedicated replaceable carrier sleeve beneath all pavers; accessible ends beyond paving; dimensions/venting/sealing per selected system and installer"
+      },
+      {
+        "id": 3,
+        "service": "firepit electrical ADU to firepit",
+        "route_key": "E2_firepit_buried",
+        "raceway_size": "electrician to size"
+      },
+      {
+        "id": 4,
+        "service": "communications/Ethernet house to ADU",
+        "nominal_in": 1.5,
+        "material": "gray listed PVC communications conduit",
+        "routing": "new service corridor follows existing house crossing; final penetrations/offsets unmeasured"
+      },
+      {
+        "id": 5,
+        "service": "empty spare power raceway house to ADU",
+        "nominal_in": 2,
+        "material": "gray listed electrical PVC",
+        "purpose": "future solar or alternate-generator routing flexibility, subject to final design; not simultaneous-use approval"
+      }
+    ],
+    "new_services_graphic_route_basis": [
+      [
+        -28,
+        -4.5
+      ],
+      [
+        -11,
+        -7
+      ],
+      [
+        0,
+        -7
+      ]
+    ],
+    "cover": "18in electrical COVER planning example, not 18in trench depth; verify 2026 NEC table row and all other services",
+    "excavation_budget_only_in": 24,
+    "cross_section": "schematic; no numeric separation, width or common elevation approved",
+    "current_generator": "south-house location and all generator routes retained unchanged",
+    "dedicated_sheets": [
+      11,
+      12
+    ],
+    "review_date": "2026-12-20"
+  }
+}
