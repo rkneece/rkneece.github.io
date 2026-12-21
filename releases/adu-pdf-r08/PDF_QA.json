@@ -1,0 +1,10 @@
+{
+  "pages": 23,
+  "new_sheets_reviewed": 6,
+  "retained_pages_pixel_identical_above_title_block": 17,
+  "cover_internal_links": 6,
+  "all_text_inside_sheet": true,
+  "panel_marked_overall_and_bath": true,
+  "optional_window_W04_baseline_retained": true,
+  "initial_link_QA_failure": "named destinations omitted during PDF concatenation; explicit links repaired and verified"
+}

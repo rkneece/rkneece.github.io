@@ -1,0 +1,50 @@
+{
+  "revision": "R08",
+  "issue": 40,
+  "baseline": "8ab708d8f6573f345ee2d957a4c69f4d340d60a9",
+  "assets": [
+    {
+      "path": "sites/43cedar/interactive_map/assets/adu-pdf-r08/43_Cedar_ADU_Contractor_Instructions_R08.pdf",
+      "bytes": 4799552,
+      "sha256": "3db938b7dd7ba13ce7a3ba4e5ebf1fc5e3505ee1b63bcef4ffa0c067bf82d3da"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/adu-pdf-r08/R08-sheet-01.webp",
+      "bytes": 93780,
+      "sha256": "62ab4e4556830c2a24500b2ca58657219205f12f723613be40bee49cd2c6486e"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/adu-pdf-r08/R08-sheet-02.webp",
+      "bytes": 77062,
+      "sha256": "5e5f8291e049d9de8d41afa41a3cce177630f14e4d736e7328f620e1cf57a0c6"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/adu-pdf-r08/R08-sheet-03.webp",
+      "bytes": 80706,
+      "sha256": "a0c290c659d3751f5e811a3ade120a33ea5839bc0b147129b46ecfb8bd6c067f"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/adu-pdf-r08/R08-sheet-04.webp",
+      "bytes": 84598,
+      "sha256": "0ff0e7ad4a6441ed12d3ec6c10879424b7581170f787b1ee5d536cfd07ff224b"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/adu-pdf-r08/R08-sheet-05.webp",
+      "bytes": 63444,
+      "sha256": "7d81668d304f24d19a697462411650ce8fbd382e9c9dfd6db54180e7b4f3c7db"
+    }
+  ],
+  "pdfPages": 23,
+  "newSheets": 6,
+  "changedResourceIds": [
+    "ADU07-RES01",
+    "ADU07-RES02",
+    "ADU07-RES03",
+    "ADU07-RES04",
+    "ADU07-RES05"
+  ],
+  "preservedRecords": 786,
+  "totalRecords": 791,
+  "viewerSHA256": "318a73ac15d76aa315bdc7f9a2433b5bdb05ffa2429f6b77400c207f85c6614e",
+  "sourceLibraryVersion": 3
+}

@@ -1,0 +1,44 @@
+name: ADU contractor PDF R08 archive
+on:
+  push:
+    branches: [release/adu-pdf-r08-20261221]
+    paths:
+      - 'sites/43cedar/interactive_map/**'
+      - 'releases/adu-pdf-r08/**'
+      - '.github/workflows/adu-pdf-r08-archive.yml'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          project_id: cedar-assets
+          workload_identity_provider: projects/293109622606/locations/global/workloadIdentityPools/cedar-github/providers/github
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db
+      - name: Verify and package exact PDF, previews, recipes and viewer
+        run: |
+          python - <<'PY'
+          import json,hashlib,zipfile
+          from pathlib import Path
+          root=Path('releases/adu-pdf-r08')
+          m=json.loads((root/'ASSET_MANIFEST.json').read_text())
+          files=[]
+          for a in m['assets']:
+              p=Path(a['path']);assert p.stat().st_size==a['bytes'];assert hashlib.sha256(p.read_bytes()).hexdigest()==a['sha256'];files.append(p)
+          files += [p for p in root.iterdir() if p.is_file()]
+          files += [Path('sites/43cedar/interactive_map/index.html'),Path('releases/adu-east-loft-r07/check-adu.cjs')]
+          with zipfile.ZipFile(root/'43_Cedar_ADU_R08_Release.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(set(files)):z.write(p,p.as_posix())
+          PY
+      - name: Archive PDF master and provenance bundle with readback
+        run: python ops/cedar-archive/archive.py --issue 40 --receipt archive-receipts/adu-r08.json releases/adu-pdf-r08/43_Cedar_ADU_R08_Release.zip releases/adu-pdf-r08/ASSET_MANIFEST.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: adu-pdf-r08-archive-receipt
+          path: archive-receipts/*.json
