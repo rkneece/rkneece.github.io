@@ -18,6 +18,7 @@ on:
       - 'releases/adu-east-loft-r07/**'
       - 'releases/exterior-ex33/**'
       - 'releases/proposed-resources-20261120/check-resources.cjs'
+      - 'releases/**/check*'
 
 permissions:
   contents: read
@@ -113,3 +114,17 @@ jobs:
         with:
           name: opening-coordination-viewer-qa
           path: releases/opening-coordination-r01/qa-output/*
+
+      - name: Check OC02 working studies and owner-selected dimensions
+        if: hashFiles('releases/opening-coordination-r02/check.cjs') != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          node releases/opening-coordination-r02/check.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/opening-coordination-r02/qa-output/BROWSER_QA.json') != ''
+        with:
+          name: oc02-interior-viewer-qa
+          path: releases/opening-coordination-r02/qa-output/*

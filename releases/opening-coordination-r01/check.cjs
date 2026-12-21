@@ -6,10 +6,10 @@ async function main(){
  const data=JSON.parse(fs.readFileSync('sites/43cedar/interactive_map/index.html','utf8').match(/<script id="appdata"[^>]*>([\s\S]*?)<\/script>/)[1]);
  const baseline=JSON.parse(fs.readFileSync(path.join(folder,'BASELINE_HASHES.json')));
  require('node:child_process').execFileSync('python',['releases/opening-coordination-r01/check-preservation.py'],{stdio:'inherit'});
- assert.equal(data.photos.length,baseline.count);assert.equal(new Set(data.photos.map(p=>p.id)).size,data.photos.length);
+ assert.equal(data.photos.length,baseline.count+(data.openingCoordinationRelease.workingNativeIds?.length||0)+(data.openingCoordinationRelease.workingPhotorealIds?.length||0));assert.equal(new Set(data.photos.map(p=>p.id)).size,data.photos.length);
  const release=data.openingCoordinationRelease;
- assert.equal(release.rows.length,21);assert.equal(release.newNativeRenders,0);assert.equal(release.newPhotoreals,0);
- assert.match(release.rows.find(r=>r.id==='F1-DIN-S').direction,/Big and bold/);
+ assert.equal(release.rows.length,21);assert.equal(release.newNativeRenders,release.workingNativeIds?.length||0);assert.equal(release.newPhotoreals,release.workingPhotorealIds?.length||0);
+ assert.match(release.rows.find(r=>r.id===(release.revision==='OC02'?'F1-DIN-W':'F1-DIN-S')).direction,/Big and bold/);
  assert.match(release.rows.find(r=>r.id==='F2-PLAN').direction,/TWO bathrooms/);
  const byId=new Map(data.photos.map(p=>[p.id,p]));
  for(const r of release.rows){assert.equal(r.geometryVerified,false);for(const id of r.sourceIds)assert(byId.has(id),id);}
@@ -41,6 +41,6 @@ async function main(){
   await page.goto(url+'?floor=F1&stage=render&photo=B05');await page.locator('#photoDialog').waitFor({state:'visible'});assert((await page.locator('#photoTitle').textContent()).includes('Dining'));
   assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();server.close();}
- const result={passed:true,recordsPreserved:data.photos.length,scheduleRows:release.rows.length,checks,newNative:0,newPhotoreal:0};fs.writeFileSync(path.join(out,'BROWSER_QA.json'),JSON.stringify(result,null,2));console.log('COORDINATION_QA '+JSON.stringify(result));
+ const result={passed:true,recordsPreserved:data.photos.length,scheduleRows:release.rows.length,checks,newNative:release.newNativeRenders,newPhotoreal:release.newPhotoreals};fs.writeFileSync(path.join(out,'BROWSER_QA.json'),JSON.stringify(result,null,2));console.log('COORDINATION_QA '+JSON.stringify(result));
 }
 main().catch(e=>{console.error(e);process.exit(1)});

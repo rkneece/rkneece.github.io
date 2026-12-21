@@ -1,0 +1,45 @@
+{
+  "id": "F2-B1-A",
+  "path": "F2-B1-A.png",
+  "source_scene_sha256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+  "camera": {
+    "name": "OC02 F2 primary from entrance",
+    "matrix": [
+      [
+        0.2154095321893692,
+        -0.25704988837242126,
+        0.9420849680900574,
+        21.299999237060547
+      ],
+      [
+        0.9765238165855408,
+        0.05670196935534477,
+        -0.20781278610229492,
+        -19.700000762939453
+      ],
+      [
+        1.7959811771106615e-07,
+        0.9647332429885864,
+        0.26322948932647705,
+        14.699999809265137
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 22.0,
+    "type": "PERSP",
+    "ortho_scale": 6.0
+  },
+  "engine": "CYCLES",
+  "samples": 48,
+  "denoising": false,
+  "cutaway": false,
+  "hidden_geometry_note": "No room-view geometry hidden",
+  "seconds": 196.92,
+  "sha256": "4d59368e0904d6fcac62f3daf1ed5956c2bc871f6a9e6ab59d0451270eff0d6f",
+  "status": "UNREVIEWED WORKING STUDY"
+}

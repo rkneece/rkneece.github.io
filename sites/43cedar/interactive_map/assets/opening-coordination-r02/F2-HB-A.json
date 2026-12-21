@@ -1,0 +1,47 @@
+{
+  "id": "F2-HB-A",
+  "path": "F2-HB-A.png",
+  "source_scene_sha256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+  "camera": {
+    "name": "OC02 F2 hall bath",
+    "matrix": [
+      [
+        0.6156440419723151,
+        -0.2568440449932389,
+        0.7449923154875501,
+        31.2
+      ],
+      [
+        0.7880243737245634,
+        0.20065941015096786,
+        -0.5820252464746486,
+        -6.4
+      ],
+      [
+        -0.0,
+        0.9453924781112746,
+        0.32593413802580307,
+        14.6
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 22,
+    "type": "PERSP",
+    "ortho_scale": 6.0,
+    "overrideNote": "Reframed from bath southeast aisle toward north window/toilet; old camera was close to vanity and only showed shower glass."
+  },
+  "engine": "CYCLES",
+  "samples": 24,
+  "lighting_overrides": [],
+  "denoising": false,
+  "cutaway": false,
+  "hidden_geometry_note": "No room-view geometry hidden",
+  "seconds": 35.71,
+  "sha256": "e9324d7f57190b3ad056bda15597c819745582690f7493afb3c573bcfc404da5",
+  "status": "UNREVIEWED WORKING STUDY"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "F2-PB-A",
+  "path": "F2-PB-A.png",
+  "source_scene_sha256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+  "camera": {
+    "name": "OC02 F2 primary bath",
+    "matrix": [
+      [
+        -0.7856362462043762,
+        -0.1748439073562622,
+        0.5934688448905945,
+        17.700000762939453
+      ],
+      [
+        0.6186886429786682,
+        -0.22202393412590027,
+        0.753611147403717,
+        -28.399999618530273
+      ],
+      [
+        -2.4247782448583166e-08,
+        0.9592366814613342,
+        0.28260400891304016,
+        14.699999809265137
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 22.0,
+    "type": "PERSP",
+    "ortho_scale": 6.0
+  },
+  "engine": "CYCLES",
+  "samples": 48,
+  "denoising": false,
+  "cutaway": false,
+  "hidden_geometry_note": "No room-view geometry hidden",
+  "seconds": 220.37,
+  "sha256": "f8615735957af631022b0710ee9a0658c6608dd2c429f62b4324aa93d8cf206a",
+  "status": "UNREVIEWED WORKING STUDY",
+  "provenance_note": "Job loaded immutable scene b89fdb at launch, before on-disk v2 bed-only edit. Source attribution corrected using saved launch checkpoint; raster unchanged."
+}

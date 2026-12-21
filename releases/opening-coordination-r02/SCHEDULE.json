@@ -1,0 +1,429 @@
+{
+  "revision": "OC02",
+  "date": "2026-12-20",
+  "issue": 44,
+  "scope": "First- and second-floor interiors coordinated with exterior intent",
+  "status": "Working model assembled; dimensions, structure and model integration pending where flagged",
+  "sourceBaseline": "398def1",
+  "rows": [
+    {
+      "id": "F1-DIN-W",
+      "floor": "F1",
+      "area": "Dining room / WEST window group",
+      "status": "Owner-selected size test \u00b7 provisional",
+      "direction": "Big and bold: test a 9ft x6ft WEST group,12in sill and7ft head above modeled finished floor. Three sections; regular bronze sashes/grids, white casings.",
+      "pending": "Corrected from OC01: the two south openings belong to the fireplace alcove. EX33 west group was8ft x5ft6in. The new study is108x72in; framing/header and final product remain unconfirmed.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "BRUCE09-EXT-P02",
+        "EX33-B04",
+        "B05"
+      ],
+      "widthInches": 108,
+      "heightInches": 72,
+      "sillAFFInches": 12,
+      "headAFFInches": 84,
+      "geometryVerified": false
+    },
+    {
+      "id": "F1-LIV-E",
+      "floor": "F1",
+      "area": "Living room / east front gable",
+      "status": "Retain accepted EX33 intent",
+      "direction": "Preserve five custom upper panes, three large lower panes and three short bottom panes; clear white-framed glazing, no added grids or brackets on this gable.",
+      "pending": "Use accepted front-gable geometry; verify interior ceiling and full pane pattern against EX33 rather than inventing a new upper window arrangement.",
+      "sourceIds": [
+        "BRUCE09-EXT-P02",
+        "EX33-B02",
+        "B43"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F1-LIV-S",
+      "floor": "F1",
+      "area": "Living room / fireplace flanking windows",
+      "status": "Alcove window dimensions \u00b7 WORK IN PROGRESS",
+      "direction": "Preserve the centered fireplace, flanking windows, benches and two drawers per bench. Window sizes remain provisional; retain both source versions for comparison.",
+      "pending": "Interior, EX33 exterior and field alcove widths/projections do not yet coincide. Taller-window intent remains; no final alcove opening size or revised fireplace clearance has been issued.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "EX33-B03",
+        "B42"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F1-B1-N",
+      "floor": "F1",
+      "area": "Downstairs Bedroom 1 / north wall",
+      "status": "Owner-selected height test \u00b7 provisional",
+      "direction": "Retain exterior widths48in+30in, separated by the structural zone. Test54in height,30in sill and7ft head above modeled finished floor.",
+      "pending": "All sizes are working studies. Header/bearing, point-load support, privacy and fixture clearances remain designer/field checks. Exterior geometry is the working reference; older interior window heights are superseded.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "EX33-B01",
+        "B48",
+        "B70"
+      ],
+      "widthInches": null,
+      "heightInches": 54,
+      "sillAFFInches": 30,
+      "headAFFInches": 84,
+      "geometryVerified": false,
+      "sectionWidthsInches": [
+        48,
+        30
+      ]
+    },
+    {
+      "id": "F1-B1-W",
+      "floor": "F1",
+      "area": "Downstairs Bedroom 1 / west bed wall and slider",
+      "status": "Exterior slider plane used \u00b7 alignment pending",
+      "direction": "Retain clear west slider and usable bed wall, with no extra bed-wall window. Views beyond it use the enlarged open deck and no porch enclosure.",
+      "pending": "Older interior slider is about33in inward from the EX33 exterior plane. The working model follows EX33 and uses a provisional floor return; confirm actual room/wall/deck registration before freezing this room.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "EX33-B04",
+        "B17",
+        "B69"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F1-B2-N",
+      "floor": "F1",
+      "area": "Downstairs Bedroom 2 / north glazing",
+      "status": "Owner-selected height test \u00b7 provisional",
+      "direction": "Retain exterior72in group. Test54in height,30in sill and7ft head above modeled finished floor.",
+      "pending": "All sizes are working studies. Header/bearing, point-load support, privacy and fixture clearances remain designer/field checks. Exterior geometry is the working reference; older interior window heights are superseded.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "EX33-B01",
+        "B51"
+      ],
+      "widthInches": null,
+      "heightInches": 54,
+      "sillAFFInches": 30,
+      "headAFFInches": 84,
+      "geometryVerified": false,
+      "sectionWidthsInches": [
+        72
+      ]
+    },
+    {
+      "id": "F1-BATH-N",
+      "floor": "F1",
+      "area": "Downstairs Bedroom 1 bath / north window",
+      "status": "Owner-selected height test \u00b7 provisional",
+      "direction": "Retain exterior bath-window width and match bedroom height family where fixtures permit. Test54in height,30in sill and7ft head above modeled finished floor.",
+      "pending": "All sizes are working studies. Header/bearing, point-load support, privacy and fixture clearances remain designer/field checks. Exterior geometry is the working reference; older interior window heights are superseded.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "EX33-B01",
+        "B54"
+      ],
+      "widthInches": null,
+      "heightInches": 54,
+      "sillAFFInches": 30,
+      "headAFFInches": 84,
+      "geometryVerified": false,
+      "sectionWidthsInches": null
+    },
+    {
+      "id": "F1-KIT-W",
+      "floor": "F1",
+      "area": "Kitchen / west glazed exterior door",
+      "status": "Current exterior door carried into working model",
+      "direction": "Full-glass navy single kitchen door with navy grille, opening to the enlarged open deck. Replace the older kitchen slider/porch opening in updated interior studies.",
+      "pending": "Single3ft working door assembly uses current exterior position. Product dimensions, operation, clearance and final swing remain field/designer checks.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "EX33-B04",
+        "B15",
+        "B16"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F1-ENTRY-E",
+      "floor": "F1",
+      "area": "Front entry / door and sidelight",
+      "status": "Coordinate inside and outside",
+      "direction": "Retain the accepted colored wood entry door and sidelight arrangement; check handedness from the interior and exterior.",
+      "pending": "Bruce shows a conventional panel door. Match the accepted door leaf, sidelight position and finish in foyer images; final product size and swing remain field/designer checks.",
+      "sourceIds": [
+        "BRUCE09-EXT-P02",
+        "EX33-B02",
+        "B102"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F1-PORCH-W",
+      "floor": "F1",
+      "area": "Rear open deck / former three-season porch",
+      "status": "Porch removal confirmed by owner",
+      "direction": "Remove the three-season porch and use the larger open deck from the latest exterior/site model. Apply this to every interior camera with a rear-deck sightline, on either floor.",
+      "pending": "Bruce sheet3 and older porch interiors remain dated references. Current deck geometry is carried from EX33/R32; exact deck framing and field dimensions remain to be documented.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "EX33-B04",
+        "B58",
+        "B69"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F1-INT-D",
+      "floor": "F1",
+      "area": "Interior doors / hall and closets",
+      "status": "Retain accepted interior scheme",
+      "direction": "Carry the current Craftsman door/trim language into both floors; retain existing approved double closet/pantry door functions.",
+      "pending": "Do not copy exterior grille/bronze finish to interior doors. Match actual room door locations and swings to the coordinated plan; furniture clearance checks remain necessary.",
+      "sourceIds": [
+        "BRUCE09-F1-P03",
+        "B103",
+        "B104",
+        "B105"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-PLAN",
+      "floor": "F2",
+      "area": "Upstairs room and door baseline",
+      "status": "December 9 plan governs proposed layout",
+      "direction": "Two bedrooms, TWO bathrooms, closets, storage and hall around the retained stair. The large southwest bath is reached from Bedroom 1; the smaller north-side bath is reached from the hall.",
+      "pending": "Older planner notes describe one bath and existing-roof studies. Use printed sheet3 for room connections; later accepted exterior changes still require integration.",
+      "sourceIds": [
+        "BRUCE09-F2-P03",
+        "BRUCE09-F2-P04",
+        "BRUCE09-F2-P05"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-B1-W",
+      "floor": "F2",
+      "area": "Upstairs Bedroom 1 / west window group",
+      "status": "Larger/grander west glazing",
+      "direction": "Retain the wider central west bedroom window group in EX33 and coordinate it with the proposed Bedroom 1 interior.",
+      "pending": "Locate the window within this room, with sill/head height and bed/furniture clearances. Check lower roof/bump-out clearance; vertical alignment is a design check, not a reason to move a room blindly.",
+      "sourceIds": [
+        "BRUCE09-F2-P03",
+        "BRUCE09-EXT-P02",
+        "EX33-B04"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-B2-WN",
+      "floor": "F2",
+      "area": "Upstairs Bedroom 2 / west and north windows",
+      "status": "Coordinate both elevations",
+      "direction": "Keep the west window and north-side window shown in Bruce sheet3; match current exterior geometry and regular-window finishes.",
+      "pending": "Verify room-side location, roof/eave clearance and opening operation. Final bedroom egress/product compliance requires designer verification; no product size is inferred from a drawing code.",
+      "sourceIds": [
+        "BRUCE09-F2-P03",
+        "BRUCE09-EXT-P02",
+        "EX33-B01",
+        "EX33-B04"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-PB-W",
+      "floor": "F2",
+      "area": "Upstairs primary bath / west tub window",
+      "status": "Single wider window",
+      "direction": "One wider west window above/near the freestanding tub, replacing earlier two-narrow-window studies. Retain the separate south bath window.",
+      "pending": "Bruce west elevation shows a small horizontal window; EX33 shows the later wider intent. Coordinate tub position, opening operation, privacy and the previously requested tub buffer.",
+      "sourceIds": [
+        "BRUCE09-F2-P03",
+        "BRUCE09-EXT-P02",
+        "EX33-B05",
+        "RES31"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-PB-S",
+      "floor": "F2",
+      "area": "Upstairs primary bath / south dormer window",
+      "status": "Retain separate south opening",
+      "direction": "Keep a separate south-facing bath window, coordinated with the accepted bath-dormer roof and 24-inch overhang intent.",
+      "pending": "Bruce draws a paired south unit; current EX33 shows one glazed opening. Final unit division, size and sill/head height must be agreed before interior modeling.",
+      "sourceIds": [
+        "BRUCE09-F2-P03",
+        "BRUCE09-EXT-P02",
+        "EX33-B03",
+        "EX33-B05"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-HB-N",
+      "floor": "F2",
+      "area": "Upstairs hall bath / north window",
+      "status": "Retain proposed opening",
+      "direction": "Include the smaller north-side bathroom and its north-facing window; use regular bronze sash/grids and white exterior casing.",
+      "pending": "Coordinate privacy glazing and fixture positions with Bruce sheet3 and the north elevation. Do not omit this room because older concepts had only one upstairs bath.",
+      "sourceIds": [
+        "BRUCE09-F2-P03",
+        "EX33-B01"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-HALL-E",
+      "floor": "F2",
+      "area": "Upstairs hall / east-facing upper glazing",
+      "status": "Resolve front-rake integration",
+      "direction": "Coordinate hall glazing with the five custom upper panes retained in the accepted east/front gable composition.",
+      "pending": "Bruce floor plan and sections show hall openings and low/sloped roof conditions. Room-side ownership, shaped glazing, ceiling intersections and sightlines must be checked together; old loft renders are not the proposed hall.",
+      "sourceIds": [
+        "BRUCE09-F2-P03",
+        "BRUCE09-F2-P04",
+        "EX33-B02",
+        "B19"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "F2-ROOF-D",
+      "floor": "F2",
+      "area": "Upstairs ceilings / stair and interior door heads",
+      "status": "Stair/floor datum and hall headroom unresolved",
+      "direction": "Working model uses EX33 upper-floor datum and8ft flat room ceilings as visualization assumptions. Preserve the retained stair footprint and original living cathedral.",
+      "pending": "Older stair ends about10.2in below working upstairs floor. Front hall slope/headroom and final door heads need Bruce sections plus field heights. No landing rendering or structural geometry is released as settled.",
+      "sourceIds": [
+        "BRUCE09-F2-P04",
+        "BRUCE09-F2-P05"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "EXT-FINISH",
+      "floor": "EXT",
+      "area": "Whole-house window and door finishes",
+      "status": "Accepted EX33 finish hierarchy",
+      "direction": "Regular main-house sashes and 2 x 2 grids per section: bronze; exterior outer casings: white. Front gable glazing/frames remain clear/white without new grids. Bedroom slider stays clear; kitchen door and grille navy.",
+      "pending": "Interior jamb/casing finish remains the interior scheme; exterior sash color does not authorize bronze interior trim. ADU openings remain their separate accepted scheme.",
+      "sourceIds": [
+        "EX33-RES01",
+        "EX33-B02"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    },
+    {
+      "id": "EXT-ROOF",
+      "floor": "EXT",
+      "area": "Raised roof / dormer coordination",
+      "status": "Accepted exterior intent; integrate sections",
+      "direction": "Preserve accepted north 30-inch projection, primary-bath 24-inch projection, deeper rakes/closed soffits and designated brackets. Maintain original living-room cathedral space.",
+      "pending": "Exterior ornament/overhang intent does not establish upstairs room headroom or structural attachment. Resolve the combined sections before certifying interior geometry.",
+      "sourceIds": [
+        "EX33-RES01",
+        "BRUCE09-F2-P04"
+      ],
+      "widthInches": null,
+      "heightInches": null,
+      "sillAFFInches": null,
+      "headAFFInches": null,
+      "geometryVerified": false
+    }
+  ],
+  "newNativeRenders": 10,
+  "newPhotoreals": 2,
+  "warning": "Most interior renderings have not yet been refreshed against OC02. New native working studies are in Proposed - Tests on Floor1 and Floor2; dimensions and unresolved stair/slider/alcove geometry remain provisional. Two AI finish studies (primary bedroom and kitchen/dining) are also in Tests; the native model remains the geometry reference.",
+  "documentUrl": "assets/opening-coordination-r02/43_Cedar_Opening_Coordination_OC02.html",
+  "sourceSceneSHA256": "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb",
+  "sourceScenes": [
+    "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+    "804df1e493b0de1a6dd6f2697779ed583e244bf4423edf86f8c5050771cab7fb"
+  ],
+  "modelCommit": "db6312172618e6cdb1b2586bf5254f41305834b5",
+  "workingNativeIds": [
+    "OC02-F2-PLAN",
+    "OC02-F2-B1-A",
+    "OC02-F2-B2-A",
+    "OC02-F2-PB-A",
+    "OC02-F2-HB-A",
+    "OC02-F1-B05",
+    "OC02-F1-B39",
+    "OC02-F1-B69",
+    "OC02-F1-B70",
+    "OC02-F1-B51"
+  ],
+  "workingPhotorealIds": [
+    "OC02-F2-B1-A-P",
+    "OC02-F1-B39-P"
+  ],
+  "renderSourceCommit": "653bdb5344da8057239cd4f52480f8652fb940db"
+}

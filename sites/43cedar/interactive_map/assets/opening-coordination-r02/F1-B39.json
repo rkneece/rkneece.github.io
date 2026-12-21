@@ -1,0 +1,47 @@
+{
+  "id": "F1-B39",
+  "path": "F1-B39.png",
+  "source_scene_sha256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+  "camera": {
+    "name": "INT | HF01 QA | FF6 B39",
+    "matrix": [
+      [
+        -0.9917300939559937,
+        -0.008962365798652172,
+        0.1280277967453003,
+        15.59999942779541
+      ],
+      [
+        0.12834110856056213,
+        -0.06925573945045471,
+        0.9893089532852173,
+        -19.860000610351562
+      ],
+      [
+        1.0956794227467981e-07,
+        0.9975587129592896,
+        0.06983323395252228,
+        6.599999904632568
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 22.0,
+    "type": "PERSP",
+    "ortho_scale": 6.0
+  },
+  "engine": "CYCLES",
+  "samples": 48,
+  "lighting_overrides": [],
+  "denoising": false,
+  "cutaway": false,
+  "hidden_geometry_note": "No room-view geometry hidden",
+  "seconds": 289.76,
+  "sha256": "173f98cf2c9efb2e48522f89a628ffcb571179ad814dd0678906f07a7a4fa085",
+  "status": "UNREVIEWED WORKING STUDY",
+  "provenance_note": "Job loaded immutable scene b89fdb at launch, before on-disk v2 bed-only edit. Source attribution corrected using saved launch checkpoint; raster unchanged."
+}

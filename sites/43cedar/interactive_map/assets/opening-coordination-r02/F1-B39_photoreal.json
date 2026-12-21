@@ -1,0 +1,15 @@
+{
+  "id": "OC02-F1-B39-P",
+  "type": "AI finish study",
+  "native_reference_id": "OC02-F1-B39",
+  "native_reference_sha256": "173f98cf2c9efb2e48522f89a628ffcb571179ad814dd0678906f07a7a4fa085",
+  "source_scene_sha256": "b89fdb33a763ff5c8a3cde03270be46e7926634ea4a84a66dd9ca945414fa19b",
+  "sha256": "bf56278c2dec34bf9b66db21f87bb45fb259effe91ec858c77140341289ae46a",
+  "status": "FINISH CONCEPT ONLY; owner approval pending",
+  "review": "Kitchen/dining camera, larger west window and visible divisions, island/sink/table positions compared visually. AI adds decorative styling and finish detail; those additions are not design approvals. Native model controls geometry.",
+  "geometry_limits": [
+    "Window size is the108x72in native study, not an AI measurement",
+    "Decorative detail and outdoor texture illustrative",
+    "No screened porch; open deck reference retained"
+  ]
+}
