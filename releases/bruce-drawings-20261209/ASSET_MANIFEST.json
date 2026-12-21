@@ -1,0 +1,35 @@
+{
+  "issue": 43,
+  "assets": [
+    {
+      "path": "sites/43cedar/interactive_map/assets/bruce-drawings-20261209/43_Cedar_Drafter_2026-12-09.pdf",
+      "bytes": 2575538,
+      "sha256": "4ccf5a8ce314ddabe436361e958ed2c4623615a5501aa56f70e7a79ee29a8926"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/bruce-drawings-20261209/pdf-page-01.webp",
+      "bytes": 1615994,
+      "sha256": "4808671205a3122944af59034d40b2a544e8c1f4ed78d11550dc918ea3eb3e94"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/bruce-drawings-20261209/pdf-page-02.webp",
+      "bytes": 148966,
+      "sha256": "5df7cdb5fead0f48f15cb7c5cd056da3a64d1f50335625fa0a5c9c90925ee6f1"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/bruce-drawings-20261209/pdf-page-03.webp",
+      "bytes": 213640,
+      "sha256": "87054ee567f6befee7552b430714114cce5ebfc3f142cc65f7bde20fda4dd964"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/bruce-drawings-20261209/pdf-page-04.webp",
+      "bytes": 147872,
+      "sha256": "06cc146128c007d062fcdf8048cbf5dc863bf13009322c7a3547fcf06f36599d"
+    },
+    {
+      "path": "sites/43cedar/interactive_map/assets/bruce-drawings-20261209/pdf-page-05.webp",
+      "bytes": 51358,
+      "sha256": "662c3b61a4777e5990369f9a2ae3fe204abb1993c0fdfbfa47e22fe007c0d9e1"
+    }
+  ]
+}
