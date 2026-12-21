@@ -4,14 +4,48 @@
   "retained_records": 729,
   "unmodified_records": 728,
   "deliberate_history_move": "RES34 -> Proposed - Tests",
-  "new_records": 40,
-  "total_records": 769,
+  "new_records": 42,
+  "total_records": 771,
   "original_assets_unchanged": true,
   "ADU_records_and_plans_unchanged": true,
   "existing_plans_unchanged": true,
   "new_counts": {
     "Proposed \u00b7 Render": 16,
     "Proposed \u00b7 Photoreal": 9,
-    "Proposed \u00b7 Resources": 15
+    "Proposed \u00b7 Resources": 17
+  },
+  "utility_successor": {
+    "passed": true,
+    "baseline_records": 769,
+    "retained_records": 769,
+    "new_records": 2,
+    "total_records": 771,
+    "changed_prior_ids": [
+      "EX33-RES01",
+      "EX33-RES02",
+      "EX33-RES03",
+      "EX33-RES04",
+      "EX33-RES05",
+      "EX33-RES06",
+      "EX33-RES07",
+      "EX33-RES08",
+      "EX33-RES09",
+      "EX33-RES10",
+      "EX33-RES11",
+      "EX33-RES12",
+      "EX33-RES13"
+    ],
+    "unrelated_floors_and_all_render_photoreal_records_unchanged": true,
+    "resources": 17,
+    "dedicated_pages": 2,
+    "coordinated_pages": 12,
+    "five_services": 5,
+    "original_utility_route_arrays_unchanged": true,
+    "reviewed_illustrations": [
+      "U20-page-11",
+      "U20-page-12",
+      "U20-page-03",
+      "guide-u20-page-3"
+    ]
   }
 }

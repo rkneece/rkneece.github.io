@@ -47,11 +47,13 @@
     "EX33-RES12",
     "EX33-RES13",
     "EX33-RES14",
-    "EX33-RES15"
+    "EX33-RES15",
+    "EX33-RES16",
+    "EX33-RES17"
   ],
   "native_count": 16,
   "photoreal_count": 9,
-  "resource_count": 15,
+  "resource_count": 17,
   "historical_ids": [
     "RES34"
   ],
@@ -115,5 +117,8 @@
     "east": "Cedar Lane,small dirt road",
     "south": "33 Cedar"
   },
-  "assumptions": "33 Cedar geometry/roof/finish is assumed;R32 planting conceptual established size;U19 schematic routes."
+  "assumptions": "33 Cedar geometry/roof/finish is assumed;R32 planting conceptual established size;U20 schematic routes / trench section pending trade and inspector coordination.",
+  "utility_revision": "U20",
+  "utility_issue": 42,
+  "utility_note": "U20 / 20 Dec 2026: five services in east-west corridor: higher-pressure ADU-to-house propane; low-pressure ADU-to-firepit propane in a dedicated replaceable sleeve under all pavers with accessible service ends beyond paving; separate ADU-to-firepit electrical raceway; 1.5-inch gray PVC Ethernet/communications conduit; empty 2-inch gray electrical PVC spare with pull tape and labeled caps. Final gas/sleeve diameters, bend radii, end sealing/venting, electrical circuit/raceway, cover and separation require trades/AHJ coordination. 18 inches is an electrical COVER planning example, not approved excavation depth. South-house generator location and all prior utility routes retained. Spare future solar/generator use requires equipment-specific design. See dedicated sheets 11-12."
 }

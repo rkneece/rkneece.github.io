@@ -1,0 +1,17 @@
+{
+  "revision": "U20",
+  "date": "2026-12-20",
+  "issue": 42,
+  "baseline": "b0ae1c8141960e932a18ebd10b8039aaf317b0eb",
+  "services": 5,
+  "dedicated_resource_ids": [
+    "EX33-RES16",
+    "EX33-RES17"
+  ],
+  "full_pdf": "assets/trench-u20/43_Cedar_All_Trench_Routes_U20_Print.pdf",
+  "dedicated_pdf": "assets/trench-u20/43_Cedar_East_West_Trench_U20.pdf",
+  "route_arrays_unchanged": true,
+  "final_cover_and_separations": "pending installer/AHJ",
+  "ethernet_conduit_nominal_in": 1.5,
+  "empty_spare_electrical_conduit_nominal_in": 2
+}
