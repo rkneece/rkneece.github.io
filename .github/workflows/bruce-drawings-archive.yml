@@ -1,0 +1,44 @@
+name: December 9 architectural drawings archive
+on:
+  push:
+    branches: [release/bruce-drawings-20261220]
+    paths:
+      - 'sites/43cedar/interactive_map/**'
+      - 'releases/bruce-drawings-20261209/**'
+      - '.github/workflows/bruce-drawings-archive.yml'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          project_id: cedar-assets
+          workload_identity_provider: projects/293109622606/locations/global/workloadIdentityPools/cedar-github/providers/github
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db
+      - name: Verify and package exact drawings and viewer source
+        run: |
+          python - <<'PY'
+          import json,hashlib,zipfile
+          from pathlib import Path
+          root=Path('releases/bruce-drawings-20261209')
+          manifest=json.loads((root/'ASSET_MANIFEST.json').read_text())
+          files=[]
+          for a in manifest['assets']:
+              p=Path(a['path']);assert p.stat().st_size==a['bytes'];assert hashlib.sha256(p.read_bytes()).hexdigest()==a['sha256'];files.append(p)
+          files += [p for p in root.iterdir() if p.is_file()]
+          files.append(Path('sites/43cedar/interactive_map/index.html'))
+          with zipfile.ZipFile(root/'43_Cedar_Dec09_Drawings_Release.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(set(files)):z.write(p,p.as_posix())
+          PY
+      - name: Archive original PDF, previews, provenance and exact viewer with readback
+        run: python ops/cedar-archive/archive.py --issue 43 --receipt archive-receipts/bruce-drawings.json releases/bruce-drawings-20261209/43_Cedar_Dec09_Drawings_Release.zip releases/bruce-drawings-20261209/ASSET_MANIFEST.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bruce-drawings-archive-receipt
+          path: archive-receipts/*.json

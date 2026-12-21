@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http'),crypto=require('node:crypto');
 const{chromium}=require('playwright');const root=process.cwd(),rel=path.join(root,'releases/exterior-ex33'),html=fs.readFileSync(path.join(root,'sites/43cedar/interactive_map/index.html'),'utf8'),data=JSON.parse(html.match(/<script[^>]*id="appdata"[^>]*>([\s\S]*?)<\/script>/)[1]);const manifest=JSON.parse(fs.readFileSync(path.join(rel,'ASSET_MANIFEST.json')));const hash=v=>crypto.createHash('sha256').update(v).digest('hex');const stable=o=>JSON.stringify(Object.fromEntries(Object.keys(o).sort().map(k=>[k,o[k]])));
 async function main(){
- const before=JSON.parse(fs.readFileSync(path.join(rel,'BASELINE_HASHES.json')));assert.equal(data.photos.length,771);assert.equal(new Set(data.photos.map(p=>p.id)).size,771);
+ const before=JSON.parse(fs.readFileSync(path.join(rel,'BASELINE_HASHES.json')));const prior=data.photos.filter(p=>!data.architecturalDrawingsRelease?.records.includes(p.id));assert.equal(prior.length,771);assert.equal(new Set(data.photos.map(p=>p.id)).size,data.photos.length);
  for(const[id,digest]of Object.entries(before.records))if(id!=='RES34')assert.equal(hash(stable(data.photos.find(p=>p.id===id))),digest,'Changed prior record '+id);
  for(const[k,m]of Object.entries(before.maps))for(const[id,digest]of Object.entries(m))assert.equal(hash(data[k][id]),digest,'Changed prior asset '+k+'/'+id);
  assert.equal(data.photos.find(p=>p.id==='RES34').stage,'Proposed - Tests');assert.equal(data.photos.filter(p=>p.floor==='ADU').length,197);
@@ -18,6 +18,6 @@ async function main(){
  await page.goto(url+'?floor=EXT&stage=render');if(width<=1100)await page.locator('#mapMode').click();await page.locator('#mapViewport').waitFor({state:'visible'});assert((await page.locator('#mapFoot').textContent()).includes('north-up'));await page.locator('#plan').evaluate(im=>im.decode());await page.screenshot({path:path.join(out,'north-up-map-'+width+'.png')});
  await page.goto(url+'?floor=EXT&stage=existing');assert.equal(await page.locator('#gallery .tile').count(),17);assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();server.close();}
- const report={passed:true,total_records:771,prior_records_retained:729,prior_records_unchanged:728,intended_history_move:'RES34',native:16,photoreal:9,resources:17,assets_verified:manifest.assets.length,checks};fs.writeFileSync(path.join(out,'BROWSER_QA.json'),JSON.stringify(report,null,2));console.log('EXTERIOR_BROWSER_QA '+JSON.stringify(report));
+ const report={passed:true,total_records:data.photos.length,prior_records_retained:729,prior_records_unchanged:728,intended_history_move:'RES34',native:16,photoreal:9,resources:17,assets_verified:manifest.assets.length,checks};fs.writeFileSync(path.join(out,'BROWSER_QA.json'),JSON.stringify(report,null,2));console.log('EXTERIOR_BROWSER_QA '+JSON.stringify(report));
 }
 main().catch(e=>{console.error(e);process.exit(1)});

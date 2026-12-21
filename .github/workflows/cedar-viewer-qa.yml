@@ -84,3 +84,18 @@ jobs:
         with:
           name: exterior-ex33-viewer-qa
           path: releases/exterior-ex33/qa-output/*
+
+      - name: Verify December 9 architectural drawing galleries and PDF links
+        if: hashFiles('releases/bruce-drawings-20261209/check-drawings.cjs') != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          python releases/bruce-drawings-20261209/check-preservation.py
+          node releases/bruce-drawings-20261209/check-drawings.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/bruce-drawings-20261209/qa-output/BROWSER_QA.json') != ''
+        with:
+          name: architectural-drawings-viewer-qa
+          path: releases/bruce-drawings-20261209/qa-output/*
