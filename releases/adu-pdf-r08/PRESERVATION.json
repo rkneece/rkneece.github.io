@@ -1,0 +1,14 @@
+{
+  "baseline": "8ab708d8f6573f345ee2d957a4c69f4d340d60a9",
+  "records": 791,
+  "updated": [
+    "ADU07-RES01",
+    "ADU07-RES02",
+    "ADU07-RES03",
+    "ADU07-RES04",
+    "ADU07-RES05"
+  ],
+  "preserved": 786,
+  "all_other_maps_metadata_preserved": true,
+  "OC03_hold_untouched": true
+}

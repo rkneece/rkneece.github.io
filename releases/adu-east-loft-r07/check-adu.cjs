@@ -5,7 +5,7 @@ const root=process.cwd(),folder=path.join(root,'releases/adu-east-loft-r07');
 const manifest=JSON.parse(fs.readFileSync(path.join(folder,'ASSET_MANIFEST.json')));
 const output=process.env.ADU_QA_OUTPUT||path.join(folder,'qa-output');fs.mkdirSync(output,{recursive:true});
 async function main(){
- for(const a of manifest.assets){const d=fs.readFileSync(path.join(root,a.path));assert.equal(d.length,a.bytes);assert.equal(crypto.createHash('sha256').update(d).digest('hex'),a.sha256);}
+ for(const a of [...manifest.assets,...JSON.parse(fs.readFileSync("releases/adu-pdf-r08/ASSET_MANIFEST.json")).assets]){const d=fs.readFileSync(path.join(root,a.path));assert.equal(d.length,a.bytes);assert.equal(crypto.createHash('sha256').update(d).digest('hex'),a.sha256);}
  const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://localhost');let p=path.resolve(root,'.'+decodeURIComponent(u.pathname));if(!p.startsWith(root+path.sep)){res.writeHead(403);res.end();return;}if(fs.existsSync(p)&&fs.statSync(p).isDirectory())p=path.join(p,'index.html');if(!fs.existsSync(p)){res.writeHead(404);res.end();return;}res.setHeader('Content-Type',({'.html':'text/html','.webp':'image/webp','.pdf':'application/pdf','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg'})[path.extname(p)]||'application/octet-stream');res.setHeader('Content-Length',fs.statSync(p).size);fs.createReadStream(p).pipe(res);});
  await new Promise(ok=>server.listen(0,'127.0.0.1',ok));const origin='http://127.0.0.1:'+server.address().port;const url=origin+'/sites/43cedar/interactive_map/';
  const browser=await chromium.launch({executablePath:process.env.CEDAR_BROWSER||'/usr/bin/chromium',headless:true});const report=[];
@@ -23,7 +23,8 @@ async function main(){
     const old=data.photos.filter(p=>p.floor==='ADU'&&p.stage==='Proposed - Tests');assert.equal(old.length,155);assert(old.every(p=>p.approval==='HISTORICAL TEST / NOT CURRENT'));assert(old.some(p=>p.designVersion.startsWith('Layout A')));assert(old.some(p=>p.designVersion.startsWith('Layout I')));assert(old.some(p=>p.designVersion.includes('J R01')));assert(old.some(p=>p.designVersion.includes('J R02')));assert(old.some(p=>p.designVersion.includes('R06')));
    }
    if(stage==='resources'){
-    const link=page.locator('#documentCatalog');assert(await link.isVisible());const href=await link.getAttribute('href');assert(href.includes('43_Cedar_ADU_Contractor_Instructions_R07.pdf'));
+    assert.equal(data.aduContractorPDFRelease.pages,23);assert.equal(data.aduContractorPDFRelease.newConstructionSheets,6);for(const p of data.photos.filter(p=>p.floor==='ADU'&&p.stage==='Proposed · Resources')){assert(p.documentUrl.includes('R08.pdf'));assert(p.notes.includes('EP-1'));assert(p.notes.includes('W04'));assert(p.looking.includes('R08')||p.looking.includes('Furniture-free')||p.looking.includes('Kitchenette')||p.looking.includes('Bathroom')||p.looking.includes('East loft'));}
+    const link=page.locator('#documentCatalog');assert(await link.isVisible());const href=await link.getAttribute('href');assert(href.includes('43_Cedar_ADU_Contractor_Instructions_R08.pdf'));
     const response=await page.request.get(new URL(href,url).href.split('#')[0]);assert.equal(response.status(),200);assert(response.headers()['content-type'].includes('application/pdf'));const bytes=await response.body();assert(bytes.subarray(0,5).toString()==='%PDF-');
     await page.locator('[data-photo-id="ADU07-RES01"]').click();assert(await page.locator('#documentPhoto').isVisible());await page.screenshot({path:path.join(output,'resources-'+width+'.png'),fullPage:false});
    }
