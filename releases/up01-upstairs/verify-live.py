@@ -13,5 +13,5 @@ m=json.loads((rel/'ASSET_MANIFEST.json').read_text())
 def verify(a):
  b=get(url+a['path'].replace('sites/43cedar/interactive_map/','')+'?sha='+a['sha256']);assert H(b)==a['sha256'],a['id'];return dict(id=a['id'],sha256=a['sha256'],verified=True)
 with concurrent.futures.ThreadPoolExecutor(max_workers=4)as pool:assets=list(pool.map(verify,m['assets']))
-assert len(assets)==38
+assert len(assets)==40
 report=dict(passed=True,url=url,indexSHA256=expected,assets=assets);(out/'LIVE_HASH_VERIFICATION.json').write_text(json.dumps(report,indent=2));print('UP01_LIVE_HASH_PASS',expected,len(assets),flush=True)

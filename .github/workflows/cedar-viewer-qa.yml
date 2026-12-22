@@ -157,3 +157,17 @@ jobs:
         with:
           name: wood-sill-resource-viewer-qa
           path: releases/wood-sill-resource-r01/qa-output/*
+
+      - name: Check UP02 corrections and preservation of the current viewer
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          python releases/up02-corrections/check-preservation.py
+          node releases/up02-corrections/check.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/up02-corrections/qa-output/BROWSER_QA.json') != ''
+        with:
+          name: up02-corrections-viewer-qa
+          path: releases/up02-corrections/qa-output/*
