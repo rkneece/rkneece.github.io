@@ -258,9 +258,10 @@
     const relevant = state.stage === 'Proposed · Layout' || state.stage === 'Proposed · Render' || state.stage === 'Proposed · Photoreal';
     box.replaceChildren(); box.hidden = !release || !supported || !relevant;
     if (box.hidden) return;
-    const h = document.createElement('h2'); h.textContent = 'Windows, doors and interior coordination · ' + release.revision;
-    const p = document.createElement('p'); p.textContent = state.stage === 'Proposed · Layout' ? release.status + '. Dining windows: big and bold.' : release.warning;
-    const a = document.createElement('a'); a.className = 'document-link'; a.href = release.documentUrl; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open complete coordination schedule and source references';
+    const currentUpstairs = !!data.upstairsUP01Release && state.floor === 'F2' && state.stage !== 'Proposed · Layout';
+    const h = document.createElement('h2'); h.textContent = currentUpstairs ? 'Current upstairs working studies · UP01' : 'Windows, doors and interior coordination · ' + release.revision;
+    const p = document.createElement('p'); p.textContent = currentUpstairs ? 'Bedrooms, both bathrooms, landing/hallway, overhead and three cutaways. Floor-to-floor height is assumed; Phillip’s structural/field checks and final fixture clearances remain pending. Older studies are retained for comparison.' : state.stage === 'Proposed · Layout' ? release.status + '. Dining windows: big and bold.' : release.warning;
+    const a = document.createElement('a'); a.className = 'document-link'; a.href = release.documentUrl; a.target = '_blank'; a.rel = 'noopener'; a.textContent = currentUpstairs ? 'Historical opening schedule and source references' : 'Open complete coordination schedule and source references';
     box.append(h,p,a);
     if (state.stage !== 'Proposed · Layout') return;
     const wrap = document.createElement('div'); wrap.className = 'coord-table-wrap';

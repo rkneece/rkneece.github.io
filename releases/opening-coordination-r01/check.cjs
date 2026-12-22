@@ -35,7 +35,7 @@ async function main(){
    checks.push({width,floor,rows:wanted.length,sourcesOpen:true,reportLoads:true});
   }
   for(const stage of ['render','photoreal'])for(const floor of ['F1','F2']){
-   await page.goto(url+'?floor='+floor+'&stage='+stage);assert(await page.locator('#openingCoordination').isVisible());assert((await page.locator('#openingCoordination').textContent()).includes('have not yet been refreshed'));
+   await page.goto(url+'?floor='+floor+'&stage='+stage);assert(await page.locator('#openingCoordination').isVisible());assert((await page.locator('#openingCoordination').textContent()).includes(floor==='F2'&&data.upstairsUP01Release?'Current upstairs working studies · UP01':'have not yet been refreshed'));
   }
   for(const [floor,stage]of [['ADU','layout'],['F1','existing'],['F1','tests']]){await page.goto(url+'?floor='+floor+'&stage='+stage);assert(await page.locator('#openingCoordination').isHidden());}
   await page.goto(url+'?floor=F1&stage=render&photo=B05');await page.locator('#photoDialog').waitFor({state:'visible'});assert((await page.locator('#photoTitle').textContent()).includes('Dining'));
