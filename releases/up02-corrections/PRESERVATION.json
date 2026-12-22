@@ -1,0 +1,115 @@
+{
+  "baselineCommit": "785dbb3a0d47fbc0423f4e36f1442641edf03402",
+  "baselineRecords": 831,
+  "totalRecords": 833,
+  "changedIds": [
+    "UP01-P-BED01",
+    "UP01-P-BED02",
+    "UP01-P-BED03",
+    "UP01-P-BED04",
+    "UP01-P-CUT-NE",
+    "UP01-P-CUT-SE",
+    "UP01-P-CUT-SW",
+    "UP01-P-HALL-A",
+    "UP01-P-HALL-B",
+    "UP01-P-HALL-C",
+    "UP01-P-OVERHEAD",
+    "UP01-P-PB-A",
+    "UP01-P-PB-B",
+    "UP01-P-SB-A",
+    "UP01-P-SB-B",
+    "UP01-R-BED01",
+    "UP01-R-BED02",
+    "UP01-R-BED03",
+    "UP01-R-BED04",
+    "UP01-R-CUT-NE",
+    "UP01-R-CUT-SE",
+    "UP01-R-CUT-SW",
+    "UP01-R-HALL-A",
+    "UP01-R-HALL-B",
+    "UP01-R-HALL-C",
+    "UP01-R-OVERHEAD",
+    "UP01-R-PB-A",
+    "UP01-R-PB-B",
+    "UP01-R-SB-A",
+    "UP01-R-SB-B"
+  ],
+  "newIds": [
+    "UP01-R-HALL-C",
+    "UP01-P-HALL-C"
+  ],
+  "untouchedRecords": 803,
+  "untouchedRecordsSHA256": "d47e1161136b5393f253eebf9a47e3bf989a0908213d2d7d3213ff04c5bfeae8",
+  "untouchedMapsSHA256": {
+    "photoImages": "d4e1ebdaa9d4a7ea8e465b5eb331e41926e11a88d707c942defe945d06069a87",
+    "blenderImages": "60b58cb48f93ed66fad0a627838691dd79d1df958db04546911a3d75b333ab29",
+    "photorealImages": "b50e68425da8fffc8038ec19e20fd5426ed6da74ac91bd571cbb64de410b0b9e",
+    "resourceImages": "b70d333fe4fd137a46fec5d7a5fec9443ede6aaf3b56af810b5ed340e72f6f7d",
+    "plans": "73f656ef9fadedef2dc71a09701dce24af02a521e6c2ecd05db710d530ea8153",
+    "proposedPlans": "dea8e3647fe199d235d8c624ee95ea446b1816da7b4f946252071e90faa58bca"
+  },
+  "allOtherMetadataSHA256": {
+    "photoImages": "d4e1ebdaa9d4a7ea8e465b5eb331e41926e11a88d707c942defe945d06069a87",
+    "plans": "73f656ef9fadedef2dc71a09701dce24af02a521e6c2ecd05db710d530ea8153",
+    "proposalNotes": "f54a006735e5a08e34d54c73d98183c1aef478c434e8882a8f0a3ee26fd45ad9",
+    "viewpoints": "94f865615fa60df2d715c502508c893b15affcb55ba4cebb1ac379cf3d392397",
+    "sourceRun": "da6682b347fb6b34bf5656900fe7be1c6b1525060717a5dc829f1fed9dfb4522",
+    "sourceRuns": "37daeee9a85fc2169c9180a1e60729cecf7e2dbb2a12971a4162284b84ca9d25",
+    "proposedPlans": "dea8e3647fe199d235d8c624ee95ea446b1816da7b4f946252071e90faa58bca",
+    "proposedPlanInfo": "a064ac33c2be8f95ef9bfeac52f619181b26d8e63bec00b47c0e69b3f6940590",
+    "photorealQA": "46c651164433201cd8345c5208f0a21c097359f512fee687fcda86643c18a848",
+    "fireplaceRevision": "f8c94faf87ae1f5b950cfa5772e907fe10da676e3a6b9959f95632bf21c57b23",
+    "zillowExteriorRevision": "5e79c6c4af872d32b3ffae776c5e9d2b2c473d2828801bd9e0a9ff58122a1a81",
+    "resourceImages": "b70d333fe4fd137a46fec5d7a5fec9443ede6aaf3b56af810b5ed340e72f6f7d",
+    "proposedResources": "9e758ac4789f8aba684a8e8cf910c2d2a935a23ae86351bcd907e0de2447cb59",
+    "nativeCoverage40": "2b3c4918cace91819488cdbf29fe34a2e30700cfc7312614b14ea8128166ffbe",
+    "photorealCoverage40": "e1af40c94d390411feaa219560bf7f1d21628d8fd247106a3a331881b5aa4888",
+    "doubleDoorRevision": "7c85c35b3b999343ba8c9a49ebe92fac29f35416d3912b206a2b15410abfe06f",
+    "requiredPostRevision": "e3d697fae4b1bd786909f223816daabcc35e982bd1fc216883650f857a1203d9",
+    "demo20261023Revision": "cdf54a4e122744fb028e8bc860a50e846905956ef7a0c378fac1ed7dffe94a53",
+    "roomTaxonomy": "94fd708e89901718e1a1bdbe71f6327d77830ed7dc5f787db7ec955bbc3f21c5",
+    "primaryDoorBedroomPairRevision": "05e223730480844169a545c28d90b84f7d0b83873e982ba738ae0857fa161f93",
+    "coordinatedRevision": "6adbf40f1a48bea7081a4e84dbc4d0b35025fd66a0648949a0627ff599d946fe",
+    "bedroom1Revision": "f09f3f5ececcf270a2caab26419620723c6b58458baf050b21a4f8fc42d529fe",
+    "proposedTests": "54e3a8517e1d82c9433eadb493ae1f955d3cddd7395cf415a3a37048dcf17edb",
+    "nwSideAccessTest": "ee61bfe42ee00ce5097978f4a8051b33e6276b15b02200937f174020c8f3e1f5",
+    "resourceRelease38": "01d00ebba380694f8f85ad1308ef37a5cd6c11b26651b3ae25002f5301f758bb",
+    "aduEastLoftRelease": "6e7dc686d8ecb492bcef3d29dcbc9f5022aa36af0f57213574bdb1166b97c90c",
+    "exteriorEX33Release": "1c6468b659128aed996c31b8871f1f354c207dccdbb8e84d310cd513bf9cd3a7",
+    "trenchU20Release": "55192cff643f2ae8e600f057216f316911335b849331411ec7fbb367841129be",
+    "architecturalDrawingsRelease": "7dd04925fc7a9c8ed359877bc20ab336979ecda6e35134cdec71baede682ce29",
+    "openingCoordinationRelease": "858428965a22e109f2a2c68b99771b16c42e720cbf38b992f5f6581382f5600f",
+    "aduContractorPDFRelease": "3939463c74ee0980564735f550be17a8fd321ef84e6981ec504710499ba3b6f3",
+    "woodSillTrimRelease": "772b685726401c947e6fd1389734b0ae1ff6c8804c4d93eadf7cfa17ec68d775"
+  },
+  "originalF2Notes": [
+    {
+      "area": "UP01 \u00b7 current upstairs views",
+      "detail": "Current bedrooms, both bathrooms, landing/hallway, overhead and three cutaway angles are in Render and Photoreal. Use search UP01 or the UP01 revision filter. Earlier images remain historical references."
+    },
+    {
+      "area": "Current vertical level and structure",
+      "detail": "UP01 proposed working study. Floor-to-floor 103.75in is an unmeasured working assumption. Phillip must confirm floor/roof/stair/winder sections, headroom, openings, closet posts and bearing. Window exterior/roof/trim coordination and fixture product clearances remain pending. Roof-off diagrams remove copied display surfaces only; they do not authorize demolition."
+    },
+    {
+      "area": "Cabinetry and bath finish study",
+      "detail": "Shaker fronts and polished-brass levers/pulls. Light natural-oak bath vanities, dual fluted vessel bowls and taller brass faucets. Primary tub filler is on the wall/window side. Secondary compact double vanity remains a product/clearance study."
+    },
+    {
+      "area": "Historical reference \u00b7 Proposed upstairs \u00b7 December 9 drawing baseline",
+      "detail": "Bruce sheet3 shows two bedrooms and TWO bathrooms, with closets/storage and hall around the stair. Use the drawings below for the proposed room layout. The old Blender navigation map and loft renders do not represent this proposed arrangement."
+    },
+    {
+      "area": "Historical reference \u00b7 Interior and exterior openings",
+      "detail": "Match the west bedroom group, single wider west primary-bath window, separate south bath window, north bedroom/bath windows and east hall glazing through the shared opening schedule. Sizes, ceiling intersections and structural details remain unresolved where flagged."
+    },
+    {
+      "area": "Historical reference \u00b7 Ceilings and doors",
+      "detail": "Working rooms use provisional8ft ceilings. Stair model ends~10.2in below upstairs floor and front-hall headroom is unresolved; see OC02 before relying on landing imagery."
+    },
+    {
+      "area": "Historical reference \u00b7 OC02 \u00b7 coordinated working studies",
+      "detail": "Proposed - Tests contains current native studies; approved imagery remains for comparison. Three-season porch removed, enlarged open deck retained in rear sightlines. Dining108x72in; downstairs bedroom54in height/30in sill/84in head are provisional. Stair datum, B1 slider alignment and alcove dimensions remain open."
+    }
+  ]
+}
