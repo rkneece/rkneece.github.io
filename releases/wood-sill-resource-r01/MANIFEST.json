@@ -1,0 +1,27 @@
+{
+  "issue": 48,
+  "baseline_commit": "a000a2a13de89b8b17a459b018633fca1358c52f",
+  "branch": "release/wood-sill-resource-20261222",
+  "baseline_records": 829,
+  "total_records": 831,
+  "added_records": [
+    "TRIM01-F1",
+    "TRIM01-F2"
+  ],
+  "preserved_records": 829,
+  "ui_unchanged": true,
+  "files": {
+    "sites/43cedar/interactive_map/index.html": {
+      "sha256": "6330d12cb49a967797f95a6ffb0a22f2cb8385446d13aa837e026df1fc8722ce",
+      "bytes": 1346268
+    },
+    "sites/43cedar/interactive_map/assets/wood-sill-r01/43_Cedar_Craftsman_Casing_and_Wood_Sills_R01.pdf": {
+      "sha256": "13be963b78f75f918e74c71fb64e09694145497f6b0c1396f178982bea93d541",
+      "bytes": 48553
+    },
+    "sites/43cedar/interactive_map/assets/wood-sill-r01/craftsman-casing-wood-sill-r01.png": {
+      "sha256": "bfb03421aa04b43d46c241ada7c05aae2afd0359df27d7bb5c1a6febac811e6f",
+      "bytes": 115147
+    }
+  }
+}
