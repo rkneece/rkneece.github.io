@@ -1,0 +1,1593 @@
+{
+  "revision": "UP01",
+  "assets": [
+    {
+      "id": "UP01-R-PB-C",
+      "key": "PB-C",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-PB-C.png",
+      "sha256": "2849f6c31078f698ba81cbd60b4f6a0bd4f6551589e852faee0dc455d071a9e2",
+      "sourceSceneSHA256": "d07449464223de6f8d0bbeb7ed8188a30479cc814f905dff98c8c80120898523",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "BR02 primary vanity frontal",
+        "matrix": [
+          [
+            -4.371138828673793e-08,
+            -0.3891215920448303,
+            0.9211863875389099,
+            15.699999809265137
+          ],
+          [
+            1.0,
+            -3.8808384061894685e-08,
+            3.10580041684716e-08,
+            -30.799999237060547
+          ],
+          [
+            2.3664416204383087e-08,
+            0.9211863875389099,
+            0.3891215920448303,
+            15.313833236694336
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 26.0,
+        "type": "PERSP"
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-PB-C",
+      "key": "PB-C",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-PB-C.png",
+      "sha256": "25ab170bfdf6b8026d054ae4c16f7a372b547b369ad24fc38a69a010dd9fed79",
+      "sourceSceneSHA256": "d07449464223de6f8d0bbeb7ed8188a30479cc814f905dff98c8c80120898523",
+      "sourceNativeId": "UP01-R-PB-C",
+      "camera": {
+        "name": "BR02 primary vanity frontal",
+        "matrix": [
+          [
+            -4.371138828673793e-08,
+            -0.3891215920448303,
+            0.9211863875389099,
+            15.699999809265137
+          ],
+          [
+            1.0,
+            -3.8808384061894685e-08,
+            3.10580041684716e-08,
+            -30.799999237060547
+          ],
+          [
+            2.3664416204383087e-08,
+            0.9211863875389099,
+            0.3891215920448303,
+            15.313833236694336
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 26.0,
+        "type": "PERSP"
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-PB-A",
+      "key": "PB-A",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-PB-A.png",
+      "sha256": "b0d627c658b1feeaad2bb3b15074edffdb36300ba34172062873e09533cf4841",
+      "sourceSceneSHA256": "d07449464223de6f8d0bbeb7ed8188a30479cc814f905dff98c8c80120898523",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "BR01 primary bath from doorway",
+        "matrix": [
+          [
+            -0.9867890477180481,
+            -0.06081913784146309,
+            0.15016111731529236,
+            14.300000190734863
+          ],
+          [
+            0.1620102822780609,
+            -0.3704432249069214,
+            0.914617121219635,
+            -28.700000762939453
+          ],
+          [
+            -5.733314978328963e-08,
+            0.9268618226051331,
+            0.37540262937545776,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 22.0,
+        "type": "PERSP"
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-PB-A",
+      "key": "PB-A",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-PB-A.png",
+      "sha256": "4e7cdddbb5a754e3445d9087d6521bf411c0bbec2866c2f8123bf9211d5dfe0e",
+      "sourceSceneSHA256": "d07449464223de6f8d0bbeb7ed8188a30479cc814f905dff98c8c80120898523",
+      "sourceNativeId": "UP01-R-PB-A",
+      "camera": {
+        "name": "BR01 primary bath from doorway",
+        "matrix": [
+          [
+            -0.9867890477180481,
+            -0.06081913784146309,
+            0.15016111731529236,
+            14.300000190734863
+          ],
+          [
+            0.1620102822780609,
+            -0.3704432249069214,
+            0.914617121219635,
+            -28.700000762939453
+          ],
+          [
+            -5.733314978328963e-08,
+            0.9268618226051331,
+            0.37540262937545776,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 22.0,
+        "type": "PERSP"
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-SB-B",
+      "key": "SB-B",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-SB-B.png",
+      "sha256": "21479615671c2ca0e41dba03a706708c16ffef54481bb5641ddc0b2ed47d3438",
+      "sourceSceneSHA256": "5252dd996f773344dd69e96feda9408d2006f38abf99454604ad46c2fc06952c",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "BR01 secondary double vanity",
+        "matrix": [
+          [
+            -0.8057478070259094,
+            0.17531700432300568,
+            -0.5657158493995667,
+            23.0
+          ],
+          [
+            -0.5922588109970093,
+            -0.23851269483566284,
+            0.7696370482444763,
+            -1.0
+          ],
+          [
+            5.4501651192140343e-08,
+            0.9551835656166077,
+            0.29601410031318665,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP"
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-SB-B",
+      "key": "SB-B",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-SB-B.png",
+      "sha256": "66ddd9c4893c356f039ff1e57333b0d4502dcbe21c0a05445882e6dc2659863c",
+      "sourceSceneSHA256": "5252dd996f773344dd69e96feda9408d2006f38abf99454604ad46c2fc06952c",
+      "sourceNativeId": "UP01-R-SB-B",
+      "camera": {
+        "name": "BR01 secondary double vanity",
+        "matrix": [
+          [
+            -0.8057478070259094,
+            0.17531700432300568,
+            -0.5657158493995667,
+            23.0
+          ],
+          [
+            -0.5922588109970093,
+            -0.23851269483566284,
+            0.7696370482444763,
+            -1.0
+          ],
+          [
+            5.4501651192140343e-08,
+            0.9551835656166077,
+            0.29601410031318665,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP"
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-HALL-A",
+      "key": "HALL-A",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-HALL-A.png",
+      "sha256": "c469405c096875959e89892bb643567c56766d67ba6ca6b591a37408d34de42e",
+      "sourceSceneSHA256": "6ac6e0c3c75f8b7725cd6df6ab8c72ead63469b6061f1e2413e19bcb5147c2d7",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "BR01 landing toward both bedroom approaches",
+        "matrix": [
+          [
+            0.9039021730422974,
+            -0.07312723994255066,
+            0.421441912651062,
+            34.79999923706055
+          ],
+          [
+            0.4277392625808716,
+            0.15453311800956726,
+            -0.8905945420265198,
+            -25.200000762939453
+          ],
+          [
+            -5.624439580742546e-09,
+            0.9852775931358337,
+            0.17096221446990967,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 21.0,
+        "type": "PERSP"
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-HALL-A",
+      "key": "HALL-A",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-HALL-A.png",
+      "sha256": "de2cb195e5a78984f142d10ec13a8ddc47f4151752b233e6b8ec4a87f9fd8cfb",
+      "sourceSceneSHA256": "6ac6e0c3c75f8b7725cd6df6ab8c72ead63469b6061f1e2413e19bcb5147c2d7",
+      "sourceNativeId": "UP01-R-HALL-A",
+      "camera": {
+        "name": "BR01 landing toward both bedroom approaches",
+        "matrix": [
+          [
+            0.9039021730422974,
+            -0.07312723994255066,
+            0.421441912651062,
+            34.79999923706055
+          ],
+          [
+            0.4277392625808716,
+            0.15453311800956726,
+            -0.8905945420265198,
+            -25.200000762939453
+          ],
+          [
+            -5.624439580742546e-09,
+            0.9852775931358337,
+            0.17096221446990967,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 21.0,
+        "type": "PERSP"
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-HALL-B",
+      "key": "HALL-B",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-HALL-B.png",
+      "sha256": "5b6c8cd802e01987ea2576505a273a07fd60ee430e0b153ee3886c4bf6c03e51",
+      "sourceSceneSHA256": "6ac6e0c3c75f8b7725cd6df6ab8c72ead63469b6061f1e2413e19bcb5147c2d7",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "BR01 north hall toward landing",
+        "matrix": [
+          [
+            -0.9383430480957031,
+            0.0629538968205452,
+            -0.3399251401424408,
+            29.200000762939453
+          ],
+          [
+            -0.345705509185791,
+            -0.1708746999502182,
+            0.9226535558700562,
+            -11.800000190734863
+          ],
+          [
+            2.649393060494276e-08,
+            0.9832795262336731,
+            0.18210259079933167,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 22.0,
+        "type": "PERSP"
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-HALL-B",
+      "key": "HALL-B",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-HALL-B.png",
+      "sha256": "4bf486fb7ab61922ddef97de4425c09e7cdd71c79add9c531ecab376f61496d7",
+      "sourceSceneSHA256": "6ac6e0c3c75f8b7725cd6df6ab8c72ead63469b6061f1e2413e19bcb5147c2d7",
+      "sourceNativeId": "UP01-R-HALL-B",
+      "camera": {
+        "name": "BR01 north hall toward landing",
+        "matrix": [
+          [
+            -0.9383430480957031,
+            0.0629538968205452,
+            -0.3399251401424408,
+            29.200000762939453
+          ],
+          [
+            -0.345705509185791,
+            -0.1708746999502182,
+            0.9226535558700562,
+            -11.800000190734863
+          ],
+          [
+            2.649393060494276e-08,
+            0.9832795262336731,
+            0.18210259079933167,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 22.0,
+        "type": "PERSP"
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED01",
+      "key": "BED01",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED01.png",
+      "sha256": "0615f1aa25fa3b7ad91ebaee3cf795a001501b3162c1a5fceefe2f17da032231",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 01_Primary_Entrance",
+        "matrix": [
+          [
+            -0.07442005723714828,
+            -0.117908775806427,
+            0.9902318716049194,
+            26.5
+          ],
+          [
+            0.9972269535064697,
+            -0.008799301460385323,
+            0.07389801740646362,
+            -19.100000381469727
+          ],
+          [
+            1.2390341908030678e-07,
+            0.9929854273796082,
+            0.11823666095733643,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED01",
+      "key": "BED01",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED01.png",
+      "sha256": "4bc172233922ae47a5fd998309caa8afe7c750ee43fa5abb2bdbd0c70fefc11d",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED01",
+      "camera": {
+        "name": "H02B 01_Primary_Entrance",
+        "matrix": [
+          [
+            -0.07442005723714828,
+            -0.117908775806427,
+            0.9902318716049194,
+            26.5
+          ],
+          [
+            0.9972269535064697,
+            -0.008799301460385323,
+            0.07389801740646362,
+            -19.100000381469727
+          ],
+          [
+            1.2390341908030678e-07,
+            0.9929854273796082,
+            0.11823666095733643,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED02",
+      "key": "BED02",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED02.png",
+      "sha256": "178cc982387057d31a1555f3d201cab8793eee500cf3e2b0793f352ab62eb29c",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 02_Primary_Grand_West_Window",
+        "matrix": [
+          [
+            0.3843444287776947,
+            -0.0841713473200798,
+            0.9193446040153503,
+            20.899999618530273
+          ],
+          [
+            0.9231897592544556,
+            0.035042423754930496,
+            -0.38274359703063965,
+            -25.100000381469727
+          ],
+          [
+            -2.0028265268479117e-08,
+            0.9958349466323853,
+            0.09117448329925537,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED02",
+      "key": "BED02",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED02.png",
+      "sha256": "8aa8d31d3a395f5faec6fae389975283aee9744704e11466e5916840d0ae6c62",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED02",
+      "camera": {
+        "name": "H02B 02_Primary_Grand_West_Window",
+        "matrix": [
+          [
+            0.3843444287776947,
+            -0.0841713473200798,
+            0.9193446040153503,
+            20.899999618530273
+          ],
+          [
+            0.9231897592544556,
+            0.035042423754930496,
+            -0.38274359703063965,
+            -25.100000381469727
+          ],
+          [
+            -2.0028265268479117e-08,
+            0.9958349466323853,
+            0.09117448329925537,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED03",
+      "key": "BED03",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED03.png",
+      "sha256": "3af5cf798fc83c372b6a0b562d04af32216c955849459fdf9032cfadcb2015a6",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 03_Primary_L_Builtins",
+        "matrix": [
+          [
+            -0.6529396176338196,
+            0.06894855201244354,
+            -0.7542651891708374,
+            10.100000381469727
+          ],
+          [
+            -0.7574099898338318,
+            -0.05943842977285385,
+            0.6502285599708557,
+            -14.0
+          ],
+          [
+            -2.0254340427072748e-08,
+            0.9958479404449463,
+            0.09103202819824219,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED03",
+      "key": "BED03",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED03.png",
+      "sha256": "1f056b0eff1cbe995586acd7ad32241867610833a4532d51dc6bdd591baeb713",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED03",
+      "camera": {
+        "name": "H02B 03_Primary_L_Builtins",
+        "matrix": [
+          [
+            -0.6529396176338196,
+            0.06894855201244354,
+            -0.7542651891708374,
+            10.100000381469727
+          ],
+          [
+            -0.7574099898338318,
+            -0.05943842977285385,
+            0.6502285599708557,
+            -14.0
+          ],
+          [
+            -2.0254340427072748e-08,
+            0.9958479404449463,
+            0.09103202819824219,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED04",
+      "key": "BED04",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED04.png",
+      "sha256": "209d2147d5ca5678d725605b52cbaec78e1bbe4afe2824a1459d0ff5681c9ecb",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 04_Primary_Reachin_and_Entrance",
+        "matrix": [
+          [
+            0.4630180597305298,
+            0.19447752833366394,
+            -0.8647501468658447,
+            19.5
+          ],
+          [
+            -0.8863488435745239,
+            0.1015927642583847,
+            -0.45173513889312744,
+            -21.0
+          ],
+          [
+            2.4955772559565048e-08,
+            0.9756317734718323,
+            0.21941421926021576,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED04",
+      "key": "BED04",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED04.png",
+      "sha256": "61ba2c50dbc2264e442029dbd7e33a9a765958e4c01c6e769462e5562dd9ebae",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED04",
+      "camera": {
+        "name": "H02B 04_Primary_Reachin_and_Entrance",
+        "matrix": [
+          [
+            0.4630180597305298,
+            0.19447752833366394,
+            -0.8647501468658447,
+            19.5
+          ],
+          [
+            -0.8863488435745239,
+            0.1015927642583847,
+            -0.45173513889312744,
+            -21.0
+          ],
+          [
+            2.4955772559565048e-08,
+            0.9756317734718323,
+            0.21941421926021576,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED05",
+      "key": "BED05",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED05.png",
+      "sha256": "ae520ced9067dfc1fdcd783fc816b665422f1d13691cb516e7a1b6d44ebc8f20",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 05_Secondary_Entrance",
+        "matrix": [
+          [
+            0.3186781406402588,
+            -0.1153152659535408,
+            0.9408223032951355,
+            24.899999618530273
+          ],
+          [
+            0.947862982749939,
+            0.0387696698307991,
+            -0.3163110315799713,
+            -9.800000190734863
+          ],
+          [
+            1.1717646941633575e-07,
+            0.9925720691680908,
+            0.12165811657905579,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED05",
+      "key": "BED05",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED05.png",
+      "sha256": "845efe3f32c56e5c39430889770ee4843b57078a5d78e8850ec916e502b304ba",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED05",
+      "camera": {
+        "name": "H02B 05_Secondary_Entrance",
+        "matrix": [
+          [
+            0.3186781406402588,
+            -0.1153152659535408,
+            0.9408223032951355,
+            24.899999618530273
+          ],
+          [
+            0.947862982749939,
+            0.0387696698307991,
+            -0.3163110315799713,
+            -9.800000190734863
+          ],
+          [
+            1.1717646941633575e-07,
+            0.9925720691680908,
+            0.12165811657905579,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED06",
+      "key": "BED06",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED06.png",
+      "sha256": "4bba5cc5cf0591c5958ab2f731f60bddb32eecc34c2d33f116a4ab39949c6089",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 06_Secondary_King_and_Windows",
+        "matrix": [
+          [
+            0.7351692914962769,
+            -0.10860602557659149,
+            0.6691269278526306,
+            20.299999237060547
+          ],
+          [
+            0.6778835654258728,
+            0.11778400838375092,
+            -0.7256726622581482,
+            -11.800000190734863
+          ],
+          [
+            -2.6533838237696727e-08,
+            0.9870824217796326,
+            0.1602134257555008,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED06",
+      "key": "BED06",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED06.png",
+      "sha256": "57f30b64a1b6c141e90007c793cb0e9e7b7edab3206d8992effa80cd2f2e51db",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED06",
+      "camera": {
+        "name": "H02B 06_Secondary_King_and_Windows",
+        "matrix": [
+          [
+            0.7351692914962769,
+            -0.10860602557659149,
+            0.6691269278526306,
+            20.299999237060547
+          ],
+          [
+            0.6778835654258728,
+            0.11778400838375092,
+            -0.7256726622581482,
+            -11.800000190734863
+          ],
+          [
+            -2.6533838237696727e-08,
+            0.9870824217796326,
+            0.1602134257555008,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED07",
+      "key": "BED07",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED07.png",
+      "sha256": "44f0dd318efca8a7fa2141e75fb3cb7cd91c245e5f268c89c56fba210081cd29",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 07_Secondary_Bureau_and_TV",
+        "matrix": [
+          [
+            -0.8637788891792297,
+            -0.06739407777786255,
+            0.499343603849411,
+            20.5
+          ],
+          [
+            0.5038710236549377,
+            -0.115532785654068,
+            0.8560176491737366,
+            -2.4000000953674316
+          ],
+          [
+            3.80087676887797e-08,
+            0.9910147190093994,
+            0.133752703666687,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED07",
+      "key": "BED07",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED07.png",
+      "sha256": "4dc64e550fc23ce93d119be10004c7a040a4ab4b8e6af21ad2642e2a0af8e970",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED07",
+      "camera": {
+        "name": "H02B 07_Secondary_Bureau_and_TV",
+        "matrix": [
+          [
+            -0.8637788891792297,
+            -0.06739407777786255,
+            0.499343603849411,
+            20.5
+          ],
+          [
+            0.5038710236549377,
+            -0.115532785654068,
+            0.8560176491737366,
+            -2.4000000953674316
+          ],
+          [
+            3.80087676887797e-08,
+            0.9910147190093994,
+            0.133752703666687,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-BED08",
+      "key": "BED08",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-BED08.png",
+      "sha256": "047493d7623e258907207372afacc026bb3dce1a87bbc690eae08fac678e17c1",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "H02B 08_Secondary_Closet_and_Entrance",
+        "matrix": [
+          [
+            -0.07227424532175064,
+            0.2380090355873108,
+            -0.9685701727867126,
+            19.100000381469727
+          ],
+          [
+            -0.997384786605835,
+            -0.01724701188504696,
+            0.07018622756004333,
+            -9.600000381469727
+          ],
+          [
+            1.6516722212145396e-08,
+            0.9711098074913025,
+            0.23863311111927032,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-BED08",
+      "key": "BED08",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-BED08.png",
+      "sha256": "5e6e7d1c288f62dfe9af107a12f48cadc0b9a801f6cbca06d591f286c119162b",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-BED08",
+      "camera": {
+        "name": "H02B 08_Secondary_Closet_and_Entrance",
+        "matrix": [
+          [
+            -0.07227424532175064,
+            0.2380090355873108,
+            -0.9685701727867126,
+            19.100000381469727
+          ],
+          [
+            -0.997384786605835,
+            -0.01724701188504696,
+            0.07018622756004333,
+            -9.600000381469727
+          ],
+          [
+            1.6516722212145396e-08,
+            0.9711098074913025,
+            0.23863311111927032,
+            15.363800048828125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 25.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-PB-B",
+      "key": "PB-B",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-PB-B.png",
+      "sha256": "233bf171f0880519a684b580dafe91252a1b536354e0733042df3f98ceb49037",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "BR01 primary bath toward corrected door",
+        "matrix": [
+          [
+            0.9908885955810547,
+            0.02483290061354637,
+            -0.1323748379945755,
+            13.399999618530273
+          ],
+          [
+            -0.13468395173549652,
+            0.18269918859004974,
+            -0.9739000201225281,
+            -39.0
+          ],
+          [
+            1.3720084623969342e-08,
+            0.9828552007675171,
+            0.18437914550304413,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-PB-B",
+      "key": "PB-B",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-PB-B.png",
+      "sha256": "699a09c0f4e1b3d72dc9c4a14f970b8108005fe47e4db86fbd9bab8d178106f1",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-PB-B",
+      "camera": {
+        "name": "BR01 primary bath toward corrected door",
+        "matrix": [
+          [
+            0.9908885955810547,
+            0.02483290061354637,
+            -0.1323748379945755,
+            13.399999618530273
+          ],
+          [
+            -0.13468395173549652,
+            0.18269918859004974,
+            -0.9739000201225281,
+            -39.0
+          ],
+          [
+            1.3720084623969342e-08,
+            0.9828552007675171,
+            0.18437914550304413,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 23.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-SB-A",
+      "key": "SB-A",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-SB-A.png",
+      "sha256": "e38808b98f5c3ec9ad5a8f08e7a80e4130fa2559086510d941a06bde523ee40b",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "BR01 secondary bath from doorway",
+        "matrix": [
+          [
+            0.4190582036972046,
+            0.38550084829330444,
+            -0.8220579624176025,
+            23.450000762939453
+          ],
+          [
+            -0.9079593420028687,
+            0.17792344093322754,
+            -0.3794114291667938,
+            -6.300000190734863
+          ],
+          [
+            -5.0305413168416635e-08,
+            0.905390739440918,
+            0.424579381942749,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 21.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-SB-A",
+      "key": "SB-A",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-SB-A.png",
+      "sha256": "c0e36a386326dd7415986d10dacd2ae59557905dad24494a46983fe601226e7d",
+      "sourceSceneSHA256": "b126db8bc70e3f37dfe346792d24f5f45459ba1ad86cad37477fc68918623f1f",
+      "sourceNativeId": "UP01-R-SB-A",
+      "camera": {
+        "name": "BR01 secondary bath from doorway",
+        "matrix": [
+          [
+            0.4190582036972046,
+            0.38550084829330444,
+            -0.8220579624176025,
+            23.450000762939453
+          ],
+          [
+            -0.9079593420028687,
+            0.17792344093322754,
+            -0.3794114291667938,
+            -6.300000190734863
+          ],
+          [
+            -5.0305413168416635e-08,
+            0.905390739440918,
+            0.424579381942749,
+            15.413833618164062
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 21.0,
+        "type": "PERSP",
+        "ortho_scale": 6.0
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-OVERHEAD",
+      "key": "OVERHEAD",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-OVERHEAD.png",
+      "sha256": "b6eb9e56f85e6fb2e6868f4810879fe45a19b05840e535062f2993e456f3e2bc",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "UP01 OVERHEAD camera",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            24.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -20.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            70.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 46.70454406738281
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-OVERHEAD",
+      "key": "OVERHEAD",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-OVERHEAD.png",
+      "sha256": "a445d40eb0ff322f9ca6c364673409e56be81c491a0faf825515c4b61d7df732",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": "UP01-R-OVERHEAD",
+      "camera": {
+        "name": "UP01 OVERHEAD camera",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            24.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -20.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            70.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 46.70454406738281
+      },
+      "method": "image_gen"
+    },
+    {
+      "id": "UP01-R-CUT-SE",
+      "key": "CUT-SE",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-CUT-SE.png",
+      "sha256": "e164faca79d28b89091fbf2d4b91317f3cb50b623f81e28c1795c932611b8d25",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "UP01 CUT-SE camera",
+        "matrix": [
+          [
+            0.7358011603355408,
+            -0.36163440346717834,
+            0.572553277015686,
+            76.0
+          ],
+          [
+            0.6771976947784424,
+            0.3929295539855957,
+            -0.6221010088920593,
+            -77.0
+          ],
+          [
+            2.956485189997693e-08,
+            0.845474362373352,
+            0.5340160131454468,
+            61.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 58.38461685180664
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-CUT-SE",
+      "key": "CUT-SE",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-CUT-SE.png",
+      "sha256": "aee6086873e4cbe00c92aa34b7fd82821c0bdd0bd881a67c1ffdf3d3d7a69b06",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": "UP01-R-CUT-SE",
+      "camera": {
+        "name": "UP01 CUT-SE camera",
+        "matrix": [
+          [
+            0.7358011603355408,
+            -0.36163440346717834,
+            0.572553277015686,
+            76.0
+          ],
+          [
+            0.6771976947784424,
+            0.3929295539855957,
+            -0.6221010088920593,
+            -77.0
+          ],
+          [
+            2.956485189997693e-08,
+            0.845474362373352,
+            0.5340160131454468,
+            61.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 58.38461685180664
+      },
+      "method": "native_cycles"
+    },
+    {
+      "id": "UP01-R-CUT-NE",
+      "key": "CUT-NE",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-CUT-NE.png",
+      "sha256": "8668ef1196c85ce5e209c777ba17c4e426f0c32a143ec3864462f464a9257c77",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "UP01 CUT-NE camera",
+        "matrix": [
+          [
+            -0.7297420501708984,
+            -0.36762312054634094,
+            0.5764803886413574,
+            76.0
+          ],
+          [
+            0.6837224364280701,
+            -0.3923666775226593,
+            0.6152819395065308,
+            35.0
+          ],
+          [
+            -1.6462183793919394e-07,
+            0.8431496620178223,
+            0.5376787781715393,
+            61.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 58.46904754638672
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-CUT-NE",
+      "key": "CUT-NE",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-CUT-NE.png",
+      "sha256": "8d069dc82c2fc20ed2ca9caea455abae5df84ff5acf436913c7c680bdf8d039f",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": "UP01-R-CUT-NE",
+      "camera": {
+        "name": "UP01 CUT-NE camera",
+        "matrix": [
+          [
+            -0.7297420501708984,
+            -0.36762312054634094,
+            0.5764803886413574,
+            76.0
+          ],
+          [
+            0.6837224364280701,
+            -0.3923666775226593,
+            0.6152819395065308,
+            35.0
+          ],
+          [
+            -1.6462183793919394e-07,
+            0.8431496620178223,
+            0.5376787781715393,
+            61.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 58.46904754638672
+      },
+      "method": "native_cycles"
+    },
+    {
+      "id": "UP01-R-CUT-SW",
+      "key": "CUT-SW",
+      "type": "blender",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-R-CUT-SW.png",
+      "sha256": "7e6aed8aaefb6d97db5040ca880e1d29ea98c9c35f314f6cee015a9ef01a98ac",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": null,
+      "camera": {
+        "name": "UP01 CUT-SW camera",
+        "matrix": [
+          [
+            0.7358011603355408,
+            0.36163440346717834,
+            -0.572553277015686,
+            -28.0
+          ],
+          [
+            -0.6771976947784424,
+            0.3929295539855957,
+            -0.6221010088920593,
+            -77.0
+          ],
+          [
+            -2.956485189997693e-08,
+            0.845474362373352,
+            0.5340160131454468,
+            61.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 58.51734161376953
+      },
+      "method": "native_reference"
+    },
+    {
+      "id": "UP01-P-CUT-SW",
+      "key": "CUT-SW",
+      "type": "photoreal",
+      "path": "sites/43cedar/interactive_map/assets/up01-upstairs/UP01-P-CUT-SW.png",
+      "sha256": "58e2f25d75e06fa2dfc109a76340e1459d7222f8c8ebb6ef7095b0da44477fb5",
+      "sourceSceneSHA256": "04fd71530e2dab5f74790932ae24d3a7b60f6db56c1fc8862e9a418905cb5ff5",
+      "sourceNativeId": "UP01-R-CUT-SW",
+      "camera": {
+        "name": "UP01 CUT-SW camera",
+        "matrix": [
+          [
+            0.7358011603355408,
+            0.36163440346717834,
+            -0.572553277015686,
+            -28.0
+          ],
+          [
+            -0.6771976947784424,
+            0.3929295539855957,
+            -0.6221010088920593,
+            -77.0
+          ],
+          [
+            -2.956485189997693e-08,
+            0.845474362373352,
+            0.5340160131454468,
+            61.16383361816406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens": 50.0,
+        "type": "ORTHO",
+        "ortho_scale": 58.51734161376953
+      },
+      "method": "native_cycles"
+    }
+  ],
+  "priorRecords": 791,
+  "totalRecords": 829
+}

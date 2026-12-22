@@ -1,0 +1,13 @@
+{
+  "baseline": "3ee2400e5b76ed002e01d3d3f56f51cdbd13cd45",
+  "priorRecords": 791,
+  "priorPhotoRecordsSHA256": "df9fcfc0aa0d6b471d2f251daf07e0808729c4872271647cb61a2f2d88078bbf",
+  "priorMapsSHA256": {
+    "photoImages": "d4e1ebdaa9d4a7ea8e465b5eb331e41926e11a88d707c942defe945d06069a87",
+    "blenderImages": "971de46841101b519892d76dfab0bb0fbbe25ea38da6b18d17c5bfdf0efa4f64",
+    "photorealImages": "0d19d4169d34b4bf5d9fc4eaecf3f7c0fa9ffc9c5b2aa2965673b31eb071ef9c",
+    "resourceImages": "db3f5362d5c706c71561cdde91949e6ff6e2404a6de566506b2ad74626777799",
+    "plans": "73f656ef9fadedef2dc71a09701dce24af02a521e6c2ecd05db710d530ea8153",
+    "proposedPlans": "dea8e3647fe199d235d8c624ee95ea446b1816da7b4f946252071e90faa58bca"
+  }
+}
