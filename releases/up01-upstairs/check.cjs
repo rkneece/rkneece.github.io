@@ -1,3 +1,4 @@
+// UP01 candidate and live browser verification.
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http'),crypto=require('node:crypto');
 const {chromium}=require('playwright');
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
