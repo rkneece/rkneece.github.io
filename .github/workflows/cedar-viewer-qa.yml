@@ -143,3 +143,17 @@ jobs:
         with:
           name: up01-upstairs-viewer-qa
           path: releases/up01-upstairs/qa-output/*
+
+      - name: Check Craftsman casing PDF resources on desktop and mobile
+        if: hashFiles('releases/wood-sill-resource-r01/check.cjs') != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          node releases/wood-sill-resource-r01/check.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/wood-sill-resource-r01/qa-output/QA.json') != ''
+        with:
+          name: wood-sill-resource-viewer-qa
+          path: releases/wood-sill-resource-r01/qa-output/*
