@@ -6,7 +6,7 @@ async function main(){
  const data=JSON.parse(fs.readFileSync('sites/43cedar/interactive_map/index.html','utf8').match(/<script id="appdata"[^>]*>([\s\S]*?)<\/script>/)[1]);
  const baseline=JSON.parse(fs.readFileSync(path.join(folder,'BASELINE_HASHES.json')));
  require('node:child_process').execFileSync('python',['releases/opening-coordination-r01/check-preservation.py'],{stdio:'inherit'});
- assert.equal(data.photos.length,baseline.count+(data.openingCoordinationRelease.workingNativeIds?.length||0)+(data.openingCoordinationRelease.workingPhotorealIds?.length||0));assert.equal(new Set(data.photos.map(p=>p.id)).size,data.photos.length);
+ assert.equal(data.photos.length,baseline.count+(data.upstairsUP01Release?.nativeIds?.length||0)+(data.upstairsUP01Release?.photorealIds?.length||0)+(data.openingCoordinationRelease.workingNativeIds?.length||0)+(data.openingCoordinationRelease.workingPhotorealIds?.length||0));assert.equal(new Set(data.photos.map(p=>p.id)).size,data.photos.length);
  const release=data.openingCoordinationRelease;
  assert.equal(release.rows.length,21);assert.equal(release.newNativeRenders,release.workingNativeIds?.length||0);assert.equal(release.newPhotoreals,release.workingPhotorealIds?.length||0);
  assert.match(release.rows.find(r=>r.id===(release.revision==='OC02'?'F1-DIN-W':'F1-DIN-S')).direction,/Big and bold/);

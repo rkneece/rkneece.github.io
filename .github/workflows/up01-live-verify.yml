@@ -1,0 +1,32 @@
+name: UP01 live upstairs verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['sites/43cedar/interactive_map/index.html']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify deployed HTML and exact 38 published images
+        run: python releases/up01-upstairs/verify-live.py
+      - name: Install Playwright
+        run: npm install --prefix "$RUNNER_TEMP/up01-live" --no-save --package-lock=false --ignore-scripts playwright@1.62.1
+      - name: Check live desktop and mobile galleries
+        env:
+          CEDAR_UP01_URL: https://richkneece.com/sites/43cedar/interactive_map/
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/up01-live/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          node releases/up01-upstairs/check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: up01-live-verification
+          path: releases/up01-upstairs/qa-output/*

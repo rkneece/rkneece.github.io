@@ -4,7 +4,7 @@ async function main(){
  const root=process.cwd(),rel=path.join(root,'releases/opening-coordination-r02');
  const data=JSON.parse(fs.readFileSync('sites/43cedar/interactive_map/index.html','utf8').match(/<script id="appdata"[^>]*>([\s\S]*?)<\/script>/)[1]);
  const manifest=JSON.parse(fs.readFileSync(path.join(rel,'ASSET_MANIFEST.json'))),views=JSON.parse(fs.readFileSync(path.join(rel,'REVIEWED_VIEWS.json'))),r=data.openingCoordinationRelease;
- assert.equal(r.revision,'OC02');assert.equal(r.newNativeRenders,views.length);assert.equal(r.newPhotoreals,2);assert.equal(data.photos.length,781+views.length);
+ assert.equal(r.revision,'OC02');assert.equal(r.newNativeRenders,views.length);assert.equal(r.newPhotoreals,2);const up01=data.upstairsUP01Release;const extra=up01?[...up01.nativeIds,...up01.photorealIds]:[];assert.equal(extra.length,up01?38:0);assert.equal(data.photos.length,781+views.length+extra.length);
  const rows=new Map(r.rows.map(x=>[x.id,x]));for(const [key,val]of Object.entries({widthInches:108,heightInches:72,sillAFFInches:12,headAFFInches:84}))assert.equal(rows.get('F1-DIN-W')[key],val);
  for(const id of ['F1-B1-N','F1-B2-N']){assert.equal(rows.get(id).heightInches,54);assert.equal(rows.get(id).sillAFFInches,30);assert.equal(rows.get(id).headAFFInches,84);}
  assert.match(rows.get('F1-LIV-S').status,/WORK IN PROGRESS/);assert.match(rows.get('F1-PORCH-W').direction,/larger open deck/);assert.match(rows.get('F2-ROOF-D').pending,/10.2in/);

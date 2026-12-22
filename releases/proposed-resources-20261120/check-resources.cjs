@@ -21,7 +21,7 @@ async function check(browser,width) {
     // Verify the original resource release cohort independently of later ADU additions.
     const adu=data.aduEastLoftRelease;
     const ext=data.exteriorEX33Release;
-    const laterIds=new Set([...(data.openingCoordinationRelease?.workingNativeIds || []),...(data.openingCoordinationRelease?.workingPhotorealIds || []),...(data.architecturalDrawingsRelease?.records || []),...(adu ? [...adu.accepted_ids,...adu.historical_test_ids] : []),...(ext ? [...ext.native_ids,...ext.photoreal_ids,...ext.resource_ids] : [])]);
+    const laterIds=new Set([...(data.upstairsUP01Release?.nativeIds||[]),...(data.upstairsUP01Release?.photorealIds||[]),...(data.openingCoordinationRelease?.workingNativeIds || []),...(data.openingCoordinationRelease?.workingPhotorealIds || []),...(data.architecturalDrawingsRelease?.records || []),...(adu ? [...adu.accepted_ids,...adu.historical_test_ids] : []),...(ext ? [...ext.native_ids,...ext.photoreal_ids,...ext.resource_ids] : [])]);
     assert.equal(data.photos.filter(p=>!laterIds.has(p.id)).length,manifest.totalRecords);
     for(const a of manifest.assets){const p=data.photos.find(p=>p.id===a.id);assert.equal(p.floor,a.floor);assert.equal(p.type,'resource');assert.equal(p.stage,(ext&&p.id==='RES34')?'Proposed - Tests':'Proposed · Resources');assert.equal(p.imageSHA256,a.sha256);}
     for(const [floor,wanted,absent] of [['Floor 2',ids.slice(0,3),['RES34']],['Exterior',['RES34'],ids.slice(0,3)]]) {
