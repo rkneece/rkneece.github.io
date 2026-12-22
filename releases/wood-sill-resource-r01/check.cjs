@@ -6,7 +6,7 @@ const out='releases/wood-sill-resource-r01/qa-output';fs.mkdirSync(out,{recursiv
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CEDAR_BROWSER});
- const checks=[];
+ const checks=[];let recordCount;
  try {
  for(const width of [1440,390]) for(const floor of ['F1','F2']){
   const page=await browser.newPage({viewport:{width,height:900}}),errors=[];
@@ -14,7 +14,8 @@ const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
   const url=new URL(base);url.search='?floor='+floor+'&stage=resources&q=TRIM01';
   await page.goto(url.href,{waitUntil:'networkidle'});
   const data=JSON.parse(await page.locator('#appdata').textContent());
-  assert.equal(data.photos.length,831);assert.deepEqual(data.woodSillTrimRelease.records,['TRIM01-F1','TRIM01-F2']);
+  assert.equal(data.photos.length,data.upstairsUP02Release?833:831);assert.deepEqual(data.woodSillTrimRelease.records,['TRIM01-F1','TRIM01-F2']);
+  recordCount=data.photos.length;
   const record=data.photos.find(p=>p.id==='TRIM01-'+floor);assert.equal(record.stage,'Proposed · Resources');
   assert.equal(await page.locator('.tile').count(),1);
   const tile=page.locator('[data-photo-id="TRIM01-'+floor+'"]');await tile.waitFor({state:'visible'});
@@ -30,5 +31,5 @@ const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
   checks.push({floor,width,previewWidth:dims[0],pdfSHA256:expected,jsErrors:0});await page.close();
  }
  } finally {await browser.close();}
- const result={passed:true,checks,preservedRecords:829,records:831};fs.writeFileSync(path.join(out,'QA.json'),JSON.stringify(result,null,2));console.log('WOOD_SILL_QA '+JSON.stringify(result));
+ const result={passed:true,checks,preservedRecords:829,records:recordCount};fs.writeFileSync(path.join(out,'QA.json'),JSON.stringify(result,null,2));console.log('WOOD_SILL_QA '+JSON.stringify(result));
 })().catch(e=>{console.error(e);process.exitCode=1});
