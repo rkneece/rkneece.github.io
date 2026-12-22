@@ -20,7 +20,7 @@ async function main(){
    await page.goto(url+'?floor=F2&stage='+stage+'&q=UP01');await page.screenshot({path:path.join(out,stage+'-'+width+'.png')});checks.push({width,stage,decoded:19,sourceComparison:stage==='photoreal'?19:0});
   }
   await page.goto(url+'?floor=F2&stage=render&q=UP01&photo=UP01-R-OVERHEAD');await page.locator('#photoDialog').waitFor({state:'visible'});await page.locator('#photoImage').evaluate(im=>im.decode());await page.locator('#photoZoomIn').click();await page.locator('#photoFit').click();await page.keyboard.press('Escape');
-  await page.goto(url+'?floor=F2&stage=render&q=UP01');await page.locator('#mapMode').click();assert(await page.locator('#pins .pin').count()>0);assert.deepEqual(errors,[]);await page.close();
+  await page.goto(url+'?floor=F2&stage=render&q=UP01');if(await page.locator('#mapMode').isVisible())await page.locator('#mapMode').click();await page.locator('#pins .pin').first().waitFor({state:'attached'});assert(await page.locator('#mapCanvas').isVisible());assert(await page.locator('#pins .pin').count()>0);assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();server.close();}
  const report={passed:true,url,records:829,priorRetained:791,native:19,photoreal:19,checks};fs.writeFileSync(path.join(out,'BROWSER_QA.json'),JSON.stringify(report,null,2));console.log('UP01_QA '+JSON.stringify(report));
 }main().catch(e=>{console.error(e);process.exit(1)});
