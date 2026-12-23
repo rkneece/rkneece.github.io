@@ -5,7 +5,7 @@ folder=Path(__file__).resolve().parent
 data=json.loads(re.search(r'<script id="appdata"[^>]*>(.*?)</script>',(root/'sites/43cedar/interactive_map/index.html').read_text(),re.S)[1])
 baseline=json.loads((folder/'BASELINE_HASHES.json').read_text())
 digest=lambda x:hashlib.sha256(json.dumps(x,sort_keys=True).encode()).hexdigest()
-new_ids=set(data.get('woodSillTrimRelease',{}).get('records',[])+data.get('openingCoordinationRelease',{}).get('workingNativeIds',[])+data.get('openingCoordinationRelease',{}).get('workingPhotorealIds',[])+data.get('upstairsUP01Release',{}).get('nativeIds',[])+data.get('upstairsUP01Release',{}).get('photorealIds',[]))
+new_ids=set(data.get('h02bResourceRelease',{}).get('records',[])+data.get('woodSillTrimRelease',{}).get('records',[])+data.get('openingCoordinationRelease',{}).get('workingNativeIds',[])+data.get('openingCoordinationRelease',{}).get('workingPhotorealIds',[])+data.get('upstairsUP01Release',{}).get('nativeIds',[])+data.get('upstairsUP01Release',{}).get('photorealIds',[]))
 assert len(data['photos'])==baseline['count']+len(new_ids)
 records={p['id']:p for p in data['photos']}
 assert set(records)==set(baseline['records'])|new_ids

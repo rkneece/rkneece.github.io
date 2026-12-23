@@ -7,7 +7,7 @@ async function main(){
  const data=JSON.parse(html.match(/<script id="appdata"[^>]*>([\s\S]*?)<\/script>/)[1]);
  const baseline=JSON.parse(fs.readFileSync(path.join(folder,'BASELINE_HASHES.json')));
  const records=data.photos.filter(p=>p.id.startsWith('BRUCE09-'));
- assert.equal(records.length,8);assert.equal(data.photos.length,baseline.count+8+(data.woodSillTrimRelease?.records.length||0)+(data.upstairsUP01Release?.nativeIds?.length||0)+(data.upstairsUP01Release?.photorealIds?.length||0)+(data.openingCoordinationRelease?.workingNativeIds?.length||0)+(data.openingCoordinationRelease?.workingPhotorealIds?.length||0));
+ assert.equal(records.length,8);assert.equal(data.photos.length,(data.h02bResourceRelease?.records.length||0)+baseline.count+8+(data.woodSillTrimRelease?.records.length||0)+(data.upstairsUP01Release?.nativeIds?.length||0)+(data.upstairsUP01Release?.photorealIds?.length||0)+(data.openingCoordinationRelease?.workingNativeIds?.length||0)+(data.openingCoordinationRelease?.workingPhotorealIds?.length||0));
  assert.equal(new Set(data.photos.map(p=>p.id)).size,data.photos.length);
  const manifest=JSON.parse(fs.readFileSync(path.join(folder,'ASSET_MANIFEST.json')));
  for(const a of manifest.assets){const b=fs.readFileSync(path.join(root,a.path));assert.equal(b.length,a.bytes);assert.equal(hash(b),a.sha256);}
