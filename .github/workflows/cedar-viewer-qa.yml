@@ -48,6 +48,20 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
           export CEDAR_BROWSER=/usr/bin/google-chrome
           node ops/cedar-release/check-viewer.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Verify H02B resources and all existing records
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          python releases/h02b-resources-r01/check-preservation.py
+          node releases/h02b-resources-r01/check.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('releases/h02b-resources-r01/qa-output/BROWSER_QA.json') != ''
+        with:
+          name: h02b-resources-viewer-qa
+          path: releases/h02b-resources-r01/qa-output/*
+
       - name: Verify new resource floor assignments and full-size images
         if: hashFiles('releases/proposed-resources-20261120/check-resources.cjs') != ''
         shell: bash
@@ -173,16 +187,3 @@ jobs:
           path: releases/up02-corrections/qa-output/*
 
 
-      - name: Verify H02B resources and all existing records
-        shell: bash
-        run: |
-          set -euo pipefail
-          export NODE_PATH="$RUNNER_TEMP/cedar-viewer-qa/node_modules"
-          export CEDAR_BROWSER=/usr/bin/google-chrome
-          python releases/h02b-resources-r01/check-preservation.py
-          node releases/h02b-resources-r01/check.cjs | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        if: always() && hashFiles('releases/h02b-resources-r01/qa-output/BROWSER_QA.json') != ''
-        with:
-          name: h02b-resources-viewer-qa
-          path: releases/h02b-resources-r01/qa-output/*
