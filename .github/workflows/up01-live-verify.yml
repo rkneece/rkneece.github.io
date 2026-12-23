@@ -32,6 +32,13 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/up01-live/node_modules"
           export CEDAR_BROWSER=/usr/bin/google-chrome
           node releases/up02-corrections/check.cjs
+      - name: Check live H02B resources, PDFs and current model references
+        env:
+          CEDAR_RESOURCE_URL: https://richkneece.com/sites/43cedar/interactive_map/
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/up01-live/node_modules"
+          export CEDAR_BROWSER=/usr/bin/google-chrome
+          node releases/h02b-resources-r01/check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -39,3 +46,4 @@ jobs:
           path: |
             releases/up01-upstairs/qa-output/*
             releases/up02-corrections/qa-output/*
+            releases/h02b-resources-r01/live-output/*

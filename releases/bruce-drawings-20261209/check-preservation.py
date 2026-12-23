@@ -11,8 +11,9 @@ for id_, expected in baseline['records'].items():
 for key, expected in baseline['maps'].items():
     value = data[key]
     if key == 'resourceImages':
-        value = {k: v for k, v in value.items() if not k.startswith('BRUCE09-') and k not in data.get('woodSillTrimRelease',{}).get('records',[])}
+        value = {k: v for k, v in value.items() if not k.startswith('BRUCE09-') and k not in data.get('woodSillTrimRelease',{}).get('records',[]) and k not in data.get('h02bResourceRelease',{}).get('records',[])}
     if key in ('blenderImages','photorealImages'):
         value = {k:v for k,v in value.items() if k not in data.get('openingCoordinationRelease',{}).get('workingNativeIds',[])+data.get('openingCoordinationRelease',{}).get('workingPhotorealIds',[])+data.get('upstairsUP01Release',{}).get('nativeIds',[])+data.get('upstairsUP01Release',{}).get('photorealIds',[])}
     assert digest(value) == expected, f'Changed original map or image reference: {key}'
 print(f"PRESERVATION PASS: all {baseline['count']} previous records and all original images/navigation maps unchanged")
+

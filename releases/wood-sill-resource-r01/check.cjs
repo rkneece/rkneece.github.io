@@ -14,7 +14,7 @@ const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
   const url=new URL(base);url.search='?floor='+floor+'&stage=resources&q=TRIM01';
   await page.goto(url.href,{waitUntil:'networkidle'});
   const data=JSON.parse(await page.locator('#appdata').textContent());
-  assert.equal(data.photos.length,data.upstairsUP02Release?833:831);assert.deepEqual(data.woodSillTrimRelease.records,['TRIM01-F1','TRIM01-F2']);
+  assert.equal(data.photos.length,(data.upstairsUP02Release?833:831)+(data.h02bResourceRelease?.records.length||0));assert.deepEqual(data.woodSillTrimRelease.records,['TRIM01-F1','TRIM01-F2']);
   recordCount=data.photos.length;
   const record=data.photos.find(p=>p.id==='TRIM01-'+floor);assert.equal(record.stage,'Proposed · Resources');
   assert.equal(await page.locator('.tile').count(),1);
@@ -33,3 +33,4 @@ const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
  } finally {await browser.close();}
  const result={passed:true,checks,preservedRecords:829,records:recordCount};fs.writeFileSync(path.join(out,'QA.json'),JSON.stringify(result,null,2));console.log('WOOD_SILL_QA '+JSON.stringify(result));
 })().catch(e=>{console.error(e);process.exitCode=1});
+
